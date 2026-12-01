@@ -492,6 +492,25 @@
             .pf-tab { font-size: 1.4rem; }
         }
 
+        /* ─── Über uns: Schichten einer Website ─── */
+        .av { position: relative; width: 100%; max-width: 560px; margin: 0 auto; }
+        .av::before {
+            content: ''; position: absolute; inset: 4% 22% 4% -6%; pointer-events: none;
+            background: radial-gradient(closest-side, rgba(147,51,234,0.24), transparent);
+        }
+        .av svg { position: relative; display: block; width: 100%; height: auto; overflow: visible; }
+        .av-t { font-family: 'Syne', sans-serif; font-weight: 600; font-size: 20px; fill: #C9C9E4; }
+        .av-t--on { fill: #fff; font-weight: 700; }
+        .av-s { font-family: 'DM Sans', sans-serif; font-size: 16px; fill: var(--accent-light); }
+        @media (max-width: 480px) { .av-t { font-size: 24px; } .av-s { font-size: 19px; } }
+        .av-l { transform: translateY(var(--up)); transition: transform 900ms cubic-bezier(0.23,1,0.32,1); transition-delay: calc(var(--i) * 70ms + 200ms); }
+        .av.v .av-l { transform: none; }
+        .av-l text, .av-x { opacity: 0; transition: opacity 400ms ease 900ms; }
+        .av.v .av-l text, .av.v .av-x { opacity: 1; }
+        @media (prefers-reduced-motion: reduce) {
+            .av-l, .av-l text, .av-x { transition: none; }
+        }
+
         /* ─── Stats ─── */
         .stat-num {
             font-family: 'Syne', sans-serif; font-weight: 800;
@@ -2675,29 +2694,45 @@
                 </div>
             </div>
 
-            <div class="reveal d2">
-                <div style="position:relative; width:100%; aspect-ratio:1; max-width:430px; margin:0 auto;">
-                    <div style="position:absolute; inset:-24px; background:radial-gradient(ellipse at 60% 35%, rgba(147,51,234,0.1) 0%, transparent 58%), radial-gradient(ellipse at 32% 72%, rgba(79,142,247,0.07) 0%, transparent 55%); pointer-events:none; border-radius:50%;"></div>
-                    <svg width="100%" height="100%" viewBox="0 0 430 430" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="215" cy="215" r="198" stroke="rgba(255,255,255,0.04)" stroke-width="1" stroke-dasharray="4 9"/>
-                        <circle cx="215" cy="215" r="158" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
-                        <path d="M215 72L298 121V219L215 268L132 219V121L215 72Z" fill="rgba(147,51,234,0.05)" stroke="rgba(192,132,252,0.18)" stroke-width="1.4"/>
-                        <path d="M215 104L278 141V213L215 250L152 213V141L215 104Z" fill="rgba(147,51,234,0.04)" stroke="rgba(192,132,252,0.12)" stroke-width="1"/>
-                        <circle cx="215" cy="177" r="46" fill="rgba(147,51,234,0.1)" stroke="rgba(192,132,252,0.28)" stroke-width="1.4"/>
-                        <path d="M215 152L237 165V191L215 204L193 191V165L215 152Z" fill="rgba(147,51,234,0.18)" stroke="rgba(192,132,252,0.45)" stroke-width="1.4"/>
-                        <path d="M215 152V177M215 177L237 165M215 177L193 165" stroke="rgba(255,255,255,0.4)" stroke-width="1" stroke-linecap="round"/>
-                        <rect x="310" y="90" width="64" height="64" rx="13" fill="rgba(79,142,247,0.07)" stroke="rgba(79,142,247,0.18)" stroke-width="1"/>
-                        <path d="M328 122H356M342 108V136" stroke="#4F8EF7" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
-                        <rect x="56" y="270" width="64" height="64" rx="13" fill="rgba(147,51,234,0.05)" stroke="rgba(192,132,252,0.14)" stroke-width="1"/>
-                        <path d="M70 295H106M70 307H92" stroke="#C084FC" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
-                        <rect x="310" y="294" width="64" height="44" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
-                        <path d="M322 312L330 304L340 316L348 308L356 312" stroke="rgba(147,51,234,0.5)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M310 122L261 155" stroke="rgba(79,142,247,0.16)" stroke-width="1" stroke-dasharray="3 5"/>
-                        <path d="M120 298L169 224" stroke="rgba(147,51,234,0.13)" stroke-width="1" stroke-dasharray="3 5"/>
-                        <rect x="148" y="293" width="136" height="11" rx="5.5" fill="rgba(255,255,255,0.05)"/>
-                        <rect x="170" y="312" width="90" height="9" rx="4.5" fill="rgba(255,255,255,0.04)"/>
-                    </svg>
-                </div>
+            <div class="av reveal d2">
+                <svg viewBox="0 0 544 526" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aufgefächerte Schichten einer Website. Oben die sichtbare Website, darunter Gestaltung, Texte, SEO sowie Technik und Betreuung.">
+                    <defs><linearGradient id="av-top" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9333EA"/><stop offset="1" stop-color="#6D5CF0"/></linearGradient></defs>
+                    <g class="av-l" style="--i:4; --up:-376px;">
+                        <path d="M4.8,441L221.3,516L368.5,465v10L221.3 526L4.8 451Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
+                        <path d="M152,390L368.5,465L221.3,516L4.8,441Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 390)"><path d="M56 46 24 80l32 34M108 46l32 34-32 34M92 40 72 120" stroke="#C084FC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="166" y="24" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="40" r="5" fill="#34D399"/><rect x="192" y="37" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/><rect x="166" y="68" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="84" r="5" fill="#C084FC"/><rect x="192" y="81" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/><rect x="166" y="112" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="128" r="5" fill="#4F8EF7"/><rect x="192" y="125" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/></g>
+                        <path class="av-x" d="M371.5 467H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <text class="av-t" x="394" y="462">Technik und<tspan x="394" dy="1.2em">Betreuung</tspan></text>
+                    </g>
+                    <g class="av-l" style="--i:3; --up:-282px;">
+                        <path d="M4.8,347L221.3,422L368.5,371v10L221.3 432L4.8 357Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
+                        <path d="M152,296L368.5,371L221.3,422L4.8,347Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 296)"><rect x="20" y="22" width="206" height="30" rx="15" fill="rgba(255,255,255,.07)" stroke="#C084FC" stroke-width="2"/><circle cx="40" cy="36" r="6" stroke="#C084FC" stroke-width="2.5"/><path d="M45 41l6 6" stroke="#C084FC" stroke-width="2.5" stroke-linecap="round"/><rect x="62" y="33" width="74" height="8" rx="4" fill="rgba(240,240,255,.4)"/><rect x="26" y="134" width="20" height="24" rx="4" fill="rgba(192,132,252,.4)"/><rect x="60" y="118" width="20" height="40" rx="4" fill="rgba(192,132,252,.4)"/><rect x="94" y="124" width="20" height="34" rx="4" fill="rgba(192,132,252,.4)"/><rect x="128" y="102" width="20" height="56" rx="4" fill="rgba(192,132,252,.4)"/><rect x="162" y="88" width="20" height="70" rx="4" fill="#9333EA"/><rect x="196" y="70" width="20" height="88" rx="4" fill="#9333EA"/></g>
+                        <path class="av-x" d="M371.5 373H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <text class="av-t" x="394" y="378">SEO</text>
+                    </g>
+                    <g class="av-l" style="--i:2; --up:-188px;">
+                        <path d="M4.8,253L221.3,328L368.5,277v10L221.3 338L4.8 263Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
+                        <path d="M152,202L368.5,277L221.3,328L4.8,253Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 202)"><rect x="20" y="22" width="120" height="16" rx="4" fill="#C084FC"/><rect x="20" y="54" width="200" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="72" width="186" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="118" width="150" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="136" width="176" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="90" width="84" height="8" rx="4" fill="#9333EA"/><rect x="110" y="90" width="96" height="8" rx="4" fill="rgba(240,240,255,.34)"/></g>
+                        <path class="av-x" d="M371.5 279H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <text class="av-t" x="394" y="284">Texte</text>
+                    </g>
+                    <g class="av-l" style="--i:1; --up:-94px;">
+                        <path d="M4.8,159L221.3,234L368.5,183v10L221.3 244L4.8 169Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
+                        <path d="M152,108L368.5,183L221.3,234L4.8,159Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 108)"><rect x="170" y="20" width="60" height="26" rx="6" fill="#9333EA"/><rect x="170" y="54" width="60" height="26" rx="6" fill="#C084FC"/><rect x="170" y="88" width="60" height="26" rx="6" fill="#4F8EF7"/><rect x="170" y="122" width="60" height="26" rx="6" fill="#F0F0FF"/><circle cx="70" cy="85" r="50" stroke="#C084FC" stroke-width="2"/><circle cx="104" cy="85" r="50" stroke="#4F8EF7" stroke-width="2"/><path d="M14 85H156M87 24V146" stroke="rgba(240,240,255,.25)" stroke-width="1.5" stroke-dasharray="4 5"/></g>
+                        <path class="av-x" d="M371.5 185H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <text class="av-t" x="394" y="190">Gestaltung</text>
+                    </g>
+                    <g class="av-l" style="--i:0; --up:0px;">
+                        <path d="M4.8,65L221.3,140L368.5,89v10L221.3 150L4.8 75Z" fill="#5B21B6" stroke="rgba(192,132,252,0.6)"/>
+                        <path d="M152,14L368.5,89L221.3,140L4.8,65Z" fill="url(#av-top)" stroke="rgba(192,132,252,0.9)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 14)"><rect x="12" y="12" width="226" height="16" rx="4" fill="rgba(255,255,255,.14)"/><rect x="18" y="17" width="34" height="6" rx="3" fill="#fff"/><rect x="150" y="17" width="22" height="6" rx="3" fill="rgba(240,240,255,.5)"/><rect x="178" y="17" width="22" height="6" rx="3" fill="rgba(240,240,255,.5)"/><rect x="206" y="15" width="26" height="10" rx="5" fill="#fff"/><rect x="18" y="44" width="104" height="12" rx="3" fill="#fff"/><rect x="18" y="62" width="82" height="12" rx="3" fill="#fff"/><rect x="18" y="82" width="96" height="5" rx="2" fill="rgba(240,240,255,.6)"/><rect x="18" y="92" width="76" height="5" rx="2" fill="rgba(240,240,255,.6)"/><rect x="18" y="106" width="52" height="16" rx="8" fill="#fff"/><rect x="140" y="42" width="92" height="82" rx="8" fill="rgba(255,255,255,.22)"/><rect x="152" y="90" width="68" height="24" rx="5" fill="rgba(255,255,255,.35)"/><rect x="18" y="136" width="66" height="22" rx="5" fill="rgba(255,255,255,.18)"/><rect x="92" y="136" width="66" height="22" rx="5" fill="rgba(255,255,255,.18)"/><rect x="166" y="136" width="66" height="22" rx="5" fill="rgba(255,255,255,.18)"/></g>
+                        <path class="av-x" d="M371.5 91H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <text class="av-t av-t--on" x="394" y="96">Website</text><text class="av-s" x="394" y="118">der sichtbare Teil</text>
+                    </g>
+                </svg>
             </div>
 
         </div>
