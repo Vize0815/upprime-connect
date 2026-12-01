@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Allgemeine Geschäftsbedingungen von Upprime Connect, Marke der Alexander Kroes e.U., Stand 12.10.2026.">
+    <title>AGB | Upprime Connect</title>
+    <link rel="canonical" href="https://upprime-connect.at/agb.html">
+    <!-- Symbol der Seite, es erscheint im Browsertab und im Google Ergebnis -->
+    <link rel="icon" href="./favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/png" href="./favicon-96.png" sizes="96x96">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+    <style>
+        @font-face {
+            font-family: 'DM Sans';
+            src: url('./fonts/dm-sans-latin-ext.woff2') format('woff2');
+            font-weight: 100 1000;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'DM Sans';
+            src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+            font-weight: 100 1000;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        @font-face {
+            font-family: 'Syne';
+            src: url('./fonts/syne-latin-ext.woff2') format('woff2');
+            font-weight: 400 800;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'Syne';
+            src: url('./fonts/syne-latin.woff2') format('woff2');
+            font-weight: 400 800;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        @font-face {
+            font-family: 'Kiona';
+            src: url('./fonts/Kiona-Regular.ttf') format('truetype');
+            font-weight: 400 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            --bg-primary: #05050A;
+            --bg-secondary: #0A0A16;
+            --accent: #9333EA;
+            --accent-light: #C084FC;
+            --accent-blue: #4F8EF7;
+            --text-primary: #F0F0FF;
+            --text-muted: #7878A0;
+            --text-body: #B4B4CC;
+            --border: rgba(255,255,255,0.07);
+            --card-bg: rgba(255,255,255,0.028);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-size: 106.25%; } /* 1rem = 17px, wie auf der Startseite */
+
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'DM Sans', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.02;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+        }
+
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: var(--bg-primary); }
+        ::-webkit-scrollbar-thumb { background: rgba(147,51,234,0.4); border-radius: 3px; }
+
+        .f-display { font-family: 'Kiona', 'Syne', sans-serif; letter-spacing: 0.02em; }
+
+        a {
+            color: var(--accent-light);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        a:hover { color: var(--accent); }
+
+        /* Top bar */
+        .imp-topbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(5,5,10,0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+        }
+        .imp-topbar-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .imp-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: 8px 14px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            transition: color 0.2s, border-color 0.2s, background 0.2s;
+        }
+        .imp-back:hover {
+            color: var(--text-primary);
+            border-color: rgba(147,51,234,0.35);
+            background: rgba(147,51,234,0.05);
+        }
+        .imp-brand {
+            font-family: 'Kiona', 'Syne', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--text-primary);
+        }
+
+        .imp-logo { display: block; line-height: 0; }
+        .imp-logo img { height: 116px; width: auto; aspect-ratio: 1/1; display: block; margin: -39px -28px -39px 0; }
+        @media (max-width: 640px) { .imp-logo img { height: 92px; margin: -27px -12px -27px 0; } }
+
+        /* Hero header */
+        .imp-hero {
+            position: relative;
+            padding: 88px 24px 64px;
+            overflow: hidden;
+        }
+        .imp-hero-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        .imp-blob-a {
+            position: absolute;
+            top: -160px;
+            left: -140px;
+            width: 460px;
+            height: 460px;
+            background: radial-gradient(circle, rgba(147,51,234,0.18) 0%, transparent 65%);
+            filter: blur(60px);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .imp-blob-b {
+            position: absolute;
+            top: 40px;
+            right: -180px;
+            width: 420px;
+            height: 420px;
+            background: radial-gradient(circle, rgba(79,142,247,0.11) 0%, transparent 65%);
+            filter: blur(70px);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .imp-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 7px 16px;
+            border: 1px solid rgba(147,51,234,0.28);
+            background: rgba(147,51,234,0.06);
+            border-radius: 999px;
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 22px;
+        }
+        .imp-pill svg { width: 8px; height: 8px; }
+        h1.imp-title {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: clamp(2.4rem, 6vw, 4.2rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .imp-lede {
+            color: var(--text-body);
+            font-size: 1.05rem;
+            max-width: 620px;
+            line-height: 1.72;
+        }
+        .imp-updated {
+            margin-top: 22px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-family: 'Kiona','Syne',sans-serif;
+            font-weight: 600;
+        }
+
+        /* TOC */
+        .imp-toc {
+            max-width: 900px;
+            margin: 0 auto 24px;
+            padding: 0 24px;
+        }
+        .imp-toc-inner {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 26px 28px;
+        }
+        .imp-toc-title {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .imp-toc-title::before {
+            content: '';
+            width: 20px;
+            height: 1px;
+            background: rgba(192,132,252,0.55);
+        }
+        .imp-toc ol {
+            list-style: none;
+            counter-reset: toc;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px 24px;
+        }
+        @media (max-width: 620px) {
+            .imp-toc ol { grid-template-columns: 1fr; }
+        }
+        .imp-toc li {
+            counter-increment: toc;
+            font-size: 0.9rem;
+        }
+        .imp-toc li a {
+            color: var(--text-body);
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            padding: 4px 0;
+        }
+        .imp-toc li a::before {
+            content: counter(toc, decimal-leading-zero);
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            letter-spacing: 0.08em;
+            min-width: 26px;
+        }
+        .imp-toc li a:hover { color: var(--text-primary); }
+
+        /* Main content */
+        main.imp-main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 24px 24px 120px;
+        }
+        section.imp-section {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            scroll-margin-top: 100px;
+        }
+        section.imp-section:first-child { border-top: none; padding-top: 8px; }
+
+        h2.imp-h2 {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        h2.imp-h2::before {
+            content: '';
+            width: 24px;
+            height: 1px;
+            background: rgba(192,132,252,0.55);
+        }
+        h2.imp-h2 .imp-h2-num {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            letter-spacing: 0.14em;
+        }
+
+        h3.imp-section-title {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            overflow-wrap: break-word;
+            hyphens: auto;
+        }
+
+        h4.imp-h4 {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            color: var(--text-primary);
+            margin-top: 22px;
+            margin-bottom: 8px;
+        }
+
+        p.imp-p {
+            color: var(--text-body);
+            font-size: 1rem;
+            line-height: 1.75;
+            max-width: 70ch;
+            margin-bottom: 14px;
+        }
+        p.imp-p:last-child { margin-bottom: 0; }
+
+        ul.imp-ul, ol.imp-ol {
+            color: var(--text-body);
+            font-size: 1rem;
+            line-height: 1.75;
+            padding-left: 24px;
+            margin-bottom: 14px;
+            max-width: 70ch;
+        }
+        ul.imp-ul li, ol.imp-ol li { margin-bottom: 8px; }
+        ul.imp-ul li::marker { color: var(--accent-light); }
+        ol.imp-ol li::marker { color: var(--accent-light); font-family: 'Kiona','Syne',sans-serif; font-weight: 700; }
+
+        /* Callout box */
+        .imp-callout {
+            background: rgba(147,51,234,0.06);
+            border: 1px solid rgba(147,51,234,0.22);
+            border-radius: 14px;
+            padding: 18px 22px;
+            margin: 20px 0;
+            max-width: 70ch;
+        }
+        .imp-callout-label {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .imp-callout-text {
+            color: var(--text-body);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Data card for service disclosures */
+        .imp-service-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 24px 26px;
+            margin: 20px 0;
+        }
+        .imp-service-card h4 {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+        .imp-service-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            font-family: 'Kiona','Syne',sans-serif;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .imp-service-meta span { display: inline-flex; align-items: center; gap: 6px; }
+        .imp-service-meta span::before {
+            content: '';
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: rgba(192,132,252,0.55);
+        }
+        .imp-service-card p {
+            color: var(--text-body);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .imp-service-card p:last-child { margin-bottom: 0; }
+
+        strong { color: var(--text-primary); font-weight: 600; }
+
+        /* Footer2 (matches Startseite) */
+        .ft2-grid { display: grid; gap: 48px; padding: 56px 0 40px; grid-template-columns: 1.3fr 1fr 1fr auto; }
+        @media (max-width: 768px) { .ft2-grid { grid-template-columns: 1fr 1fr !important; } }
+        @media (max-width: 520px) { .ft2-grid { grid-template-columns: 1fr !important; } }
+        .ft2-link {
+            color: var(--text-muted); font-size: 0.9rem; text-decoration: none;
+            transition: color 0.2s; cursor: pointer; display: block;
+            padding: 9px 8px; margin: -9px -8px;
+        }
+        .ft2-link:hover { color: var(--text-primary); }
+
+        /* Footer2 social icon button (matches Startseite) */
+        .ft2-socials { display: flex; gap: 12px; margin-top: 18px; }
+        .ft2-social {
+            width: 40px; height: 40px; border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+            background: transparent; display: inline-flex; align-items: center;
+            justify-content: center; color: var(--text-muted); cursor: pointer;
+            text-decoration: none; transition: border-color 0.2s, color 0.2s, background 0.2s;
+        }
+        .ft2-social:hover { border-color: rgba(147,51,234,0.4); color: var(--text-primary); background: rgba(147,51,234,0.06); }
+
+        /* ─── ProvenExpert Bewertungssiegel ─── */
+        .pe-karte {
+            display: inline-flex; flex-direction: column; gap: 8px;
+            width: 200px; padding: 16px 18px 18px;
+            border: 1px solid rgba(255,255,255,0.1); border-radius: 12px;
+            background: rgba(255,255,255,0.03);
+            text-decoration: none; color: var(--text-muted);
+            transition: border-color 0.2s, background 0.2s, transform 0.2s;
+        }
+        .pe-karte:hover {
+            border-color: rgba(147,51,234,0.4);
+            background: rgba(147,51,234,0.06);
+            transform: translateY(-2px);
+        }
+        .pe-wert {
+            font-family: 'Kiona','Syne',sans-serif; font-size: 1.5rem; font-weight: 700;
+            color: var(--text-primary); line-height: 1;
+        }
+        .pe-wert span { font-family: 'DM Sans', sans-serif; font-size: 0.78rem; font-weight: 400; color: var(--text-muted); text-transform: none; }
+        .pe-sterne { display: block; line-height: 0; }
+        .pe-zahl { font-size: 0.82rem; }
+
+
+        /* AGB */
+        .imp-topbar { overflow-x: clip; }
+        .imp-title { overflow-wrap: break-word; hyphens: manual; }
+        @media (max-width: 380px) { h1.imp-title { font-size: 2rem; } }
+        .agb-teil { font-family: 'Kiona','Syne',sans-serif; font-size: clamp(1.15rem, 3vw, 1.5rem); line-height: 1.3; margin: 56px 0 26px; padding: 16px 22px; border-radius: 14px; background: rgba(147,51,234,0.14); border: 1px solid rgba(147,51,234,0.3); color: var(--text-primary); }
+        .agb-sec { scroll-margin-top: 100px; }
+        .agb-abs { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; margin-top: 14px; scroll-margin-top: 100px; }
+        .agb-abs p { color: var(--text-body, #C0C0D8); line-height: 1.75; overflow-wrap: break-word; }
+        .agb-abs a { color: var(--accent-light); overflow-wrap: anywhere; }
+        .agb-nr { color: var(--accent-light); font-weight: 600; line-height: 1.75; }
+        .agb-lit { grid-template-columns: 32px minmax(0, 1fr); margin-left: 64px; }
+        .agb-tab { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .agb-tab th, .agb-tab td { text-align: left; vertical-align: top; padding: 13px 14px; border-bottom: 1px solid rgba(255,255,255,0.1); line-height: 1.5; color: var(--text-body, #C0C0D8); }
+        .agb-tab th { color: var(--text-primary); }
+        .agb-pdf { display: inline-flex; align-items: center; gap: 9px; margin-top: 20px; padding: 11px 20px; border-radius: 100px; border: 1px solid rgba(147,51,234,0.4); background: rgba(147,51,234,0.12); color: var(--text-primary); font-weight: 600; font-size: 0.94rem; text-decoration: none; }
+        .agb-pdf:hover { background: rgba(147,51,234,0.24); }
+        @media (max-width: 560px) { .agb-abs { grid-template-columns: 46px minmax(0, 1fr); } .agb-lit { grid-template-columns: 26px minmax(0, 1fr); margin-left: 46px; } .agb-tab th, .agb-tab td { padding: 11px 8px; font-size: 0.92rem; } }
+    </style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="imp-topbar">
+    <div class="imp-topbar-inner">
+        <a href="./index.html" class="imp-back">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Zurück zur Startseite
+        </a>
+        <a href="./index.html" class="imp-logo" aria-label="Upprime Connect Startseite"><img src="./upprime-connect-logo.png" alt="Upprime Connect" width="500" height="500" decoding="async"></a>
+    </div>
+</div>
+
+<!-- Hero header -->
+<header class="imp-hero">
+    <div class="imp-blob-a"></div>
+    <div class="imp-blob-b"></div>
+    <div class="imp-hero-inner">
+        <div class="imp-pill">
+            <svg viewBox="0 0 8 8" fill="none"><circle cx="4" cy="4" r="3" fill="currentColor"/></svg>
+            AGB
+        </div>
+        <h1 class="imp-title">Allgemeine Geschäfts&shy;bedingungen.</h1>
+        <p class="imp-lede">
+            für die Inanspruchnahme von Dienstleistungen von UPPRIME CONNECT. UPPRIME CONNECT ist eine Marke der Alexander Kroes e.U., FN 639208 m, UID ATU81332979.
+        </p>
+        <div class="imp-updated">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Stand: 12.10.2026
+        </div>
+        <div><a class="agb-pdf" href="./AGB_Upprime_Connect_Stand_12-10-2026.pdf" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            AGB als PDF
+        </a></div>
+    </div>
+</header>
+
+<!-- Table of contents -->
+<div class="imp-toc">
+    <div class="imp-toc-inner">
+        <div class="imp-toc-title">Inhalt</div>
+        <ol>
+            <li><a href="#p1">Geltungsbereich der Allgemeinen Geschäftsbedingungen</a></li>
+            <li><a href="#p2">Vertragsabschluss</a></li>
+            <li><a href="#p3">Vertragsdauer &amp; Kündigungsfristen</a></li>
+            <li><a href="#p4">Honorar, Preise &amp; Zahlung</a></li>
+            <li><a href="#p5">Termine</a></li>
+            <li><a href="#p6">Projektarbeiten</a></li>
+            <li><a href="#p7">Consulting Dienstleistungen</a></li>
+            <li><a href="#p8">Webhosting</a></li>
+            <li><a href="#p9">Wartung &amp; Support</a></li>
+            <li><a href="#p10">Mitwirkungspflicht des Kunden</a></li>
+            <li><a href="#p11">Schutzrechte Dritter</a></li>
+            <li><a href="#p12">Gewährleistung</a></li>
+            <li><a href="#p13">Haftung &amp; Schadenersatz</a></li>
+            <li><a href="#p14">Verschwiegenheitspflicht</a></li>
+            <li><a href="#p15">Eigentumsvorbehalt</a></li>
+            <li><a href="#p16">Widerrufsrecht für Verbraucher</a></li>
+            <li><a href="#p17">Datenschutz</a></li>
+            <li><a href="#p18">Schlussbestimmungen</a></li>
+            <li><a href="#anhang">Anhang Stundensätze</a></li>
+        </ol>
+    </div>
+</div>
+
+<main class="imp-main">
+
+    <h2 class="agb-teil">A. ALLGEMEINE BESTIMMUNGEN</h2>
+
+    <section class="imp-section agb-sec" id="p1">
+        <h3 class="imp-section-title">§ 1 Geltungsbereich der Allgemeinen Geschäftsbedingungen</h3>
+        <div class="agb-abs" id="p1-1"><span class="agb-nr">1.1</span><p>Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für sämtliche Dienstleistungen und Warenbestellungen, die UPPRIME CONNECT für ihre Kunden erbringt. Entgegenstehende oder von diesen AGB abweichende Bedingungen des Kunden erkennt UPPRIME CONNECT nicht an, es sei denn, UPPRIME CONNECT hat ausdrücklich und schriftlich ihrer Geltung zugestimmt. Abweichungen von diesen AGB können nur in schriftlicher Form vereinbart werden.</p></div>
+        <div class="agb-abs" id="p1-2"><span class="agb-nr">1.2</span><p>Diese AGB gelten bis zur Herausgabe neuer AGB durch UPPRIME CONNECT auch für alle zukünftigen Geschäftsfälle zwischen UPPRIME CONNECT und dem Kunden, selbst wenn diese ohne Hinweis auf diese AGB zustande kommen. Maßgeblich ist jeweils die zum Zeitpunkt des Vertragsabschlusses gültige Fassung.</p></div>
+        <div class="agb-abs" id="p1-3"><span class="agb-nr">1.3</span><p>UPPRIME CONNECT behält sich vor, diese AGB jederzeit unter Wahrung einer angemessenen Ankündigungsfrist von mindestens 4 Wochen zu ändern. Widerspricht der Kunde nicht innerhalb von 4 Wochen nach Bekanntgabe der Veröffentlichung, so gelten die abgeänderten AGB als angenommen. In der Ankündigung wird gesondert auf die Bedeutung der vierwöchigen Frist hingewiesen. Widerspricht der Kunde der Änderung der AGB, bleibt das Vertragsverhältnis auf Grundlage der vorherigen AGB bestehen; UPPRIME CONNECT behält sich diesfalls aber das Recht vor, den Vertrag unter Einhaltung der vereinbarten Kündigungsfristen zu kündigen.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p2">
+        <h3 class="imp-section-title">§ 2 Vertragsabschluss</h3>
+        <div class="agb-abs" id="p2-1"><span class="agb-nr">2.1</span><p>Angebote von UPPRIME CONNECT sind freibleibend. Ein Auftrag gilt erst durch eine schriftliche Auftragsbestätigung von UPPRIME CONNECT oder tatsächliche Leistungserbringung durch UPPRIME CONNECT als angenommen.</p></div>
+        <div class="agb-abs" id="p2-2"><span class="agb-nr">2.2</span><p>Grundlage der Geschäftsbeziehungen ist der jeweilige Auftrag, in dem alle vereinbarten Warenbestellungen bzw Dienstleistungen, allenfalls eine erläuternde Leistungsbeschreibung sowie das Entgelt festgehalten werden. Bei Dauerschuldverhältnissen werden auch der Beginn der Leistungserbringung, die Vertragsdauer sowie Kündigungsfristen bzw ein allfälliger Kündigungsverzicht im Auftrag festgehalten.</p></div>
+        <div class="agb-abs" id="p2-3"><span class="agb-nr">2.3</span><p>Mit Vertragsunterzeichnung bzw Auftragserteilung erklärt der Kunde, dass die vertragsgegenständliche Warenbestellung bzw Dienstleistung und Leistungsbeschreibung von ihm geprüft wurde und die vereinbarten Leistungen seinen Bedürfnissen entsprechen.</p></div>
+        <div class="agb-abs" id="p2-4"><span class="agb-nr">2.4</span><p>Von Angestellten oder Beauftragten von UPPRIME CONNECT gemachte Zusicherungen sind unerheblich, soweit sie nicht von UPPRIME CONNECT schriftlich bestätigt werden.</p></div>
+        <div class="agb-abs" id="p2-5"><span class="agb-nr">2.5</span><p>Offensichtliche Irrtümer, Druck-, Rechen-, Schreib- und Kalkulationsfehler sind für UPPRIME CONNECT nicht verbindlich und geben dem Kunden keinen Anspruch auf Schadenersatz.</p></div>
+        <div class="agb-abs" id="p2-6"><span class="agb-nr">2.6</span><p>Ohne vorherige, schriftliche Zustimmung von UPPRIME CONNECT ist der Kunde nicht berechtigt, Rechte und Pflichten aus einem Vertragsverhältnis mit UPPRIME CONNECT auf einen Dritten zu übertragen.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p3">
+        <h3 class="imp-section-title">§ 3 Vertragsdauer &amp; Kündigungsfristen</h3>
+        <div class="agb-abs" id="p3-1"><span class="agb-nr">3.1</span><p>Zwischen den Vertragspartnern abgeschlossene Verträge über den Bezug von Dienstleistungen oder sonstige Dauerschuldverhältnisse sind auf unbestimmte Zeit oder die vereinbarte bestimmte Zeit abgeschlossen. Wird im Auftrag keine bestimmte Vertragsdauer festgehalten, gilt der Vertrag auf unbestimmte Zeit abgeschlossen und kann schriftlich unter Einhaltung einer Kündigungsfrist von zwei Monaten zum Monatsletzten gekündigt werden. Ist eine bestimmte Vertragsdauer vorgesehen, verlängert sich das Vertragsverhältnis automatisch jeweils um die ursprüngliche Vertragsdauer, sofern sie nicht von einem Teil durch schriftliche Kündigung unter Einhaltung einer Kündigungsfrist von zwei Monaten vor dem Vertragsende schriftlich gekündigt wird. Verbraucher werden auf ihr Kündigungsrecht und die im Fall der Nichtausübung eintretenden Rechtsfolgen (Vertragsverlängerung) ausdrücklich und rechtzeitig vor Beginn der zweimonatigen Kündigungsfrist hingewiesen.</p></div>
+        <div class="agb-abs" id="p3-2"><span class="agb-nr">3.2</span><p>Wenn ein Kündigungsverzicht für einen bestimmten Zeitraum vereinbart ist, kann eine ordentliche Kündigung seitens des Kunden erst wirksam ausgesprochen werden, sobald dieser Zeitraum ab dem Vertragsbeginn vollständig verstrichen ist.</p></div>
+        <div class="agb-abs" id="p3-3"><span class="agb-nr">3.3</span><p>Beide Vertragspartner haben die Möglichkeit, das Vertragsverhältnis bei Vorliegen eines wichtigen Grundes außerordentlich mit sofortiger Wirkung zu kündigen. Als wichtiger Grund zur Auflösung für UPPRIME CONNECT gelten insbesondere:</p></div>
+        <div class="agb-abs agb-lit"><span class="agb-nr">a)</span><p>ein qualifizierter Zahlungsverzug des Kunden trotz Mahnung und Nachfristsetzung von 14 Tagen;</p></div>
+        <div class="agb-abs agb-lit"><span class="agb-nr">b)</span><p>ein Verstoß gegen gesetzliche Vorschriften, behördliche Auflagen oder vertragliche Bestimmungen durch den Kunden;</p></div>
+        <div class="agb-abs agb-lit"><span class="agb-nr">c)</span><p>die Nutzung eines zur Verfügung gestellten Zuganges (zB Hosting-, E-Mail- oder sonstigen Accounts) für rechts- oder sittenwidrige Zwecke, insbesondere Spamming (Übermittlung ungewollter Nachrichten), Phishing (Herstellung gefälschter E-Mails zur Gewinnung von Daten des Empfängers) oder Versenden von Viren oder Schadsoftware;</p></div>
+        <div class="agb-abs agb-lit"><span class="agb-nr">d)</span><p>die nicht erfolgte Mitwirkungspflicht des Kunden an der Leistungserbringung durch UPPRIME CONNECT (siehe dazu § 10) trotz Setzung einer angemessenen Nachfrist;</p></div>
+        <div class="agb-abs agb-lit"><span class="agb-nr">e)</span><p>wenn der Kunde durch mangelnde Sicherheitsvorkehrungen zulässt, dass von UPPRIME CONNECT gehostete, aber vom Kunden selbst verwaltete Websites wiederholt gehackt werden.</p></div>
+        <div class="agb-abs" id="p3-4"><span class="agb-nr">3.4</span><p>UPPRIME CONNECT kann nach ihrem eigenen Ermessen anstelle der unmittelbaren Vertragsauflösung die laufende Leistungserbringung unterbrechen und den Kunden auffordern, den wichtigen Grund der Vertragsauflösung binnen angemessener Frist zu beseitigen. Der Kunde hat den Aufwand der Leistungsunterbrechung in Höhe von EUR 30,00 zu ersetzen, wobei sich UPPRIME CONNECT die Geltendmachung eines höheren Aufwandersatzes vorbehält. Bei Verdacht von Rechtsverletzungen auf gehosteten Websites oder durch einen E-Mail-Account darf UPPRIME CONNECT diesen Inhalt entfernen bzw den Zugriff sperren. UPPRIME CONNECT wird den Kunden über derartige Maßnahmen in Kenntnis setzen. Der Kunde kann daraus keine (Schadenersatz-)Ansprüche ableiten.</p></div>
+        <div class="agb-abs" id="p3-5"><span class="agb-nr">3.5</span><p>Sämtliche Fälle der außerordentlichen Kündigung, die aus einem Grund erfolgen, die der Sphäre des Kunden zuzurechnen sind, lassen den Anspruch von UPPRIME CONNECT auf das Entgelt für die vertraglich vorgesehene Vertragsdauer bis zum nächstmöglichen Kündigungstermin und auf die Geltendmachung von Schadenersatzansprüchen unberührt. UPPRIME CONNECT muss sich dabei nicht anrechnen lassen, was sie sich durch vorzeitige Vertragsbeendigung erspart oder durch anderweitige Verwendung ihrer Kapazitäten erworben hat oder erwerben hätte können.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p4">
+        <h3 class="imp-section-title">§ 4 Honorar, Preise &amp; Zahlung</h3>
+        <div class="agb-abs" id="p4-1"><span class="agb-nr">4.1</span><p>Die Höhe des Entgelts wird im Auftrag von UPPRIME CONNECT ausgewiesen und versteht sich im Zweifel exklusive Umsatzsteuer. UPPRIME CONNECT wird die Umsatzsteuer auf Rechnungen separat ausweisen. Die genannten Preise verstehen sich ab Geschäftssitz bzw -stelle von UPPRIME CONNECT.</p></div>
+        <div class="agb-abs" id="p4-2"><span class="agb-nr">4.2</span><p>Kostenvoranschläge von UPPRIME CONNECT sind stets unverbindlich. Wenn abzusehen ist, dass die tatsächlichen Kosten die schriftlich veranschlagten um mehr als 15 % übersteigen, wird UPPRIME CONNECT den Kunden auf die höheren Kosten hinweisen. Die angezeigte Kostenüberschreitung gilt als genehmigt, wenn der Kunde nicht binnen drei Tagen schriftlich widerspricht. Für Kostenüberschreitungen bis 15 % ist eine gesonderte Verständigung nicht erforderlich, wobei diese Kosten ohne Weiteres in Rechnung gestellt werden können.</p></div>
+        <div class="agb-abs" id="p4-3"><span class="agb-nr">4.3</span><p>Kostenvoranschläge von UPPRIME CONNECT sind entgeltlich. Ein für den Kostenvoranschlag bezahltes Entgelt wird gutgeschrieben, wenn aufgrund dieses Kostenvoranschlags der Auftrag erteilt wird.</p></div>
+        <div class="agb-abs" id="p4-4"><span class="agb-nr">4.4</span><p>Der Honoraranspruch von UPPRIME CONNECT entsteht für jede einzelne erbrachte Leistung. Dies gilt auch für alle Leistungen von UPPRIME CONNECT, die aus einem von ihr nicht zu vertretenden Grund nicht zur bestimmungsgemäßen Umsetzung gelangen. Alle auftragsbezogenen Leistungen, die nicht ausdrücklich durch ein allenfalls vereinbartes Pauschalhonorar abgegolten sind, werden gesondert entlohnt.</p></div>
+        <div class="agb-abs" id="p4-5"><span class="agb-nr">4.5</span><p>UPPRIME CONNECT ist jederzeit berechtigt, sowohl für das vereinbarte Honorar als auch für Barauslagen Vorauszahlungen zu verlangen. Für Barauslagen sind angemessene Vorauszahlungen mit Auftragserteilung fällig. UPPRIME CONNECT ist berechtigt, die Dienstleistungen monatsweise abzurechnen.</p></div>
+        <div class="agb-abs" id="p4-6"><span class="agb-nr">4.6</span><p>UPPRIME CONNECT behält sich beim Webhosting und anderen Dauerschuldverhältnissen eine Änderung der Entgelte bei Änderungen der Registrierungskosten bei der/den relevanten Registrierungsstelle(n) vor.</p></div>
+        <div class="agb-abs" id="p4-7"><span class="agb-nr">4.7</span><p>Sämtliche Entgelte sind wertgesichert nach dem von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder einem Folgeindex. Basiszahl für die Indexberechnung ist der Monat des Vertragsabschlusses. Die jeweilige Indexanpassung kann jährlich im Monat des Vertragsabschlusses erfolgen. Die Nichtgeltendmachung der Indexanpassung bedeutet keinen Verzicht auf die Geltendmachung von Preiserhöhungen.</p></div>
+        <div class="agb-abs" id="p4-8"><span class="agb-nr">4.8</span><p>Rechnungen sind nach vereinbarten Zahlungskonditionen fällig.</p></div>
+        <div class="agb-abs" id="p4-9"><span class="agb-nr">4.9</span><p>Bei Verzug ist UPPRIME CONNECT berechtigt, Verzugszinsen in Höhe von 12 % gegenüber Kunden, die Unternehmer sind, zu verlangen. Kunden, die Verbraucher sind, haben Verzugszinsen in gesetzlicher Höhe zu leisten. Bei Überschreiten des Zahlungsziels behält es sich UPPRIME CONNECT vor, Mahngebühren in der Höhe von EUR 40,00 netto für Mahnungen und sämtliche anfallenden Kosten für Betreibungsschritte durch Dritte (Rechtsanwaltskosten bzw Kosten von Inkassobüros) nach dem jeweils geltenden Rechtsanwaltstarif bzw nach den Bestimmungen der Inkassogebührenverordnung zu verrechnen.</p></div>
+        <div class="agb-abs" id="p4-10"><span class="agb-nr">4.10</span><p>Die Einhaltung der vereinbarten Zahlungstermine bildet eine wesentliche Bedingung für die Vertragserfüllung durch UPPRIME CONNECT. Die Nichteinhaltung der vereinbarten Zahlungen berechtigt UPPRIME CONNECT, die laufende Leistungserbringung binnen 14 Tagen nach schriftlichem Hinweis einzustellen und vom Vertrag zurückzutreten. Alle damit verbundenen Kosten sowie der bei UPPRIME CONNECT entstandene Gewinnentgang sind vom Kunden zu tragen.</p></div>
+        <div class="agb-abs" id="p4-11"><span class="agb-nr">4.11</span><p>Werden die Zahlungsbedingungen nicht eingehalten oder Umstände bekannt, die geeignet sind, die Kreditwürdigkeit des Kunden zu mindern, berechtigt dies UPPRIME CONNECT, für noch ausstehende Leistungen Vorauszahlungen oder eine angemessene Sicherheitsleistung zu verlangen.</p></div>
+        <div class="agb-abs" id="p4-12"><span class="agb-nr">4.12</span><p>Bis zur vollständigen Bezahlung werden nur mit dem Zahlungsziel befristete Werknutzungsbewilligungen bzw Werknutzungsrechte an schutzrechtsfähigen Werken eingeräumt. Eine allfällige Fristverlängerung hat der Kunde vor Ablauf der Frist bei UPPRIME CONNECT zu erwirken. Der Ablauf der befristeten Werknutzungsbewilligung bzw Werknutzungsrechts aufgrund einer nicht termingerechten Zahlung sämtlicher zum Zeitpunkt der Lieferung bestehender oder später entstehender Forderungen aus diesem Vertragsverhältnis lässt die vollständige Zahlungspflicht des Kunden unberührt.</p></div>
+        <div class="agb-abs" id="p4-13"><span class="agb-nr">4.13</span><p>Zahlungen können mit schuldbefreiender Wirkung nur an UPPRIME CONNECT direkt geleistet werden. Sind mehrere Forderungen gegen den Kunden offen, so werden Zahlungen des Kunden auf die jeweils älteste Forderung angerechnet. Die Anrechnung erfolgt stets zunächst auf allfällige Kosten, dann auf die Zinsen und zuletzt auf die Hauptforderung.</p></div>
+        <div class="agb-abs" id="p4-14"><span class="agb-nr">4.14</span><p>Ein Aufrechnungsrecht steht dem Kunden nur bei Zahlungsunfähigkeit von UPPRIME CONNECT sowie schriftlich anerkannten oder rechtskräftig festgestellten Forderungen zu. Kunden, die Verbraucher sind, können darüber hinaus auch mit Forderungen aufrechnen, die im rechtlichen Zusammenhang mit der Verbindlichkeit des Verbrauchers stehen. Kunden, die Unternehmer sind, kommt kein Zurückbehaltungsrecht von Zahlungen zu. Kunden, die Verbraucher sind, dürfen Zahlungen nur dann zurückhalten, wenn UPPRIME CONNECT ihre Leistung nicht vertragsgemäß erbringt oder die Erbringung durch ihre schlechten Vermögensverhältnisse, die dem Verbraucher zur Zeit der Vertragsschließung weder bekannt waren noch bekannt sein mussten, gefährdet ist.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p5">
+        <h3 class="imp-section-title">§ 5 Termine</h3>
+        <div class="agb-abs" id="p5-1"><span class="agb-nr">5.1</span><p>UPPRIME CONNECT ist bemüht, vereinbarte Termine und Fristen einzuhalten. Werden Termine und Fristen nicht ausdrücklich als verbindlich vereinbart, sind sie für UPPRIME CONNECT unverbindlich. Die Nichteinhaltung eines verbindlichen Termins / einer verbindlichen Frist berechtigt den Kunden erst dann zur Geltendmachung ihm gesetzlich zustehender Rechte, wenn eine nach schriftlicher Mahnung eingeräumte Nachfrist von mindestens 14 Tagen ungenutzt verstrichen ist. Allfällige daraus entstehende Ansprüche aus den Titeln der Gewährleistung oder Schadenersatz bestehen nur bei Vorsatz oder grober Fahrlässigkeit von UPPRIME CONNECT. Unabwendbare oder unvorhersehbare Ereignisse – insbesondere Verzögerungen bei deren Beauftragten – lassen keine Verzugsfolgen entstehen.</p></div>
+    </section>
+
+    <h2 class="agb-teil">B. LEISTUNGEN VON UPPRIME CONNECT</h2>
+
+    <section class="imp-section agb-sec" id="p6">
+        <h3 class="imp-section-title">§ 6 Projektarbeiten</h3>
+        <div class="agb-abs" id="p6-1"><span class="agb-nr">6.1</span><p>UPPRIME CONNECT bietet seinen Kunden diverse Projektarbeiten, insbesondere Webdesign, Graphikdesign, SEO, Web-Programmierung und Updates für Websites, an. Der Umfang und Inhalt von im Rahmen beauftragter Projektarbeiten zu erbringenden Dienstleistungen von UPPRIME CONNECT werden im Auftrag näher definiert.</p></div>
+        <div class="agb-abs" id="p6-2"><span class="agb-nr">6.2</span><p>UPPRIME CONNECT wird ihre Leistungen in enger Zusammenarbeit mit dem Kunden erbringen. Der Kunde wird UPPRIME CONNECT durch seine ausreichende und zeitnahe Mitwirkung die rechtzeitige und vollständige Leistungserbringung ermöglichen (siehe dazu auch § 10). Bei Bedarf benennen UPPRIME CONNECT und der Kunde je einen Projektleiter zur Abwicklung des Projekts. Diese entscheiden gemeinsam über die Abwicklung des Projekts.</p></div>
+        <div class="agb-abs" id="p6-3"><span class="agb-nr">6.3</span><p>Beide Vertragspartner sind verpflichtet, einander über Umstände gleich welcher Art, die den Projektfortschritt wesentlich behindern, unverzüglich zu informieren. Das gilt unabhängig davon, ob sie im jeweils eigenen Verantwortungsbereich, beim anderen Vertragspartner oder bei Dritten liegen. UPPRIME CONNECT und der Kunde werden in einem solchen Fall einvernehmlich über zweckmäßige Maßnahmen entscheiden, um dem ursprünglichen Projektziel so nahe wie möglich zu kommen.</p></div>
+        <div class="agb-abs" id="p6-4"><span class="agb-nr">6.4</span><p>Die Ausarbeitung individueller Projekte erfolgt nach Art und Umfang der vom Kunden vollständig zur Verfügung gestellten bindenden Informationen, Unterlagen und Hilfsmittel. Der Kunde hat die rechtliche, vor allem die datenschutz-, urheber- und verwaltungsrechtliche Zulässigkeit aller im Projekt gesetzten Maßnahmen selbst zu überprüfen bzw überprüfen zu lassen (vgl dazu § 11).</p></div>
+        <div class="agb-abs" id="p6-5"><span class="agb-nr">6.5</span><p>Für den Fall, dass der Kunde Hardware, Betriebssysteme odgl von Dritten bezieht, wird UPPRIME CONNECT über Aufforderung eine Beurteilung der grundsätzlichen Eignung dieser Einrichtungen für die angestrebten Ziele abgeben. Leistungen wie etwa Aufwand für Tests, Einrichtungsarbeiten an diesen Einrichtungen des Kunden udgl werden nach tatsächlichem Aufwand verrechnet, wenn sie nicht ausdrücklich im Leistungsinhalt des Auftrags enthalten sind.</p></div>
+        <div class="agb-abs" id="p6-6"><span class="agb-nr">6.6</span><p>Der Kunde trägt Kosten und Risiken für den laufenden Betrieb der Einrichtungen selbst, dazu gehören auch technisch und organisatorisch angemessene Datensicherung, Schutz gegen unberechtigte Zugriffe und Virenbefall.</p></div>
+        <div class="agb-abs" id="p6-7"><span class="agb-nr">6.7</span><p>UPPRIME CONNECT wird dem Kunden die Projektarbeit nach Fertigstellung zur Verfügung stellen. Eine Abnahme des Projekts durch den Kunden erfolgt sodann in maximal zwei Korrekturrunden. In einer Korrekturrunde hat der Kunde binnen zwei Wochen ab Zurverfügungstellung des Projektinhalts durch UPPRIME CONNECT gebündelt und schriftlich auf seine Änderungswünsche hinzuweisen. Dies gilt insbesondere für programmierte Websites und für beauftragte Updates dieser Websites. UPPRIME CONNECT wird die Änderungswünsche des Kunden einarbeiten und dem Kunden den überarbeiteten Projektinhalt zur Verfügung stellen. Erfolgt binnen der zweiwöchigen Frist ab Zurverfügungstellung der Projektarbeit keine Rückmeldung des Kunden, gelten die Projektinhalte als inhaltlich freigegeben und abgenommen.</p></div>
+        <div class="agb-abs" id="p6-8"><span class="agb-nr">6.8</span><p>Falls sich die Abnahme des Projekts ohne Verschulden von UPPRIME CONNECT über die vereinbarten Termine hinaus verzögert, haftet UPPRIME CONNECT nicht für den daraus resultierenden Terminverzug.</p></div>
+        <div class="agb-abs" id="p6-9"><span class="agb-nr">6.9</span><p>Änderungswünsche oder Änderungen der Vorgaben, die nach Abnahme vom Kunden bekannt gegeben werden, verursachen Mehraufwand. Deshalb werden solche Änderungswünsche von UPPRIME CONNECT hinsichtlich ihrer Auswirkungen auf Qualität, Aufwand und Termine überprüft. Der Aufwand für die Prüfung kann gesondert in Rechnung gestellt werden. Falls der Änderungswunsch durchführbar ist, wird das Ergebnis dem Kunden als Änderungs- oder Zusatzangebot übermittelt. Bis zur Beauftragung wird das Projekt nach den alten Vorgaben fortgeführt.</p></div>
+        <div class="agb-abs" id="p6-10"><span class="agb-nr">6.10</span><p>Dienstleistungen, die UPPRIME CONNECT über den ursprünglich vereinbarten Umfang hinaus auf Wunsch des Kunden erbringt, werden zu den zum Zeitpunkt der Leistungserbringung aktuell gültigen Stundensätzen von UPPRIME CONNECT abgerechnet.</p></div>
+        <div class="agb-abs" id="p6-11"><span class="agb-nr">6.11</span><p>Dienstleistungen werden innerhalb der normalen Arbeitszeit von UPPRIME CONNECT (Montag bis Donnerstag 09:00 – 12:00 Uhr und 13:00 – 18:00 Uhr, Freitag 09:00 – 12:00 Uhr) erbracht. Erfolgt ausnahmsweise und auf Wunsch des Kunden eine Leistungserbringung außerhalb der normalen Arbeitszeit, werden die Mehrkosten gesondert in Rechnung gestellt. Außerhalb der normalen Arbeitszeit gilt der doppelte aktuell gültige Stundensatz.</p></div>
+        <div class="agb-abs" id="p6-12"><span class="agb-nr">6.12</span><p>Etwa auftretende Mängel, das sind Abweichungen vom schriftlich vereinbarten Vertragsinhalt, sind UPPRIME CONNECT vom Kunden ausreichend dokumentiert schriftlich zu melden. UPPRIME CONNECT ist um ehest mögliche Mängelbehebung bemüht. Im Übrigen gelten die Bestimmungen des § 12 zur Gewährleistung.</p></div>
+        <div class="agb-abs" id="p6-13"><span class="agb-nr">6.13</span><p>Sofern nicht ausdrücklich anders vereinbart, sind Projektleistungen von UPPRIME CONNECT nur mit Hard- und Software auf dem aktuellen Stand der Technik kompatibel. Insbesondere bei Webbrowsern kann grundsätzlich nur eine Kompatibilität der Projektleistungen mit aktuellen Versionen gängiger Webbrowser gewährleistet werden. Wünscht der Kunde eine Kompatibilität mit veralteter Hard- oder Software, ist dies UPPRIME CONNECT vorab mitzuteilen und gesondert zu vereinbaren.</p></div>
+        <div class="agb-abs" id="p6-14"><span class="agb-nr">6.14</span><p>Der Kunde hat bei Projektarbeiten keinen Anspruch auf Herausgabe des entsprechenden Quellcodes.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p7">
+        <h3 class="imp-section-title">§ 7 Consulting Dienstleistungen</h3>
+        <div class="agb-abs" id="p7-1"><span class="agb-nr">7.1</span><p>UPPRIME CONNECT bietet seinen Kunden diverse Consulting-Dienstleistungen an. UPPRIME CONNECT kommt seinen vertraglichen Verpflichtungen nach, wenn sie sich nach besten Kräften bemüht, unter Ausnutzung des Stands von Wissenschaft und Technik und unter Verwertung der eigenen Kenntnisse und Erfahrungen das bestmögliche Ergebnis zu erzielen.</p></div>
+        <div class="agb-abs" id="p7-2"><span class="agb-nr">7.2</span><p>Der Umfang und Inhalt der Beratungsleistungen von UPPRIME CONNECT werden im Auftrag definiert.</p></div>
+        <div class="agb-abs" id="p7-3"><span class="agb-nr">7.3</span><p>UPPRIME CONNECT benötigt für die Ausführung des Auftrags alle sachbezogenen Informationen und Unterlagen über die der Kunde verfügt, um eine fundierte Beurteilung und eine Empfehlung für das weitere Vorgehen abgeben zu können. Der Kunde verpflichtet sich, die bei ihm vorhandenen technischen und wirtschaftlichen Informationen sowie Unterlagen rechtzeitig und ohne besondere Aufforderung zur Verfügung zu stellen, soweit dies zur zweckmäßigen Durchführung des Auftrags erforderlich ist. Die nach gründlichem Nachfragen erhaltenen Informationen kann UPPRIME CONNECT ungeprüft zur Grundlage ihres weiteren Vorgehens machen, sofern ein Irrtum des Kunden bzw eine Fehlinformation des Kunden für UPPRIME CONNECT nicht von vornherein offenkundig erkennbar ist.</p></div>
+        <div class="agb-abs" id="p7-4"><span class="agb-nr">7.4</span><p>Consulting-Dienstleistungen werden innerhalb der normalen Arbeitszeit von UPPRIME CONNECT erbracht. Erfolgt ausnahmsweise und auf Wunsch des Kunden eine Leistungserbringung außerhalb der normalen Arbeitszeit, werden die Mehrkosten gesondert nach den aktuellen Stundensätzen in Rechnung gestellt. Außerhalb der normalen Arbeitszeit gilt der doppelte aktuell gültige Stundensatz.</p></div>
+        <div class="agb-abs" id="p7-5"><span class="agb-nr">7.5</span><p>Die Kosten für Fahrt-, Tag- und Nächtigungsgelder werden dem Kunden gesondert in Rechnung gestellt.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p8">
+        <h3 class="imp-section-title">§ 8 Webhosting</h3>
+        <div class="agb-abs" id="p8-1"><span class="agb-nr">8.1</span><p>UPPRIME CONNECT bietet seinen Kunden neben Projekten (§ 6) und Consulting-Dienstleistungen (§ 7) auch die Erbringung von Dienstleistungen im Bereich Webhosting an. Dazu zählen insbesondere das Zurverfügungstellen von Webspace, das Zurverfügungstellen und die Verwaltung von Domains, Shared-Hosting, Zurverfügungstellen von E-Mail-Postfächern, das Zurverfügungstellen eines virtuellen oder dedizierten Servers oder von SSL-Zertifikaten.</p></div>
+        <div class="agb-abs" id="p8-2"><span class="agb-nr">8.2</span><p>Umfang und Dauer des beauftragten Webhostings sowie das monatliche Entgelt werden im Auftrag festgehalten.</p></div>
+        <div class="agb-abs" id="p8-3"><span class="agb-nr">8.3</span><p>UPPRIME CONNECT ist berechtigt, das Entgelt für das Webhosting monatlich im Vorhinein in Rechnung zu stellen.</p></div>
+        <div class="agb-abs" id="p8-4"><span class="agb-nr">8.4</span><p>UPPRIME CONNECT vermittelt und reserviert eine gewünschte Domain im Namen und auf Rechnung des Kunden, sofern die Domain noch nicht vergeben ist. Die Domain wird für .at, .co.at und .or.at-Adressen von der Registrierungsstelle nic.at eingerichtet, für sonstige Adressen von der jeweils zuständigen Registrierungsstelle. Sofern nichts anderes vereinbart ist, fungiert UPPRIME CONNECT hinsichtlich der von nic.at verwalteten Domains auf die Dauer dieses Vertrages als Rechnungsstelle, das Vertragsverhältnis für die Errichtung und Führung der Domain besteht jedoch jedenfalls zwischen dem Kunden und der Registrierungsstelle direkt. Der Kunde wird hiermit darauf hingewiesen, dass die Allgemeinen Vertragsbedingungen der nic.at (abrufbar unter <a href="https://www.nic.at" target="_blank" rel="noopener">https://www.nic.at</a>) bzw der ansonsten jeweils zuständigen Registrierungsstelle gelten. Die Registrierungsgebühr ist in den Beträgen, die UPPRIME CONNECT dem Kunden verrechnet, enthalten, sofern keine abweichende Vereinbarung getroffen wird (siehe dazu auch § 4.6).</p></div>
+        <div class="agb-abs" id="p8-5"><span class="agb-nr">8.5</span><p>Der Kunde nimmt zur Kenntnis, dass der Vertrag des Kunden mit der Registrierungsstelle der Domain nicht automatisch endet, wenn der Vertrag mit UPPRIME CONNECT aufgelöst wird, sondern der Kunde diesen vielmehr eigens bei der Registrierungsstelle kündigen muss. Auf ausdrücklichen Wunsch des Kunden sendet UPPRIME CONNECT dem Kunden das richtige Kündigungsformular zu.</p></div>
+        <div class="agb-abs" id="p8-6"><span class="agb-nr">8.6</span><p>Bei Firewalls, die von UPPRIME CONNECT errichtet, betrieben und/oder überprüft werden, geht UPPRIME CONNECT mit größtmöglicher Sorgfalt im Rahmen des jeweiligen Stands der Technik vor. UPPRIME CONNECT weist allerdings darauf hin, dass absolute Sicherheit durch Firewall-Systeme nicht erreicht werden kann. Firewalls können in Ausnahmefällen auch den Zugang zu Websites sperren, von denen tatsächlich keine Gefahr ausgeht. In all diesen Fällen haftet UPPRIME CONNECT für Schäden nur bei Vorsatz und grober Fahrlässigkeit (vgl § 13), jedenfalls aber nicht, wenn die Firewall dem Stand der Technik entspricht.</p></div>
+        <div class="agb-abs" id="p8-7"><span class="agb-nr">8.7</span><p>Der Kunde akzeptiert die in den jeweiligen Leistungsbeschreibungen vereinbarten Volumsbegrenzungen. Bei einer Überschreitung einer Begrenzung behält sich UPPRIME CONNECT eine Verrechnung der über das gesetzte Limit hinausgehenden Einheiten nach dem aktuellen Volumspreis vor.</p></div>
+        <div class="agb-abs" id="p8-8"><span class="agb-nr">8.8</span><p>Der Kunde nimmt zur Kenntnis, dass die Nutzung des Internet, insbesondere das Aufrufen von Links und Anhängen in E-Mails und das selbständige Verwalten von Websites, mit Unsicherheiten verbunden ist (zB Viren, trojanische Pferde, Angriffe von Hackern etc).UPPRIME CONNECT kann für Schäden aus Obengenanntem keine Haftung übernehmen.</p></div>
+        <div class="agb-abs" id="p8-9"><span class="agb-nr">8.9</span><p>Der Kunde wird ausdrücklich darauf verwiesen, dass bei Beendigung des Vertragsverhältnisses, aus welchem Grund auch immer, UPPRIME CONNECT zur Fortsetzung der vereinbarten Dienstleistung nicht mehr verpflichtet ist. UPPRIME CONNECT ist daher zum Löschen gespeicherter oder abrufbereit gehaltener Inhaltsdaten berechtigt. Der rechtzeitige Abruf, die Speicherung und Sicherung von Inhaltsdaten vor Beendigung des Vertragsverhältnisses liegt daher in der alleinigen Verantwortung des Kunden. Auf Wunsch des Kunden kann ihm vor Vertragsbeendigung eine statische Kopie seiner Website zur Verfügung gestellt werden, ein Anspruch auf Übermittlung des Quellcodes besteht jedoch jedenfalls nicht. Aus einer Löschung nach Vertragsbeendigung kann der Kunde daher keinerlei Ansprüche gegenüber UPPRIME CONNECT ableiten.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p9">
+        <h3 class="imp-section-title">§ 9 Wartung &amp; Support</h3>
+        <div class="agb-abs" id="p9-1"><span class="agb-nr">9.1</span><p>Damit UPPRIME CONNECT im Gewährleistungsfall oder für sonstige Hilfestellung den Kunden rasch unterstützen kann, kann ein Fernwartungszugang eingerichtet werden. Jeder Vertragspartner trägt die dafür in seinen Räumlichkeiten entstehenden Kosten (für Hardware, Software, Telefonleitungen etc) selbst. Die Vertragspartner entscheiden gemeinsam über den technischen Lösungsweg und die relevanten Sicherheitsaspekte. UPPRIME CONNECT ist insbesondere berechtigt, beim Kunden eine Software zu implementieren, die ihm eine ordnungsgemäße Fernwartung ermöglicht. Sämtliche Urheber- bzw Werknutzungsrechte an dieser Software verbleiben bei UPPRIME CONNECT , dem Kunden werden keine wie immer gearteten Rechte an der Software eingeräumt.</p></div>
+        <div class="agb-abs" id="p9-2"><span class="agb-nr">9.2</span><p>Entsteht UPPRIME CONNECT durch eine vom Kunden zu vertretende Nichtverfügbarkeit des Fernwartungszugangs ein Nachteil oder Mehraufwand, so kann dem Kunden der Mehraufwand gesondert verrechnet werden. Für allfällige Schäden aus der Nichtverfügbarkeit des Fernwartungszugangs haftet UPPRIME CONNECT nicht.</p></div>
+        <div class="agb-abs" id="p9-3"><span class="agb-nr">9.3</span><p>Nach Start des Echtbetriebs kann eine weitere Betreuung durch Wartung und Support erfolgen. Den genauen Zeitpunkt für die Übergabe in den Support und die Details der Abwicklung dieser Übergabe legen die Vertragspartner gemeinsam fest. Über die Wartung und den Umfang der von UPPRIME CONNECT in diesem Zusammenhang zu erbringenden Leistungen wird ein eigener Wartungsvertrag abgeschlossen. Auch bei Wartungsverträgen greift § 8.8.</p></div>
+    </section>
+
+    <h2 class="agb-teil">C. RECHTE &amp; PFLICHTEN DER VERTRAGSPARTNER</h2>
+
+    <section class="imp-section agb-sec" id="p10">
+        <h3 class="imp-section-title">§ 10 Mitwirkungspflicht des Kunden</h3>
+        <div class="agb-abs" id="p10-1"><span class="agb-nr">10.1</span><p>Der Kunde ist zur erforderlichen Mitwirkung bei der Leistungserbringung durch UPPRIME CONNECT verpflichtet. Die Mitwirkungspflicht umfasst insbesondere die Bereitstellung der erforderlichen Informationen sowie gegebenenfalls der Hardware, auf der allfällige Installationen durchgeführt werden sollen.</p></div>
+        <div class="agb-abs" id="p10-2"><span class="agb-nr">10.2</span><p>Der Kunde stellt alle Texte und sonstige Inhalte (zB Logos), die eingesetzt werden sollen, zur Verfügung. Bei Bedarf können Texte und Logos von UPPRIME CONNECT erstellt werden. Die Höhe des jeweiligen Entgelts wird im Auftrag vereinbart.</p></div>
+        <div class="agb-abs" id="p10-3"><span class="agb-nr">10.3</span><p>Sofern UPPRIME CONNECT dem Kunden Entwürfe, eine fertige Fassung oder Ähnliches vorlegt, werden diese vom Kunden gewissenhaft geprüft. Reklamationen oder Änderungswünsche von Kunden, die Unternehmer sind, sind binnen 2 Wochen ab Übergabe bei sonstigem Verlust von Ansprüchen anzumelden (siehe dazu auch § 6).</p></div>
+        <div class="agb-abs" id="p10-4"><span class="agb-nr">10.4</span><p>Der Kunde verpflichtet sich, die vertraglichen Leistungen von UPPRIME CONNECT in keiner Weise so zu gebrauchen, die zu einer Beeinträchtigung Dritter führt bzw für UPPRIME CONNECT oder Dritte sicherheits- oder betriebsgefährdend ist. Verboten sind demnach insbesondere Spamming (aggressives Direct-Mailing via E-Mail), Phishing, Versenden von Viren bzw Schadsoftware oder die Verwendung der gehosteten Website zur Verbreitung von rechtswidrigen Inhalten welcher Art auch immer.</p></div>
+        <div class="agb-abs" id="p10-5"><span class="agb-nr">10.5</span><p>Der Kunde verpflichtet sich zur Verwendung geeigneter und ausreichend sicherer technischer Einrichtungen und Einstellungen. Entstehen für UPPRIME CONNECT oder für Dritte Schwierigkeiten aufgrund unsicherer technischer Einrichtungen des Kunden, ist der Kunde zur Schad- und Klagloshaltung verpflichtet.</p></div>
+        <div class="agb-abs" id="p10-6"><span class="agb-nr">10.6</span><p>Der Kunde ist verpflichtet, Passwörter nach den aktuellen Grundsätzen der IT-Sicherheit auszuwählen, geheimzuhalten und regelmäßig abzuändern. Er haftet für Schäden, die durch eine mangelhafte Auswahl oder Geheimhaltung der Passwörter oder durch Weitergabe an Dritte entstehen.</p></div>
+        <div class="agb-abs" id="p10-7"><span class="agb-nr">10.7</span><p>Der Kunde verpflichtet sich, UPPRIME CONNECT vollständig schad- und klaglos zu halten, falls UPPRIME CONNECT wegen vom Kunden in den Verkehr gebrachten Inhalten zivil- oder (verwaltungs-)strafrechtlich, gerichtlich oder außergerichtlich, berechtigterweise in Anspruch genommen wird.</p></div>
+        <div class="agb-abs" id="p10-8"><span class="agb-nr">10.8</span><p>Der Kunde ist verpflichtet, UPPRIME CONNECT von jeglicher Störung oder Unterbrechung unverzüglich zu informieren, um UPPRIME CONNECT die Problembehebung zu ermöglichen, bevor der Kunde andere Personen mit einer Problembehebung beauftragt. Verletzt der Kunde diese Verständigungspflicht, übernimmt UPPRIME CONNECT für Schäden und Aufwendungen, die aus einer unterlassenen oder verspäteten Verständigung resultieren, keine Haftung.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p11">
+        <h3 class="imp-section-title">§ 11 Schutzrechte Dritter</h3>
+        <div class="agb-abs" id="p11-1"><span class="agb-nr">11.1</span><p>Der Kunde ist verpflichtet, allenfalls mit dem Auftrag verbundene Schutzrechte, insbesondere Schutzrechte Dritter, selbst zu prüfen bzw prüfen zu lassen. Dies gilt insbesondere für vom Kunden beigestellte Elemente wie Grafiken, Fotos, Logos, Schriftarten, Texte oder Elemente des Corporate Design. UPPRIME CONNECT ist ihrerseits nicht verpflichtet, beigestellte Elemente auf ihre Übereinstimmung mit Rechtsvorschriften zu prüfen, kann jedoch die Verbreitung dieser Inhalte bei Verdacht von Verletzungen verweigern. Stellt sich im Verlauf des Auftrags heraus, dass für die erfolgreiche Durchführung der Arbeiten die Benutzung fremder Schutzrechte erforderlich ist, so verpflichtet sich der Kunde, dies UPPRIME CONNECT unverzüglich schriftlich mitzuteilen. Der Kunde entscheidet, ob um eine Lizenz angesucht wird oder die Arbeiten in einer Form weitergeführt werden, die eine Verletzung ausschließt.</p></div>
+        <div class="agb-abs" id="p11-2"><span class="agb-nr">11.2</span><p>Der Kunde hat die rechtliche, vor allem die datenschutz- und urheberrechtliche Zulässigkeit aller von UPPRIME CONNECTempfohlenen Maßnahmen selbst zu überprüfen bzw überprüfen zu lassen. Eine externe rechtliche Prüfung wird nur über schriftlichen Wunsch des Kunden veranlasst, der die damit verbundenen Kosten zu tragen hat. Er wird von UPPRIME CONNECT vorgeschlagene Maßnahmen erst dann freigeben, wenn er sich selbst von der rechtlichen Unbedenklichkeit vergewissert hat oder wenn er bereit ist, das mit der Durchführung der Maßnahme verbundene Risiko selbst zu tragen.</p></div>
+        <div class="agb-abs" id="p11-3"><span class="agb-nr">11.3</span><p>Der Kunde wird für erforderliche Lizenzen selbst und auf eigene Kosten Sorge tragen. Er stellt UPPRIME CONNECT von jeder Haftung für Schutzrechtsverletzungen frei und wird UPPRIME CONNECT diesbezüglich schad- und klaglos halten, soweit die Prüfung von gewerblichen Schutzrechten nicht ausdrücklich Gegenstand des Auftrags ist.</p></div>
+        <div class="agb-abs" id="p11-4"><span class="agb-nr">11.4</span><p>Der Kunde ist selbst für die inhaltliche Richtigkeit seines Impressums, der rechtlichen Richtigkeit seiner Datenschutzerklärung und die Einhaltung aller Rechtsvorschriften zu Offenlegungspflichten verantwortlich. UPPRIME CONNECT trifft keine Verpflichtung, das Impressum oder die Datenschutzerklärung des Kunden selbst auszuarbeiten bzw inhaltlich oder rechtlich zu prüfen.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p12">
+        <h3 class="imp-section-title">§ 12 Gewährleistung</h3>
+        <div class="agb-abs" id="p12-1"><span class="agb-nr">12.1</span><p>UPPRIME CONNECT gewährleistet, dass die von ihr erbrachten Dienstleistungen und Waren der vereinbarten Leistungsbeschreibung entsprechen und für den vereinbarten Zweck verwendet werden können.</p></div>
+        <div class="agb-abs" id="p12-2"><span class="agb-nr">12.2</span><p>Die gesetzlichen Gewährleistungsrechte von Kunden, die Verbraucher im Sinne des KSchG sind, bleiben unberührt. Die Gewährleistungsfrist beträgt gegenüber Verbrauchern daher 2 Jahre. Verbraucher haben UPPRIME CONNECT Mängel schriftlich anzuzeigen.</p></div>
+        <div class="agb-abs" id="p12-3"><span class="agb-nr">12.3</span><p>Für Kunden, die Unternehmer sind, gilt eine Gewährleistungsfrist von 6 Monaten. Der Kunde hat allfällige Reklamationen innerhalb von 14 Tagen nach erbrachter Leistung bei UPPRIME CONNECT schriftlich geltend zu machen und zu begründen. Die Mängelrüge muss eine konkrete, bestmöglich detaillierte Beschreibung der Mängel beinhalten. Eine hinreichende Dokumentation der Mängel hat innerhalb von vier Wochen nach ihrem Auftreten zu erfolgen. Erfolgt die Reklamation berechtigt und rechtzeitig, steht dem Kunden zunächst nur das Recht auf Verbesserung der Leistung zu. Ansprüche auf Zahlungsminderung bzw auf Wandlung stehen dem Kunden nur und erst dann zu, wenn die Versuche von UPPRIME CONNECT, die Mängel zu beheben, auch nach einem Monat – bzw bei komplexeren Mängeln innerhalb einer darüberhinausgehenden, angemessenen Frist – fehlgeschlagen sind. Die Vermutung der Mangelhaftigkeit gemäß § 924 ABGB gilt als ausgeschlossen.</p></div>
+        <div class="agb-abs" id="p12-4"><span class="agb-nr">12.4</span><p>Mängel eines Teils der erbrachten Leistung berechtigen nicht zur Beanstandung der restlichen Leistungen.</p></div>
+        <div class="agb-abs" id="p12-5"><span class="agb-nr">12.5</span><p>Von der Gewährleistung ausgeschlossen sind Mängel, die aus Nichtbeachtung der Installationserfordernisse und Benützungsbedingungen, Beanspruchung über den vereinbarten Leistungsrahmen, unrichtige Behandlung oder Verwendung ungeeigneter Betriebsmaterialien durch den Kunden entstehen. Die Gewährleistung bezieht sich nicht auf den Ersatz von Teilen, die einem natürlichen Verschleiß unterliegen, außer ein Mangel war bereits bei Übergabe vorhanden.</p></div>
+        <div class="agb-abs" id="p12-6"><span class="agb-nr">12.6</span><p>UPPRIME CONNECT leistet bei Consulting-Dienstleistungen (§ 7) ausdrücklich keine Gewähr für den Fall, dass eine von ihm erbrachte Leistung oder empfohlene Maßnahme keinen oder nicht den erhofften Entwicklungs- oder Optimierungserfolg odgl erreicht.</p></div>
+        <div class="agb-abs" id="p12-7"><span class="agb-nr">12.7</span><p>Werden von UPPRIME CONNECT gleichzeitig Hard- und Software geliefert, so berechtigen allfällige Mängel der Software den Kunden nicht automatisch, auch hinsichtlich des Vertrages, welcher der Nutzung oder Lieferung der Hardware zugrunde liegt, zurückzutreten. Dasselbe gilt hinsichtlich vereinbarter Dienstleistungen. Ein Gesamtrücktritt ist nur möglich, wenn unteilbare Leistungen iSv § 918 Abs 2 ABGB vorliegen.</p></div>
+        <div class="agb-abs" id="p12-8"><span class="agb-nr">12.8</span><p>UPPRIME CONNECT übernimmt keine Gewähr dafür, dass eine Projektarbeit mit anderen Programmen des Kunden zusammenarbeitet, sofern dies nicht ausdrücklich Inhalt des Leistungsauftrags war. Bei Unternehmergeschäften ist die Gewährleistung auf reproduzierbare (laufend wiederholbare) Mängel in der Programmfunktion beschränkt.</p></div>
+        <div class="agb-abs" id="p12-9"><span class="agb-nr">12.9</span><p>UPPRIME CONNECT darf die Nachbesserung oder Ersatzlieferung verweigern, solange der Kunde seine Zahlungspflichten nicht in dem Umfang erfüllt hat, der dem mangelfreien Teil der erbrachten Lieferung entspricht (zB bei selbständiger Verwendbarkeit).</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p13">
+        <h3 class="imp-section-title">§ 13 Haftung &amp; Schadenersatz</h3>
+        <div class="agb-abs" id="p13-1"><span class="agb-nr">13.1</span><p>UPPRIME CONNECT haftet – soweit in diesen AGB nicht anders geregelt – nach Maßgabe der gesetzlichen Bestimmungen, soweit in diesem § 13 keine Abweichungen von den gesetzlichen Bestimmungen vereinbart werden.</p></div>
+        <div class="agb-abs" id="p13-2"><span class="agb-nr">13.2</span><p>Schadenersatzansprüche in Fällen leichter Fahrlässigkeit werden einvernehmlich ausgeschlossen; dies gilt nicht für Personenschäden. Ist der Kunde Unternehmer, so verjähren Ersatzansprüche in 6 Monaten ab Kenntnis von Schaden und Schädiger. Kunden, die Unternehmer sind, trifft die Beweislast für ein grob fahrlässiges oder vorsätzliches Verhalten von UPPRIME CONNECT. Mangelfolgeschäden und entgangener Gewinn, insbesondere bei etwa verspäteter oder mangelhafter Lieferung oder bei Nichtlieferung, und nicht erzielte Effizienzgewinne werden von der Haftung ausgeschlossen. Das Recht des Kunden auf Gewährleistung bleibt nach Maßgabe des § 12 unberührt.</p></div>
+        <div class="agb-abs" id="p13-3"><span class="agb-nr">13.3</span><p>UPPRIME CONNECT betreibt insbesondere die Dienstleistung des Webhostings unter dem Gesichtspunkt höchstmöglicher Sorgfalt, Zuverlässigkeit und Verfügbarkeit. Aus technischen Gründen ist es jedoch nicht möglich, dass diese Dienste ohne Unterbrechung zugänglich sind, dass die gewünschten Verbindungen immer hergestellt werden können oder dass gespeicherte Daten unter allen Gegebenheiten erhalten bleiben. Insbesondere kann aus technischen Gründen nicht zugesichert werden, dass E-Mails auch ankommen oder diesbezügliche Fehlermeldungen verschickt werden. Insbesondere aufgrund von (von UPPRIME CONNECT oder dem Kunden eingerichteten) Spam-Filtern, Virenfiltern etc kann die Zustellung von E-Mails verhindert werden. UPPRIME CONNECT haftet diesbezüglich nur bei Vorsatz oder grober Fahrlässigkeit.</p></div>
+        <div class="agb-abs" id="p13-4"><span class="agb-nr">13.4</span><p>UPPRIME CONNECT haftet nicht für Schäden, die der Kunde aufgrund der Nichtbeachtung des Vertrages, insbesondere dieser Allgemeinen Geschäftsbedingungen, durch widmungswidrige Verwendung, falsche oder unzureichende Handhabung des Produkts oder durch eigenmächtige Abänderung der erbrachten Leistung von UPPRIME CONNECT entstehen.</p></div>
+        <div class="agb-abs" id="p13-5"><span class="agb-nr">13.5</span><p>UPPRIME CONNECT ist jederzeit berechtigt, vom Kunden zur Verfügung gestellte und zur Bearbeitung überlassene Materialien, Unterlagen udgl, die gegen geltendes Recht verstoßen oder bei denen diesbezüglich ein begründeter Verdacht besteht, zurückzuweisen oder zu entfernen, ohne dass dem Kunden dadurch Forderungen welcher Art auch immer entstehen.</p></div>
+        <div class="agb-abs" id="p13-6"><span class="agb-nr">13.6</span><p>Für die Einhaltung gesetzlicher, insbesondere urheber-, patent-, datenschutz-, wettbewerbs- oder kennzeichenrechtlicher, verwaltungsrechtlicher Bestimmungen bei zur Umsetzung gelangenden Maßnahmen ist ausschließlich der Kunde verantwortlich (vgl § 11), soweit die rechtliche Prüfung nicht ausdrücklich Gegenstand des Auftrags ist. Dies gilt insbesondere auch für die Prüfung, ob eine Domain insbesondere in Marken- oder Namensrechte Dritter eingreift. Eine Haftung von UPPRIME CONNECT ist demnach jedenfalls ausgeschlossen. Der Kunde erklärt, UPPRIME CONNECT für allfällige Ansprüche Dritter, die auf einem derartigen Verstoß beruhen, schad- und klaglos zu halten.</p></div>
+        <div class="agb-abs" id="p13-7"><span class="agb-nr">13.7</span><p>Soweit die Haftung von UPPRIME CONNECT ausgeschlossen oder beschränkt ist, gilt dies auch für die persönliche Haftung der Angestellten, Vertreter und Erfüllungsgehilfen von UPPRIME CONNECT.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p14">
+        <h3 class="imp-section-title">§ 14 Verschwiegenheitspflicht</h3>
+        <div class="agb-abs" id="p14-1"><span class="agb-nr">14.1</span><p>UPPRIME CONNECT sagt dem Kunden hiermit Verschwiegenheit über alle Angelegenheiten zu, die ihr im Zusammenhang mit ihrer Tätigkeit über ihn bekannt werden und nicht für die Öffentlichkeit bestimmt sind. UPPRIME CONNECT wird dafür Sorge tragen, dass diese Geheimhaltungsverpflichtung auch durch seine Angestellten und Beauftragten erfüllt wird. Diese Pflicht zur Verschwiegenheit gilt auch nach Beendigung des Auftrags.</p></div>
+        <div class="agb-abs" id="p14-2"><span class="agb-nr">14.2</span><p>Diese vertragliche Verschwiegenheitspflicht gilt jedoch nicht im Rahmen eines Gerichtsverfahrens oder gegenüber einem zur Verschwiegenheit verpflichteten berufsmäßigen Parteienvertreter, insbesondere in einer gerichtlichen oder außergerichtlichen Auseinandersetzung mit dem Kunden (zB Honorarklage), soweit dies zur Wahrung der Rechte von UPPRIME CONNECT erforderlich ist.</p></div>
+        <div class="agb-abs" id="p14-3"><span class="agb-nr">14.3</span><p>Der Kunde nimmt zur Kenntnis, dass UPPRIME CONNECT gesetzlich oder behördlich verpflichtet sein kann, Auskünfte über den Kunden zu erteilen bzw Inhalte des Kunden auf der gehosteten Website zu entfernen. Aus der ordnungsgemäßen Einhaltung der rechtlichen Verpflichtungen von UPPRIME CONNECT kann dem Kunden kein Schadenersatzanspruch entstehen.</p></div>
+        <div class="agb-abs" id="p14-4"><span class="agb-nr">14.4</span><p>Unbeschadet dieser Verschwiegenheitspflicht ist UPPRIME CONNECT bis auf schriftlichen Widerruf berechtigt, den Kunden sowie allenfalls eine Kurzbeschreibung der für ihn erbrachten Leistung in deren Referenzliste aufzunehmen und diese Angaben für Werbe- und Präsentationszwecke auf jegliche lautere Art, insbesondere auch im Internet, zu verwenden. Ansonsten erfordert jede Veröffentlichung von Arbeitsergebnissen durch einen der Vertragspartner, die über die Tatsache der Auftragserteilung und deren elementare Parameter (Firmenname und Adresse, grobe Auflistung der abzudeckenden Anwendungsbereiche, ungefähre Anzahl der Anwender udgl) hinausgeht, die nachweisliche Zustimmung des anderen Vertragspartners.</p></div>
+        <div class="agb-abs" id="p14-5"><span class="agb-nr">14.5</span><p>UPPRIME CONNECT wird alle zumutbaren und dem Stand der Technik entsprechenden Maßnahmen ergreifen, um die bei ihr gespeicherten Daten des Kunden zu schützen. Sollte es einem Dritten auf rechtswidrige Art und Weise gelingen, bei UPPRIME CONNECT gespeicherte Daten in seine Verfügungsgewalt zu bringen bzw diese weiterzuverwenden, so haftet UPPRIME CONNECT dem Kunden nur bei vorsätzlichem oder grob fahrlässigem Verhalten.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p15">
+        <h3 class="imp-section-title">§ 15 Eigentumsvorbehalt</h3>
+        <div class="agb-abs" id="p15-1"><span class="agb-nr">15.1</span><p>UPPRIME CONNECT behält sich das Eigentum an dem Kunden gelieferten Waren bis zur vollständigen Bezahlung sämtlicher zum Zeitpunkt der Lieferung bestehender oder später entstehender Forderungen aus diesem Vertragsverhältnis vor.</p></div>
+        <div class="agb-abs" id="p15-2"><span class="agb-nr">15.2</span><p>Bei verschuldeten Zahlungsrückständen des Kunden sowie bei einer erheblichen Verletzung von Sorgfalts- oder Obhutspflichten gilt die Geltendmachung des Eigentumsvorbehalts durch UPPRIME CONNECT nicht als Rücktritt vom Vertrag, es sei denn, UPPRIME CONNECT teilt dies dem Kunden ausdrücklich mit.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p16">
+        <h3 class="imp-section-title">§ 16 Widerrufsrecht für Verbraucher</h3>
+        <div class="agb-abs" id="p16-1"><span class="agb-nr">16.1</span><p>Ist der Kunde Verbraucher und hat er einen Vertrag mit UPPRIME CONNECT im Fernabsatz (zB ausschließlich per E-Mail) oder außerhalb von Geschäftsräumen über den Erwerb von Waren abgeschlossen, so kann er vom abgeschlossenen Vertrag binnen 14 Tagen ab dem Tag, an dem er oder ein von ihm benannter, nicht als Beförderer tätiger Dritter den Besitz an der Ware erlangt, ohne Angaben von Gründen vom Vertrag zurücktreten. Dieses Widerrufsrecht besteht nicht, wenn die Waren nach Kundenspezifikationen angefertigt werden oder eindeutig auf seine Bedürfnisse zugeschnitten sind (§ 18 Abs 1 Z 3 FAGG).</p></div>
+        <div class="agb-abs" id="p16-2"><span class="agb-nr">16.2</span><p>Um das Widerrufsrecht auszuüben, muss der Verbraucher der UPPRIME CONNECT (Glatzham 19, A-6252 Breitenbach am Inn, E-Mail: <a href="mailto:support@upprime-connect.at">support@upprime-connect.at</a>) mittels einer eindeutigen Erklärung (zB ein mit der Post versandter Brief oder E-Mail) über seinen Entschluss, diesen Vertrag zu widerrufen, informieren. Der Verbraucher kann dafür das auf unserer Website abrufbare Muster-Widerrufsformular verwenden, das jedoch nicht zwingend vorgeschrieben ist.</p></div>
+        <div class="agb-abs" id="p16-3"><span class="agb-nr">16.3</span><p>Wenn der Kunde diesen Vertrag widerruft, wird UPPRIME CONNECT alle bereits erhaltenen Zahlungen einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass der Kunde eine andere Art der Lieferung als die angebotene, günstigste Standardlieferung gewählt hat), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzahlen, an dem die Mitteilung über den Widerruf dieses Vertrags bei UPPRIME CONNECT eingegangen ist. UPPRIME CONNECT kann die Rückzahlung verweigern, bis die Waren wieder zurückerhalten wurden oder bis der Kunde den Nachweis erbracht hat, dass er die Waren zurückgesandt hat, je nachdem, welches der frühere Zeitpunkt ist.</p></div>
+        <div class="agb-abs" id="p16-4"><span class="agb-nr">16.4</span><p>Der Kunde hat die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem er UPPRIME CONNECT über den Widerruf dieses Vertrags unterrichtet hat, an oben ersichtliche Adresse zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn der Kunde die Waren vor Ablauf der Frist von vierzehn Tagen absendet. Die Kosten der Rücksendung der Ware hat der Kunde zu tragen.</p></div>
+        <div class="agb-abs" id="p16-5"><span class="agb-nr">16.5</span><p>Ist der Kunde Verbraucher und hat er einen Vertrag mit UPPRIME CONNECT im Fernabsatz (zB ausschließlich per E-Mail) oder außerhalb von Geschäftsräumen über die Erbringung von Dienstleistungen (zB Webhosting, Erstellung einer Website,etc) oder über die Lieferung von digitalen Inhalten, die nicht auf einem körperlichen Datenträger gespeichert sind abgeschlossen, so kann er vom abgeschlossenen Vertrag binnen 14 Tagen ab Vertragsabschluss zurücktreten. Zur Ausübung des Widerrufsrechts gilt § 16.2 analog. UPPRIME CONNECT wird die Dienstleistung erst nach Ablauf der 14-tägigen Widerrufsfrist erbringen bzw die digitalen Inhalte zur Verfügung stellen, wenn der Kunde nicht ausdrücklich verlangt, dass die Dienstleistung bzw die digitalen Inhalte bereits vor Ablauf der Widerrufsfrist erbracht bzw zur Verfügung gestellt werden und er gleichzeitig zur Kenntnis nimmt, dass er vom Vertrag nicht mehr zurücktreten kann, wenn die Dienstleistung während aufrechter Widerrufsfrist vollständig erbracht bzw die digitalen Inhalte zur Verfügung gestellt wurden. UPPRIME CONNECT wird dem Kunden bereits getätigte Zahlungen im Fall des berechtigten Widerrufs zurückerstatten. Der Kunde hat UPPRIME CONNECT im Fall eines rechtzeitigen Widerrufs nach ausdrücklichem Verlangen zur Erbringung der Dienstleistung und nicht vollständiger Leistungserbringung durch UPPRIME CONNECT aber einen Betrag zu zahlen, der im Vergleich zum vertraglich vereinbarten Gesamtpreis verhältnismäßig den vom Unternehmer bis zum Rücktritt erbrachten Leistungen entspricht.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="p17">
+        <h3 class="imp-section-title">§ 17 Datenschutz</h3>
+        <div class="agb-abs" id="p17-1"><span class="agb-nr">17.1</span><p>Es gilt unsere Datenschutzerklärung, abrufbar unter <a href="./datenschutz.html">https://upprime-connect.at/datenschutz.html</a>. Sie bildet einen integrierten Bestandteil dieser Allgemeinen Geschäftsbedingungen.</p></div>
+    </section>
+
+    <h2 class="agb-teil">D. ABSCHLIESSENDE BESTIMMUNGEN</h2>
+
+    <section class="imp-section agb-sec" id="p18">
+        <h3 class="imp-section-title">§ 18 Schlussbestimmungen</h3>
+        <div class="agb-abs" id="p18-1"><span class="agb-nr">18.1</span><p>Sämtliche Vereinbarungen, die eine Änderung, Ergänzung oder Konkretisierung dieser Vertragsbedingungen beinhalten, sowie besondere Zusicherungen und Abmachungen haben schriftlich zu erfolgen. Dies gilt auch für die Vereinbarung, von diesem Formerfordernis abzugehen. Werden sie von Vertretern oder Hilfspersonen von UPPRIME CONNECT erklärt, sind sie nur dann verbindlich, wenn UPPRIME CONNECT hierfür seine schriftliche Zustimmung erteilt. Alle Mitteilungen und Erklärungen des Kunden, welche dieses Vertragsverhältnis betreffen, haben schriftlich zu erfolgen.</p></div>
+        <div class="agb-abs" id="p18-2"><span class="agb-nr">18.2</span><p>Der Kunde hat UPPRIME CONNECT Änderungen seines Namens oder seiner Anschrift umgehend schriftlich mitzuteilen. Erfolgt keine Änderungsmeldung, gelten Schriftstücke als dem Kunden zugegangen, wenn sie an die vom Kunden zuletzt bekanntgegebene Adresse gesandt wurden. Elektronische Erklärungen gelten als zugegangen, wenn sie an die vom Kunden zuletzt bekanntgegebene E-Mail-Adresse gesendet wurden; bei Verbrauchern gilt sie erst dann als zugegangen (§ 12 ECG), wenn sie vom Verbraucher unter gewöhnlichen Umständen abgerufen werden kann.</p></div>
+        <div class="agb-abs" id="p18-3"><span class="agb-nr">18.3</span><p>Auf das Vertragsverhältnis zwischen UPPRIME CONNECT und dem Kunden findet das Recht der Republik Österreich unter Ausschluss aller bi- und/oder multilateraler Abkommen betreffend den Kauf beweglicher Sachen, insbesondere unter Ausschluss des UN-Übereinkommens über Verträge betreffend den internationalen Warenkauf (= „UN- Kaufrecht” / „CISG“ / „Wiener Kaufrechtsübereinkommen“), sowie unter Ausschluss der Verweisungsnormen des internationalen Privatrechts und Rom-I Anwendung. Ist der Kunde Verbraucher und hat seinen gewöhnlichen Aufenthalt außerhalb Österreichs, so finden trotz dieser Rechtswahl alle zwingenden Bestimmungen für Verbraucher, die die Rechtsordnung jenes Staates, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat, Anwendung (Artikel 6 Rom-I-VO).</p></div>
+        <div class="agb-abs" id="p18-4"><span class="agb-nr">18.4</span><p>Für alle Streitigkeiten aus dem Vertragsverhältnis ist, wenn der Kunde Unternehmer, eine juristische Person des öffentlichen Rechts oder ein öffentlich-rechtliches Sondervermögen ist, oder seinen Wohnsitz oder geschäftlichen Hauptsitz außerhalb Österreichs hat, ausschließlich das Gericht am Sitz von UPPRIME CONNECT zuständig. UPPRIME CONNECT ist aber auch berechtigt, jeden anderen gesetzlich zulässigen Gerichtsstand zu wählen.</p></div>
+        <div class="agb-abs" id="p18-5"><span class="agb-nr">18.5</span><p>Ist der Kunde Verbraucher, wird als außergerichtliche Streitschlichtungsstelle der Internet-Ombudsmann (<a href="https://www.ombudsmann.at" target="_blank" rel="noopener">https://www.ombudsmann.at</a>) bzw die Schlichtungsstelle für Verbrauchergeschäfte (<a href="https://www.verbraucherschlichtung.or.at" target="_blank" rel="noopener">https://www.verbraucherschlichtung.or.at</a>) tätig. Der Kunde kann bei Streitigkeiten diese Schlichtungsstelle anrufen. Der Verbraucher nimmt zur Kenntnis, dass UPPRIME CONNECT nicht verpflichtet ist, diese Stelle zur Streitschlichtung einzuschalten oder sich ihr zu unterwerfen, und dass UPPRIME CONNECT im Falle einer Streitigkeit erst entscheiden wird, ob einem außergerichtlichen Schlichtungsverfahren zugestimmt wird oder nicht.</p></div>
+        <div class="agb-abs" id="p18-6"><span class="agb-nr">18.6</span><p>Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam sein oder werden, so bleibt die Wirksamkeit der übrigen Bestimmungen unberührt. In diesem Fall ist die unwirksame Bestimmung durch eine rechtswirksame Regelung zu ersetzen, die dem wirtschaftlichen Zweck der unwirksamen Bestimmung oder dem mutmaßlichen Willen von UPPRIME CONNECT entspricht oder dem am nächsten kommt.</p></div>
+    </section>
+
+    <section class="imp-section agb-sec" id="anhang">
+        <h2 class="agb-teil">Anhang Stundensätze</h2>
+        <p class="imp-p">Es gelten die folgenden Stundensätze von UPPRIME CONNECT (Stand: 12.10.2026). Die Abrechnung erfolgt pro angefangene 30 Minuten. Alle Stundensätze verstehen sich zzgl. gesetzlicher USt.</p>
+        <table class="agb-tab">
+            <thead><tr><th scope="col">Dienstleistung</th> <th scope="col">Stundensatz (zzgl. gesetzlicher USt)</th></tr></thead>
+            <tbody>
+                <tr><td>Webdesign</td> <td>EUR 49,80 pro angefangene 30 Minuten</td></tr>
+                <tr><td>Programmierung / Hosting-Support</td> <td>EUR 65,80 pro angefangene 30 Minuten</td></tr>
+                <tr><td>Consulting</td> <td>EUR 75,80 pro angefangene 30 Minuten</td></tr>
+            </tbody>
+        </table>
+        <p class="imp-p">Für Leistungen außerhalb der normalen Arbeitszeit gilt der doppelte Stundensatz (§ 6.11 und § 7.4).</p>
+        <p class="imp-p"><strong>UPPRIME CONNECT</strong><br> Marke der Alexander Kroes e.U., FN 639208 m, UID ATU81332979<br> Glatzham 19, 6252 Breitenbach am Inn, Österreich<br> E: <a href="mailto:support@upprime-connect.at">support@upprime-connect.at</a> · I: <a href="https://upprime-connect.at/">https://upprime-connect.at</a></p>
+    </section>
+
+</main>
+
+<footer style="background:rgba(10,10,20,0.6); backdrop-filter:blur(12px); border-top:1px solid rgba(255,255,255,0.07);">
+    <div style="max-width:1180px; margin:0 auto; padding:0 24px;">
+
+        <!-- 3-column layout: Logo/Desc | Agentur | Kontakt -->
+        <div class="ft2-grid">
+
+            <!-- Logo + description -->
+            <div>
+                <img src="./upprime-connect-logo.png" alt="Upprime Connect" width="500" height="500" style="height:124px; width:auto; aspect-ratio:1/1; display:block; margin:-8px 0 16px -6px;" loading="lazy" decoding="async">
+                <p style="color:var(--text-muted); font-size:0.94rem; line-height:1.7; max-width:340px;">
+                    Webdesign, SEO und Branding aus Kufstein. Wir bauen Websites, die gefunden werden und verkaufen. Für Unternehmen in Tirol und darüber hinaus.
+                </p>
+            </div>
+
+            <!-- Agentur -->
+            <div>
+                <h3 class="f-display" style="font-size:0.8rem; font-weight:700; color:var(--text-primary); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:20px;">Agentur</h3>
+                <ul style="list-style:none; display:flex; flex-direction:column; gap:12px;">
+                    <li><a href="./index.html#services" class="ft2-link">Leistungen</a></li>
+                    <li><a href="./webdesign-kufstein.html" class="ft2-link">Webdesign Kufstein</a></li>
+                    <li><a href="./wartung.html" class="ft2-link">Wartung &amp; Pflege</a></li>
+                    <li><a href="./index.html#portfolio" class="ft2-link">Kundenstimmen</a></li>
+                    <li><a href="./index.html#about" class="ft2-link">Über uns</a></li>
+                    <li><a href="./index.html#contact" class="ft2-link">Kontakt</a></li>
+                </ul>
+            </div>
+
+            <!-- Kontakt -->
+            <div>
+                <h3 class="f-display" style="font-size:0.8rem; font-weight:700; color:var(--text-primary); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:20px;">Kontakt</h3>
+                <address style="font-style:normal; color:var(--text-muted); font-size:0.9rem; line-height:1.7; margin-bottom:16px;">
+                    Innovationsraum Kufstein KISS<br>
+                    Unterer Stadtplatz 11<br>
+                    6330 Kufstein, Tirol
+                </address>
+                <ul style="list-style:none; display:flex; flex-direction:column; gap:12px;">
+                    <li><a href="mailto:support@upprime-connect.at" class="ft2-link">support@upprime-connect.at</a></li>
+                </ul>
+                <div class="ft2-socials">
+                    <a href="https://www.facebook.com/upprimeconnect" target="_blank" rel="noopener noreferrer" class="ft2-social" aria-label="Facebook">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.75 8.44-4.92 8.44-9.94z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bewertungen -->
+            <div>
+                <h3 class="f-display" style="font-size:0.8rem; font-weight:700; color:var(--text-primary); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:20px;">Kundenstimmen</h3>
+                <a href="https://www.provenexpert.com/upprime-connect/" target="_blank" rel="noopener noreferrer" class="pe-karte" aria-label="Kundenbewertungen zu Upprime Connect auf ProvenExpert, 4,54 von 5 Sternen aus 5 Bewertungen">
+                    <img src="./provenexpert-empfehlung.webp" alt="ProvenExpert Empfehlung" width="300" height="150" style="width:164px; height:auto; display:block; margin:0 0 4px;" loading="lazy" decoding="async">
+                    <span class="pe-wert">4,54 <span>von 5</span></span>
+                    <svg class="pe-sterne" width="86" height="16" viewBox="0 0 86 16" role="img" aria-hidden="true" focusable="false"><defs><linearGradient id="peTeil" x1="0" x2="1" y1="0" y2="0"><stop offset="54%" stop-color="#F5B50A"/><stop offset="54%" stop-color="rgba(255,255,255,0.16)"/></linearGradient></defs><path transform="translate(0 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(17.5 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(35 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(52.5 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(70 0)" fill="url(#peTeil)" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/></svg>
+                    <span class="pe-zahl">5 Bewertungen</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div style="height:1px; background:rgba(255,255,255,0.07);"></div>
+
+        <!-- Bottom bar: Copyright + legal links -->
+        <div style="padding:20px 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; color:var(--text-muted); font-size:0.84rem;">
+            <div>
+                © 2026 Upprime Connect. Alle Rechte vorbehalten.
+            </div>
+            <div style="display:flex; gap:28px; flex-wrap:wrap;">
+                <a href="./agb.html" class="ft2-link" style="font-size:0.84rem;" rel="terms-of-service">AGB</a>
+                <a href="./impressum.html" class="ft2-link" style="font-size:0.84rem;">Impressum</a>
+                <a href="./datenschutz.html" class="ft2-link" style="font-size:0.84rem;" rel="privacy-policy">Datenschutz</a>
+                <a href="./index.html#cookie-settings" class="ft2-link" style="font-size:0.84rem;">Cookie Einstellungen</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
