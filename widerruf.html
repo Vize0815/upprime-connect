@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Widerruf für Verbraucher und Muster-Widerrufsformular von Upprime Connect.">
+    <title>Widerruf | Upprime Connect</title>
+    <link rel="canonical" href="https://upprime-connect.at/widerruf.html">
+    <!-- Symbol der Seite, es erscheint im Browsertab und im Google Ergebnis -->
+    <link rel="icon" href="./favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/png" href="./favicon-96.png" sizes="96x96">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+    <style>
+        @font-face {
+            font-family: 'DM Sans';
+            src: url('./fonts/dm-sans-latin-ext.woff2') format('woff2');
+            font-weight: 100 1000;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'DM Sans';
+            src: url('./fonts/dm-sans-latin.woff2') format('woff2');
+            font-weight: 100 1000;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        @font-face {
+            font-family: 'Syne';
+            src: url('./fonts/syne-latin-ext.woff2') format('woff2');
+            font-weight: 400 800;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+        }
+        @font-face {
+            font-family: 'Syne';
+            src: url('./fonts/syne-latin.woff2') format('woff2');
+            font-weight: 400 800;
+            font-style: normal;
+            font-display: swap;
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+        @font-face {
+            font-family: 'Kiona';
+            src: url('./fonts/Kiona-Regular.ttf') format('truetype');
+            font-weight: 400 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            --bg-primary: #05050A;
+            --bg-secondary: #0A0A16;
+            --accent: #9333EA;
+            --accent-light: #C084FC;
+            --accent-blue: #4F8EF7;
+            --text-primary: #F0F0FF;
+            --text-muted: #7878A0;
+            --text-body: #B4B4CC;
+            --border: rgba(255,255,255,0.07);
+            --card-bg: rgba(255,255,255,0.028);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-size: 106.25%; } /* 1rem = 17px, wie auf der Startseite */
+
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'DM Sans', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.02;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+        }
+
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: var(--bg-primary); }
+        ::-webkit-scrollbar-thumb { background: rgba(147,51,234,0.4); border-radius: 3px; }
+
+        .f-display { font-family: 'Kiona', 'Syne', sans-serif; letter-spacing: 0.02em; }
+
+        a {
+            color: var(--accent-light);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        a:hover { color: var(--accent); }
+
+        /* Top bar */
+        .imp-topbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(5,5,10,0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+        }
+        .imp-topbar-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .imp-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: 8px 14px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            transition: color 0.2s, border-color 0.2s, background 0.2s;
+        }
+        .imp-back:hover {
+            color: var(--text-primary);
+            border-color: rgba(147,51,234,0.35);
+            background: rgba(147,51,234,0.05);
+        }
+        .imp-brand {
+            font-family: 'Kiona', 'Syne', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--text-primary);
+        }
+
+        .imp-logo { display: block; line-height: 0; }
+        .imp-logo img { height: 116px; width: auto; aspect-ratio: 1/1; display: block; margin: -39px -28px -39px 0; }
+        @media (max-width: 640px) { .imp-logo img { height: 92px; margin: -27px -12px -27px 0; } }
+
+        /* Hero header */
+        .imp-hero {
+            position: relative;
+            padding: 88px 24px 64px;
+            overflow: hidden;
+        }
+        .imp-hero-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        .imp-blob-a {
+            position: absolute;
+            top: -160px;
+            left: -140px;
+            width: 460px;
+            height: 460px;
+            background: radial-gradient(circle, rgba(147,51,234,0.18) 0%, transparent 65%);
+            filter: blur(60px);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .imp-blob-b {
+            position: absolute;
+            top: 40px;
+            right: -180px;
+            width: 420px;
+            height: 420px;
+            background: radial-gradient(circle, rgba(79,142,247,0.11) 0%, transparent 65%);
+            filter: blur(70px);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .imp-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 7px 16px;
+            border: 1px solid rgba(147,51,234,0.28);
+            background: rgba(147,51,234,0.06);
+            border-radius: 999px;
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 22px;
+        }
+        .imp-pill svg { width: 8px; height: 8px; }
+        h1.imp-title {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: clamp(2.4rem, 6vw, 4.2rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .imp-lede {
+            color: var(--text-body);
+            font-size: 1.05rem;
+            max-width: 620px;
+            line-height: 1.72;
+        }
+        .imp-updated {
+            margin-top: 22px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-family: 'Kiona','Syne',sans-serif;
+            font-weight: 600;
+        }
+
+        /* TOC */
+        .imp-toc {
+            max-width: 900px;
+            margin: 0 auto 24px;
+            padding: 0 24px;
+        }
+        .imp-toc-inner {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 26px 28px;
+        }
+        .imp-toc-title {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .imp-toc-title::before {
+            content: '';
+            width: 20px;
+            height: 1px;
+            background: rgba(192,132,252,0.55);
+        }
+        .imp-toc ol {
+            list-style: none;
+            counter-reset: toc;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px 24px;
+        }
+        @media (max-width: 620px) {
+            .imp-toc ol { grid-template-columns: 1fr; }
+        }
+        .imp-toc li {
+            counter-increment: toc;
+            font-size: 0.9rem;
+        }
+        .imp-toc li a {
+            color: var(--text-body);
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            padding: 4px 0;
+        }
+        .imp-toc li a::before {
+            content: counter(toc, decimal-leading-zero);
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            letter-spacing: 0.08em;
+            min-width: 26px;
+        }
+        .imp-toc li a:hover { color: var(--text-primary); }
+
+        /* Main content */
+        main.imp-main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 24px 24px 120px;
+        }
+        section.imp-section {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            scroll-margin-top: 100px;
+        }
+        section.imp-section:first-child { border-top: none; padding-top: 8px; }
+
+        h2.imp-h2 {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        h2.imp-h2::before {
+            content: '';
+            width: 24px;
+            height: 1px;
+            background: rgba(192,132,252,0.55);
+        }
+        h2.imp-h2 .imp-h2-num {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            letter-spacing: 0.14em;
+        }
+
+        h3.imp-section-title {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            overflow-wrap: break-word;
+            hyphens: auto;
+        }
+
+        h4.imp-h4 {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            color: var(--text-primary);
+            margin-top: 22px;
+            margin-bottom: 8px;
+        }
+
+        p.imp-p {
+            color: var(--text-body);
+            font-size: 1rem;
+            line-height: 1.75;
+            max-width: 70ch;
+            margin-bottom: 14px;
+        }
+        p.imp-p:last-child { margin-bottom: 0; }
+
+        ul.imp-ul, ol.imp-ol {
+            color: var(--text-body);
+            font-size: 1rem;
+            line-height: 1.75;
+            padding-left: 24px;
+            margin-bottom: 14px;
+            max-width: 70ch;
+        }
+        ul.imp-ul li, ol.imp-ol li { margin-bottom: 8px; }
+        ul.imp-ul li::marker { color: var(--accent-light); }
+        ol.imp-ol li::marker { color: var(--accent-light); font-family: 'Kiona','Syne',sans-serif; font-weight: 700; }
+
+        /* Callout box */
+        .imp-callout {
+            background: rgba(147,51,234,0.06);
+            border: 1px solid rgba(147,51,234,0.22);
+            border-radius: 14px;
+            padding: 18px 22px;
+            margin: 20px 0;
+            max-width: 70ch;
+        }
+        .imp-callout-label {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .imp-callout-text {
+            color: var(--text-body);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Data card for service disclosures */
+        .imp-service-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 24px 26px;
+            margin: 20px 0;
+        }
+        .imp-service-card h4 {
+            font-family: 'Kiona','Syne',sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+        .imp-service-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            font-family: 'Kiona','Syne',sans-serif;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .imp-service-meta span { display: inline-flex; align-items: center; gap: 6px; }
+        .imp-service-meta span::before {
+            content: '';
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: rgba(192,132,252,0.55);
+        }
+        .imp-service-card p {
+            color: var(--text-body);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .imp-service-card p:last-child { margin-bottom: 0; }
+
+        strong { color: var(--text-primary); font-weight: 600; }
+
+        /* Footer2 (matches Startseite) */
+        .ft2-grid { display: grid; gap: 48px; padding: 56px 0 40px; grid-template-columns: 1.3fr 1fr 1fr auto; }
+        @media (max-width: 768px) { .ft2-grid { grid-template-columns: 1fr 1fr !important; } }
+        @media (max-width: 520px) { .ft2-grid { grid-template-columns: 1fr !important; } }
+        .ft2-link {
+            color: var(--text-muted); font-size: 0.9rem; text-decoration: none;
+            transition: color 0.2s; cursor: pointer; display: block;
+            padding: 9px 8px; margin: -9px -8px;
+        }
+        .ft2-link:hover { color: var(--text-primary); }
+
+        /* Footer2 social icon button (matches Startseite) */
+        .ft2-socials { display: flex; gap: 12px; margin-top: 18px; }
+        .ft2-social {
+            width: 40px; height: 40px; border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+            background: transparent; display: inline-flex; align-items: center;
+            justify-content: center; color: var(--text-muted); cursor: pointer;
+            text-decoration: none; transition: border-color 0.2s, color 0.2s, background 0.2s;
+        }
+        .ft2-social:hover { border-color: rgba(147,51,234,0.4); color: var(--text-primary); background: rgba(147,51,234,0.06); }
+
+        /* ─── ProvenExpert Bewertungssiegel ─── */
+        .pe-karte {
+            display: inline-flex; flex-direction: column; gap: 8px;
+            width: 200px; padding: 16px 18px 18px;
+            border: 1px solid rgba(255,255,255,0.1); border-radius: 12px;
+            background: rgba(255,255,255,0.03);
+            text-decoration: none; color: var(--text-muted);
+            transition: border-color 0.2s, background 0.2s, transform 0.2s;
+        }
+        .pe-karte:hover {
+            border-color: rgba(147,51,234,0.4);
+            background: rgba(147,51,234,0.06);
+            transform: translateY(-2px);
+        }
+        .pe-wert {
+            font-family: 'Kiona','Syne',sans-serif; font-size: 1.5rem; font-weight: 700;
+            color: var(--text-primary); line-height: 1;
+        }
+        .pe-wert span { font-family: 'DM Sans', sans-serif; font-size: 0.78rem; font-weight: 400; color: var(--text-muted); text-transform: none; }
+        .pe-sterne { display: block; line-height: 0; }
+        .pe-zahl { font-size: 0.82rem; }
+
+
+        /* Widerruf */
+        .wf-liste { list-style: none; margin: 22px 0; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1); overflow: hidden; }
+        .wf-liste li { padding: 18px 22px; line-height: 1.7; color: var(--text-body, #C0C0D8); overflow-wrap: anywhere; }
+        .wf-liste li + li { border-top: 1px solid rgba(255,255,255,0.08); }
+        .wf-liste a, .imp-p a { color: var(--accent-light); }
+        .imp-p a.agb-pdf { color: var(--text-primary); }
+        /* AGB */
+        .imp-topbar { overflow-x: clip; }
+        .imp-title { overflow-wrap: break-word; hyphens: manual; }
+        @media (max-width: 380px) { h1.imp-title { font-size: 2rem; } }
+        .agb-teil { font-family: 'Kiona','Syne',sans-serif; font-size: clamp(1.15rem, 3vw, 1.5rem); line-height: 1.3; margin: 56px 0 26px; padding: 16px 22px; border-radius: 14px; background: rgba(147,51,234,0.14); border: 1px solid rgba(147,51,234,0.3); color: var(--text-primary); }
+        .agb-sec { scroll-margin-top: 100px; }
+        .agb-abs { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; margin-top: 14px; scroll-margin-top: 100px; }
+        .agb-abs p { color: var(--text-body, #C0C0D8); line-height: 1.75; overflow-wrap: break-word; }
+        .agb-abs a { color: var(--accent-light); overflow-wrap: anywhere; }
+        .agb-nr { color: var(--accent-light); font-weight: 600; line-height: 1.75; }
+        .agb-lit { grid-template-columns: 32px minmax(0, 1fr); margin-left: 64px; }
+        .agb-tab { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .agb-tab th, .agb-tab td { text-align: left; vertical-align: top; padding: 13px 14px; border-bottom: 1px solid rgba(255,255,255,0.1); line-height: 1.5; color: var(--text-body, #C0C0D8); }
+        .agb-tab th { color: var(--text-primary); }
+        .agb-pdf { display: inline-flex; align-items: center; gap: 9px; margin-top: 20px; padding: 11px 20px; border-radius: 100px; border: 1px solid rgba(147,51,234,0.4); background: rgba(147,51,234,0.12); color: var(--text-primary); font-weight: 600; font-size: 0.94rem; text-decoration: none; }
+        .agb-pdf:hover { background: rgba(147,51,234,0.24); }
+        @media (max-width: 560px) { .agb-abs { grid-template-columns: 46px minmax(0, 1fr); } .agb-lit { grid-template-columns: 26px minmax(0, 1fr); margin-left: 46px; } .agb-tab th, .agb-tab td { padding: 11px 8px; font-size: 0.92rem; } }
+    </style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="imp-topbar">
+    <div class="imp-topbar-inner">
+        <a href="./index.html" class="imp-back">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Zurück zur Startseite
+        </a>
+        <a href="./index.html" class="imp-logo" aria-label="Upprime Connect Startseite"><img src="./upprime-connect-logo.png" alt="Upprime Connect" width="500" height="500" decoding="async"></a>
+    </div>
+</div>
+
+<!-- Hero header -->
+<header class="imp-hero">
+    <div class="imp-blob-a"></div>
+    <div class="imp-blob-b"></div>
+    <div class="imp-hero-inner">
+        <div class="imp-pill">
+            <svg viewBox="0 0 8 8" fill="none"><circle cx="4" cy="4" r="3" fill="currentColor"/></svg>
+            Für Verbraucher
+        </div>
+        <h1 class="imp-title">Widerruf.</h1>
+        <p class="imp-lede">
+            Hier findest du das Muster-Widerrufsformular, auf das unsere AGB in § 16 verweisen. Du kannst es verwenden, musst aber nicht. Eine eindeutige Erklärung per Brief oder E-Mail genügt.
+        </p>
+        <div><a class="agb-pdf" href="./Muster-Widerrufsformular_Upprime_Connect.pdf" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Formular als PDF
+        </a></div>
+    </div>
+</header>
+
+<main class="imp-main">
+
+    <section class="imp-section" id="formular">
+        <h2 class="agb-teil">Muster-Widerrufsformular</h2>
+        <p class="imp-p">(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück)</p>
+        <ul class="wf-liste">
+            <li>An Alexander Kroes e.U. (UPPRIME CONNECT), Glatzham 19, 6252 Breitenbach am Inn, Österreich, E-Mail: <a href="mailto:support@upprime-connect.at">support@upprime-connect.at</a>:</li>
+            <li>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)</li>
+            <li>Bestellt am (*)/erhalten am (*)</li>
+            <li>Name des/der Verbraucher(s)</li>
+            <li>Anschrift des/der Verbraucher(s)</li>
+            <li>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)</li>
+            <li>Datum</li>
+        </ul>
+        <p class="imp-p">(*) Unzutreffendes streichen.</p>
+        <p class="imp-p"><a class="agb-pdf" href="mailto:support@upprime-connect.at?subject=Widerruf&amp;body=An%20Alexander%20Kroes%20e.U.%20(UPPRIME%20CONNECT)%2C%20Glatzham%2019%2C%206252%20Breitenbach%20am%20Inn%2C%20%C3%96sterreich%2C%20E-Mail%3A%20support%40upprime-connect.at%3A%0A%0A-%20Hiermit%20widerrufe(n)%20ich%2Fwir%20(*)%20den%20von%20mir%2Funs%20(*)%20abgeschlossenen%20Vertrag%20%C3%BCber%20den%20Kauf%20der%20folgenden%20Waren%20(*)%2Fdie%20Erbringung%20der%20folgenden%20Dienstleistung%20(*)%3A%0A%0A-%20Bestellt%20am%20(*)%2Ferhalten%20am%20(*)%3A%0A%0A-%20Name%20des%2Fder%20Verbraucher(s)%3A%0A%0A-%20Anschrift%20des%2Fder%20Verbraucher(s)%3A%0A%0A-%20Unterschrift%20des%2Fder%20Verbraucher(s)%20(nur%20bei%20Mitteilung%20auf%20Papier)%3A%0A%0A-%20Datum%3A%0A%0A(*)%20Unzutreffendes%20streichen.">Als E-Mail ausfüllen</a></p>
+    </section>
+
+    <section class="imp-section" id="rechte">
+        <h2 class="agb-teil">Fristen und Folgen</h2>
+        <p class="imp-p">Ob und wie lange ein Widerruf möglich ist und welche Folgen er hat, regelt <a href="./agb.html#p16">§ 16 unserer AGB</a>.</p>
+    </section>
+
+</main>
+
+<footer style="background:rgba(10,10,20,0.6); backdrop-filter:blur(12px); border-top:1px solid rgba(255,255,255,0.07);">
+    <div style="max-width:1180px; margin:0 auto; padding:0 24px;">
+
+        <!-- 3-column layout: Logo/Desc | Agentur | Kontakt -->
+        <div class="ft2-grid">
+
+            <!-- Logo + description -->
+            <div>
+                <img src="./upprime-connect-logo.png" alt="Upprime Connect" width="500" height="500" style="height:124px; width:auto; aspect-ratio:1/1; display:block; margin:-8px 0 16px -6px;" loading="lazy" decoding="async">
+                <p style="color:var(--text-muted); font-size:0.94rem; line-height:1.7; max-width:340px;">
+                    Webdesign, SEO und Branding aus Kufstein. Wir bauen Websites, die gefunden werden und verkaufen. Für Unternehmen in Tirol und darüber hinaus.
+                </p>
+            </div>
+
+            <!-- Agentur -->
+            <div>
+                <h3 class="f-display" style="font-size:0.8rem; font-weight:700; color:var(--text-primary); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:20px;">Agentur</h3>
+                <ul style="list-style:none; display:flex; flex-direction:column; gap:12px;">
+                    <li><a href="./index.html#services" class="ft2-link">Leistungen</a></li>
+                    <li><a href="./webdesign-kufstein.html" class="ft2-link">Webdesign Kufstein</a></li>
+                    <li><a href="./wartung.html" class="ft2-link">Wartung &amp; Pflege</a></li>
+                    <li><a href="./index.html#portfolio" class="ft2-link">Kundenstimmen</a></li>
+                    <li><a href="./index.html#about" class="ft2-link">Über uns</a></li>
+                    <li><a href="./index.html#contact" class="ft2-link">Kontakt</a></li>
+                </ul>
+            </div>
+
+            <!-- Kontakt -->
+            <div>
+                <h3 class="f-display" style="font-size:0.8rem; font-weight:700; color:var(--text-primary); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:20px;">Kontakt</h3>
+                <address style="font-style:normal; color:var(--text-muted); font-size:0.9rem; line-height:1.7; margin-bottom:16px;">
+                    Innovationsraum Kufstein KISS<br>
+                    Unterer Stadtplatz 11<br>
+                    6330 Kufstein, Tirol
+                </address>
+                <ul style="list-style:none; display:flex; flex-direction:column; gap:12px;">
+                    <li><a href="mailto:support@upprime-connect.at" class="ft2-link">support@upprime-connect.at</a></li>
+                </ul>
+                <div class="ft2-socials">
+                    <a href="https://www.facebook.com/upprimeconnect" target="_blank" rel="noopener noreferrer" class="ft2-social" aria-label="Facebook">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.75 8.44-4.92 8.44-9.94z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bewertungen -->
+            <div>
+                <h3 class="f-display" style="font-size:0.8rem; font-weight:700; color:var(--text-primary); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:20px;">Kundenstimmen</h3>
+                <a href="https://www.provenexpert.com/upprime-connect/" target="_blank" rel="noopener noreferrer" class="pe-karte" aria-label="Kundenbewertungen zu Upprime Connect auf ProvenExpert, 4,54 von 5 Sternen aus 5 Bewertungen">
+                    <img src="./provenexpert-empfehlung.webp" alt="ProvenExpert Empfehlung" width="300" height="150" style="width:164px; height:auto; display:block; margin:0 0 4px;" loading="lazy" decoding="async">
+                    <span class="pe-wert">4,54 <span>von 5</span></span>
+                    <svg class="pe-sterne" width="86" height="16" viewBox="0 0 86 16" role="img" aria-hidden="true" focusable="false"><defs><linearGradient id="peTeil" x1="0" x2="1" y1="0" y2="0"><stop offset="54%" stop-color="#F5B50A"/><stop offset="54%" stop-color="rgba(255,255,255,0.16)"/></linearGradient></defs><path transform="translate(0 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(17.5 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(35 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(52.5 0)" fill="#F5B50A" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/><path transform="translate(70 0)" fill="url(#peTeil)" d="M8 0.9l2.18 4.42 4.88.71-3.53 3.44.83 4.86L8 12.04l-4.36 2.29.83-4.86L.94 6.03l4.88-.71z"/></svg>
+                    <span class="pe-zahl">5 Bewertungen</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div style="height:1px; background:rgba(255,255,255,0.07);"></div>
+
+        <!-- Bottom bar: Copyright + legal links -->
+        <div style="padding:20px 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; color:var(--text-muted); font-size:0.84rem;">
+            <div>
+                © 2026 Upprime Connect. Alle Rechte vorbehalten.
+            </div>
+            <div style="display:flex; gap:28px; flex-wrap:wrap;">
+                <a href="./agb.html" class="ft2-link" style="font-size:0.84rem;" rel="terms-of-service">AGB</a>
+                <a href="./widerruf.html" class="ft2-link" style="font-size:0.84rem;">Widerruf</a>
+                <a href="./impressum.html" class="ft2-link" style="font-size:0.84rem;">Impressum</a>
+                <a href="./datenschutz.html" class="ft2-link" style="font-size:0.84rem;" rel="privacy-policy">Datenschutz</a>
+                <a href="./index.html#cookie-settings" class="ft2-link" style="font-size:0.84rem;">Cookie Einstellungen</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
