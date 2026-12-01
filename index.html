@@ -422,7 +422,11 @@
         }
 
         /* ─── Portfolio: Projektliste, Infokarte und Laptop ─── */
-        .pf-rule { width: 84px; height: 2px; background: var(--accent); margin-top: 26px; }
+        .pf-rule { width: 84px; height: 2px; background: var(--accent); margin: 22px 0 34px; }
+        .pf-h2 {
+            font-family: 'Syne', sans-serif; font-weight: 700; font-size: 2.05rem; line-height: 1.1;
+            letter-spacing: -0.01em; text-transform: uppercase; color: var(--text-primary);
+        }
         .pf { display: grid; grid-template-columns: 292px minmax(0, 1fr); gap: 0 34px; align-items: start; margin-top: 56px; }
         .pf-tabs { display: flex; flex-direction: column; align-items: flex-start; gap: 30px; }
         .pf-tab {
@@ -471,6 +475,7 @@
         @media (max-width: 1260px) {
             .pf { grid-template-columns: minmax(0, 1fr); gap: 40px; }
             .pf-tabs { gap: 18px; }
+            .pf-br { display: none; }
             .pf-stage { min-height: 0; padding-bottom: 46px; }
             .pf-visual { position: relative; right: auto; width: 100%; max-width: 660px; margin: 0 auto; }
             .pf-panels { position: relative; width: 100%; max-width: 660px; margin: 34px auto 0; }
@@ -478,6 +483,7 @@
         }
         @media (max-width: 480px) {
             .pf-tab { font-size: 1.4rem; }
+            .pf-h2 { font-size: 1.75rem; }
         }
 
         /* ─── Stats ─── */
@@ -2554,15 +2560,18 @@
             <h2 class="f-display reveal d1" style="font-size:clamp(1.9rem, 5vw, 3.4rem); font-weight:800; letter-spacing:-0.03em; line-height:1.1;">
                 Websites und Marken,<br>die Ergebnisse liefern.
             </h2>
-            <div class="pf-rule reveal d2"></div>
         </div>
 
         <div class="pf reveal d2" id="pf">
 
+            <div class="pf-side">
+            <h2 class="pf-h2">WebDesign<br class="pf-br"> aus Tirol</h2>
+            <div class="pf-rule"></div>
             <div class="pf-tabs" role="tablist" aria-label="Ausgewählte Projekte" aria-orientation="vertical">
                 <button type="button" class="pf-tab" role="tab" id="pf-tab-ms" aria-controls="pf-panel-ms" aria-selected="true" data-pf="ms">Mind-Shift-Coaching</button>
                 <button type="button" class="pf-tab" role="tab" id="pf-tab-dk" aria-controls="pf-panel-dk" aria-selected="false" tabindex="-1" data-pf="dk">Datenschutz Kroes</button>
                 <button type="button" class="pf-tab" role="tab" id="pf-tab-rs" aria-controls="pf-panel-rs" aria-selected="false" tabindex="-1" data-pf="rs">rs-aero Flugmodellbau</button>
+            </div>
             </div>
 
             <div class="pf-stage">
