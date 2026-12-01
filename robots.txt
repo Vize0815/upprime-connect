@@ -1,5 +1,5 @@
 # Upprime Connect
-# Die Website besteht aus drei Seiten. Alles andere im Verzeichnis sind
+# Die Website besteht aus wenigen Seiten. Alles andere im Verzeichnis sind
 # Arbeitsdateien, die zusaetzlich per .htaccess gesperrt sind.
 
 User-agent: *

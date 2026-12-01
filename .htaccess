@@ -4,7 +4,8 @@
 # Dadurch waren Arbeitsdateien wie CLAUDE.md, package.json oder die Social Media
 # Vorlagen oeffentlich abrufbar. Diese Datei sperrt sie wieder.
 #
-# Die Website selbst braucht nur index.html, impressum.html, datenschutz.html,
+# Die Website selbst braucht nur index.html, webdesign-kufstein.html,
+# wartung.html, impressum.html, datenschutz.html,
 # die AGB als PDF, sieben Bilder, die drei Symboldateien und den Ordner
 # fonts. Alles andere darf zu.
 
@@ -38,6 +39,9 @@ AddCharset utf-8 .txt
 # Die Geburtstagsaktion ist beendet, die Teilnahmebedingungen sind entfernt.
 # Alte Links sollen nicht ins Leere laufen, sie landen auf der Startseite.
 Redirect 301 /teilnahmebedingungen.html /
+
+# Alte Adresse, die noch im Suchindex steht
+RedirectMatch 301 ^/seo-agentur-tirol/?$ /
 
 # Diese Datei selbst
 <Files ".htaccess">
