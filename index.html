@@ -422,26 +422,12 @@
         }
 
         /* ─── Portfolio: Projektliste, Infokarte und Laptop ─── */
-        .pf-rule { width: 84px; height: 2px; background: var(--accent); margin: 22px 0 34px; }
+        .pf-rule { width: 84px; height: 2px; background: var(--accent); margin-top: 22px; }
         .pf-h2 {
             font-family: 'Syne', sans-serif; font-weight: 700; font-size: 2.05rem; line-height: 1.1;
             letter-spacing: -0.01em; text-transform: uppercase; color: var(--text-primary);
         }
         .pf { display: grid; grid-template-columns: 292px minmax(0, 1fr); gap: 0 34px; align-items: start; margin-top: 56px; }
-        .pf-tabs { display: flex; flex-direction: column; align-items: flex-start; gap: 30px; }
-        .pf-tab {
-            background: none; border: none; padding: 4px 0; text-align: left; cursor: pointer;
-            font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.62rem; line-height: 1.16;
-            letter-spacing: 0.01em; text-transform: uppercase;
-            color: var(--bg-primary); paint-order: stroke fill;
-            -webkit-text-stroke: 2px rgba(192,132,252,0.75);
-            transition: color 220ms ease, -webkit-text-stroke-color 220ms ease, transform 220ms cubic-bezier(0.23,1,0.32,1);
-        }
-        .pf-tab[aria-selected="true"] { color: var(--text-primary); -webkit-text-stroke-color: transparent; }
-        .pf-tab:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 6px; border-radius: 4px; }
-        @media (hover: hover) and (pointer: fine) {
-            .pf-tab:not([aria-selected="true"]):hover { -webkit-text-stroke-color: #fff; transform: translateX(6px); }
-        }
         .pf-stage { position: relative; min-height: 570px; }
         .pf-frame { position: absolute; left: 130px; right: 0; top: 48px; bottom: 74px; border: 2px solid rgba(192,132,252,0.38); pointer-events: none; }
         .pf-panels { position: absolute; left: 0; top: 0; width: 276px; z-index: 2; display: grid; }
@@ -462,9 +448,12 @@
             background: radial-gradient(closest-side, rgba(147,51,234,0.5), transparent); filter: blur(22px);
         }
         .pf-visual img { position: absolute; height: auto; display: block; }
+        .pf-visual .pf-float img { position: static; width: 100%; }
+        .pf-float:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 4px; border-radius: 14px; }
         .pf-screen { opacity: 0; transition: opacity 320ms ease; }
         .pf-screen.is-on { opacity: 1; }
         .pf-float {
+            position: absolute; padding: 0; border: none; background: none;
             filter: brightness(0.5); cursor: pointer;
             transition: transform 420ms cubic-bezier(0.23,1,0.32,1), filter 320ms ease;
         }
@@ -474,7 +463,6 @@
         }
         @media (max-width: 1260px) {
             .pf { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-            .pf-tabs { gap: 18px; }
             .pf-br { display: none; }
             .pf-stage { min-height: 0; padding-bottom: 46px; }
             .pf-visual { position: relative; right: auto; width: 100%; max-width: 660px; margin: 0 auto; }
@@ -482,8 +470,7 @@
             .pf-frame { left: 6%; right: 6%; top: 60px; bottom: 0; }
         }
         @media (max-width: 480px) {
-            .pf-tab { font-size: 1.4rem; }
-            .pf-h2 { font-size: 1.75rem; }
+            .pf-h2 { font-size: 1.75rem; } .pf-br { display: inline; }
         }
 
         /* ─── Stats ─── */
@@ -1234,9 +1221,8 @@
             .btn-primary:hover { transform: none; }
             .svc-card:hover { transform: none; }
             .chal-card:hover { transform: none; }
-            .pf-tab, .pf-panel, .pf-screen, .pf-float { transition: none; }
+            .pf-panel, .pf-screen, .pf-float { transition: none; }
             .pf-float.is-on { transform: none; }
-            .pf-tab:hover { transform: none !important; }
         }
 
         /* ─── Team Member Card ─── */
@@ -2567,11 +2553,6 @@
             <div class="pf-side">
             <h2 class="pf-h2">WebDesign<br class="pf-br"> aus Tirol</h2>
             <div class="pf-rule"></div>
-            <div class="pf-tabs" role="tablist" aria-label="Ausgewählte Projekte" aria-orientation="vertical">
-                <button type="button" class="pf-tab" role="tab" id="pf-tab-ms" aria-controls="pf-panel-ms" aria-selected="true" data-pf="ms">Mind-Shift-Coaching</button>
-                <button type="button" class="pf-tab" role="tab" id="pf-tab-dk" aria-controls="pf-panel-dk" aria-selected="false" tabindex="-1" data-pf="dk">Datenschutz Kroes</button>
-                <button type="button" class="pf-tab" role="tab" id="pf-tab-rs" aria-controls="pf-panel-rs" aria-selected="false" tabindex="-1" data-pf="rs">rs-aero Flugmodellbau</button>
-            </div>
             </div>
 
             <div class="pf-stage">
@@ -2582,23 +2563,23 @@
                     <img class="pf-screen is-on" src="./portfolio-screen-ms.webp" alt="Website für Mind Shift Coaching auf einem Laptop, umgesetzt von Upprime Connect" width="561" height="440" style="left:52.71%; top:42.05%; width:43.49%;" data-pf="ms" loading="lazy" decoding="async">
                     <img class="pf-screen" src="./portfolio-screen-dk.webp" alt="Website für Datenschutz Kroes auf einem Laptop, umgesetzt von Upprime Connect" width="561" height="440" style="left:52.71%; top:42.05%; width:43.49%;" data-pf="dk" loading="lazy" decoding="async">
                     <img class="pf-screen" src="./portfolio-screen-rs.webp" alt="Website für rs-aero Flugmodellbau auf einem Laptop, umgesetzt von Upprime Connect" width="561" height="440" style="left:52.71%; top:42.05%; width:43.49%;" data-pf="rs" loading="lazy" decoding="async">
-                    <img class="pf-float" src="./portfolio-card-dk.webp" alt="" width="527" height="421" style="left:57.98%; top:5.81%; width:40.85%;" data-pf="dk" loading="lazy" decoding="async">
-                    <img class="pf-float" src="./portfolio-card-rs.webp" alt="" width="544" height="435" style="left:22.95%; top:23.08%; width:42.17%;" data-pf="rs" loading="lazy" decoding="async">
-                    <img class="pf-float is-on" src="./portfolio-card-ms.webp" alt="" width="526" height="408" style="left:1.01%; top:1.88%; width:40.78%;" data-pf="ms" loading="lazy" decoding="async">
+                    <button type="button" class="pf-float" style="left:57.98%; top:5.81%; width:40.85%;" data-pf="dk" aria-pressed="false"><img src="./portfolio-card-dk.webp" alt="Datenschutz Kroes anzeigen" width="527" height="421" loading="lazy" decoding="async"></button>
+                    <button type="button" class="pf-float" style="left:22.95%; top:23.08%; width:42.17%;" data-pf="rs" aria-pressed="false"><img src="./portfolio-card-rs.webp" alt="rs-aero Flugmodellbau anzeigen" width="544" height="435" loading="lazy" decoding="async"></button>
+                    <button type="button" class="pf-float is-on" style="left:1.01%; top:1.88%; width:40.78%;" data-pf="ms" aria-pressed="true"><img src="./portfolio-card-ms.webp" alt="Mind-Shift-Coaching anzeigen" width="526" height="408" loading="lazy" decoding="async"></button>
                 </div>
 
-                <div class="pf-panels">
-                    <div class="pf-panel is-on" role="tabpanel" id="pf-panel-ms" aria-labelledby="pf-tab-ms" data-pf="ms">
+                <div class="pf-panels" aria-live="polite">
+                    <div class="pf-panel is-on" data-pf="ms">
                         <p>Coaching lebt von Vertrauen. Marke, Website und Texte sind hier aus einer Hand entstanden und sprechen Unternehmer und Führungskräfte direkt an.</p>
                         <p class="pf-did">Branding, Website, SEO und Copywriting</p>
                         <a href="#termin" class="btn-primary">Projekt besprechen</a>
                     </div>
-                    <div class="pf-panel" role="tabpanel" id="pf-panel-dk" aria-labelledby="pf-tab-dk" data-pf="dk">
+                    <div class="pf-panel" data-pf="dk">
                         <p>Ein trockenes Thema, klar erzählt. Für Datenschutz Kroes sind Logo, Marke und Website entstanden, dazu Texte, die den Nutzen sofort verständlich machen.</p>
                         <p class="pf-did">Branding, Logo, Website, SEO und Copywriting</p>
                         <a href="#termin" class="btn-primary">Projekt besprechen</a>
                     </div>
-                    <div class="pf-panel" role="tabpanel" id="pf-panel-rs" aria-labelledby="pf-tab-rs" data-pf="rs">
+                    <div class="pf-panel" data-pf="rs">
                         <p>Hier stehen die Flugmodelle im Mittelpunkt. Logo, Website und Texte zeigen das Sortiment auf einen Blick und führen Besucher zum passenden Modell.</p>
                         <p class="pf-did">Logo, Website, SEO und Copywriting</p>
                         <a href="#termin" class="btn-primary">Projekt besprechen</a>
@@ -3214,26 +3195,12 @@ setTimeout(() => { document.querySelectorAll('#hero .reveal').forEach(el => el.c
 (() => {
     const pf = document.getElementById('pf');
     if (!pf) return;
-    const tabs = [...pf.querySelectorAll('.pf-tab')];
-    const show = (key, focus) => {
-        tabs.forEach(t => {
-            const on = t.dataset.pf === key;
-            t.setAttribute('aria-selected', on);
-            t.tabIndex = on ? 0 : -1;
-            if (on && focus) t.focus();
-        });
+    const cards = [...pf.querySelectorAll('.pf-float')];
+    const show = key => {
         pf.querySelectorAll('.pf-panel, .pf-screen, .pf-float').forEach(el => el.classList.toggle('is-on', el.dataset.pf === key));
+        cards.forEach(c => c.setAttribute('aria-pressed', c.dataset.pf === key));
     };
-    tabs.forEach((t, i) => {
-        t.addEventListener('click', () => show(t.dataset.pf));
-        t.addEventListener('keydown', e => {
-            const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-            if (!step) return;
-            e.preventDefault();
-            show(tabs[(i + step + tabs.length) % tabs.length].dataset.pf, true);
-        });
-    });
-    pf.querySelectorAll('.pf-float').forEach(c => c.addEventListener('click', () => show(c.dataset.pf)));
+    cards.forEach(c => c.addEventListener('click', () => show(c.dataset.pf)));
 })();
 
 // ═══════════════════════════════════════════════
