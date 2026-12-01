@@ -440,7 +440,7 @@
         .pf-view { animation: pf-in 360ms cubic-bezier(0.23,1,0.32,1); }
         .pf-view[hidden] { display: none; }
         @keyframes pf-in { from { opacity: 0; transform: translateY(10px); } }
-        .pf { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 0 26px; align-items: start; margin-top: 56px; }
+        .pf { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 0 26px; align-items: start; margin-top: 72px; }
         .pf-stage { position: relative; min-height: 570px; }
         .pf-frame { position: absolute; left: 130px; right: 0; top: 48px; bottom: 74px; border: 2px solid rgba(192,132,252,0.38); pointer-events: none; }
         .pf-panels { position: absolute; left: 0; top: 0; width: 276px; z-index: 2; display: grid; }
@@ -456,6 +456,11 @@
         .pf-panel .pf-did { color: var(--accent-light); font-size: 0.9rem; line-height: 1.6; margin-bottom: 24px; }
         .pf-panel .btn-primary { margin-top: auto; }
         .pf-visual { position: absolute; right: -36px; top: 22px; width: 588px; aspect-ratio: 1720 / 1560; }
+        .pf-hint {
+            position: absolute; right: 0; top: -34px; padding-left: 40px;
+            font-size: 0.94rem; line-height: 1.4; color: var(--accent-light);
+        }
+        .pf-hint::before { content: ''; position: absolute; left: 0; top: 50%; width: 28px; height: 1px; background: currentColor; }
         .pf-visual--seo { aspect-ratio: 1280 / 1040; top: 44px; }
         .pf-visual::before {
             content: ''; position: absolute; left: 24%; right: 2%; bottom: -5%; height: 22%;
@@ -478,6 +483,7 @@
         @media (max-width: 1260px) {
             .pf { grid-template-columns: minmax(0, 1fr); gap: 40px; }
             .pf-stage { min-height: 0; padding-bottom: 46px; }
+            .pf-hint { position: relative; right: auto; top: 0; width: fit-content; margin: 0 auto 22px; }
             .pf-visual { position: relative; right: auto; top: 0; width: 100%; max-width: 660px; margin: 0 auto; }
             .pf-panels { position: relative; width: 100%; max-width: 660px; margin: 34px auto 0; }
             .pf-frame { left: 6%; right: 6%; top: 60px; bottom: 0; }
@@ -2574,6 +2580,7 @@
                 <div class="pf-frame" aria-hidden="true"></div>
 
                 <div class="pf-view" id="pf-view-web">
+                <p class="pf-hint">Auszug aus unseren Kundenprojekten</p>
                 <div class="pf-visual">
                     <img src="./portfolio-laptop.webp" alt="" width="903" height="675" style="left:27.91%; top:39.74%; width:70%;" loading="lazy" decoding="async">
                     <img class="pf-screen is-on" src="./portfolio-screen-ms.webp" alt="Website für Mind Shift Coaching auf einem Laptop, umgesetzt von Upprime Connect" width="561" height="440" style="left:52.71%; top:42.05%; width:43.49%;" data-pf="ms" loading="lazy" decoding="async">
