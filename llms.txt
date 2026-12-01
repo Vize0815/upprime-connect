@@ -1,6 +1,6 @@
 # Upprime Connect
 
-> Webdesign, SEO und Branding Agentur aus Kufstein in Tirol. Individuelle Websites ohne Vorlagen oder Baukästen, für kleine und mittlere Unternehmen in Tirol, Österreich und Deutschland. Gegründet im Oktober 2024, Inhaber Alexander Kroes (Alexander Kroes e.U.).
+> Webdesign und SEO Agentur aus Kufstein in Tirol. Individuelle Websites ohne Vorlagen oder Baukästen, für kleine und mittlere Unternehmen in Tirol, Österreich und Deutschland. Gegründet im Oktober 2024, Inhaber Alexander Kroes (Alexander Kroes e.U.).
 
 ## Kontakt
 
@@ -13,7 +13,6 @@
 
 - Website Entwicklung: individuelle Unternehmenswebsites und Relaunches, schnell ladend und für Google aufgebaut
 - SEO und Online Sichtbarkeit: lokale Suchmaschinenoptimierung, technische SEO und Core Web Vitals
-- Branding und Markenstrategie
 - Logo auf Anfrage
 - Videoproduktion und Business Fotografie
 - WordPress Wartung und Pflege: drei Pakete (Content, Content Plus, Business) ab 45 € netto im Monat, monatlich kündbar
@@ -28,8 +27,8 @@
 
 ## Team
 
-- Alexander Kroes, Creative Director
-- Bernadette Artmann, Entwicklung und SEO Texte
+- Alexander Kroes, Gründer und Creative Director
+- Bernadette Artmann, externe Partnerin für Entwicklung und SEO Texte
 
 ## Seiten
 

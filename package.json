@@ -1,7 +1,7 @@
 {
   "name": "upprime-connect",
   "version": "1.0.0",
-  "description": "Upprime Connect — Webdesign, SEO & Branding Agentur",
+  "description": "Upprime Connect — Webdesign und SEO Agentur",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
