@@ -492,23 +492,47 @@
             .pf-tab { font-size: 1.4rem; }
         }
 
-        /* ─── Über uns: Schichten einer Website ─── */
+        /* ─── Über uns: Schichten einer Website ───
+           Ohne Klasse av-run steht das fertige Bild. Das Skript setzt av-run
+           und schaltet die Schichten von unten nach oben ein. */
         .av { position: relative; width: 100%; max-width: 560px; margin: 0 auto; }
         .av::before {
-            content: ''; position: absolute; inset: 4% 22% 4% -6%; pointer-events: none;
+            content: ''; position: absolute; inset: 14% 22% 4% -6%; pointer-events: none;
             background: radial-gradient(closest-side, rgba(147,51,234,0.24), transparent);
         }
-        .av svg { position: relative; display: block; width: 100%; height: auto; overflow: visible; }
-        .av-t { font-family: 'Syne', sans-serif; font-weight: 600; font-size: 20px; fill: #C9C9E4; }
-        .av-t--on { fill: #fff; font-weight: 700; }
-        .av-s { font-family: 'DM Sans', sans-serif; font-size: 16px; fill: var(--accent-light); }
-        @media (max-width: 480px) { .av-t { font-size: 24px; } .av-s { font-size: 19px; } }
-        .av-l { transform: translateY(var(--up)); transition: transform 900ms cubic-bezier(0.23,1,0.32,1); transition-delay: calc(var(--i) * 70ms + 200ms); }
+        .av > svg { position: relative; display: block; width: 100%; height: auto; overflow: visible; }
+        .av-t { font-family: 'Syne', sans-serif; font-weight: 600; font-size: 20px; fill: #F0F0FF; }
+        .av-q { font-size: 18.5px; }
+        .av-s { font-family: 'DM Sans', sans-serif; font-size: 15.5px; fill: var(--accent-light); }
+        .av-l { transform: translateY(var(--up)); transition: transform 900ms cubic-bezier(0.23,1,0.32,1); transition-delay: calc(var(--i) * 60ms + 150ms); }
         .av.v .av-l { transform: none; }
-        .av-l text, .av-x { opacity: 0; transition: opacity 400ms ease 900ms; }
-        .av.v .av-l text, .av.v .av-x { opacity: 1; }
+        .av-x, .av-c { opacity: 0; transition: opacity 450ms ease; }
+        .av.v .av-x, .av.v .av-c { opacity: 1; }
+        .av-dim { opacity: 0; transition: opacity 500ms ease; }
+        .av-p path { stroke-dasharray: 88; stroke-dashoffset: 0; transition: stroke-dashoffset 520ms cubic-bezier(0.45,0,0.2,1); filter: drop-shadow(0 0 5px rgba(192,132,252,0.9)); }
+        .av-p circle { transition: opacity 250ms ease; }
+        .av-ki { opacity: 1; transition: opacity 450ms ease, transform 500ms cubic-bezier(0.23,1,0.32,1); }
+
+        .av-run.v .av-l:not(.on) .av-c { opacity: 0.4; }
+        .av-run .av-l:not(.on) .av-dim { opacity: 0.66; }
+        .av-run .av-l:not(.on) .av-p path { stroke-dashoffset: 88; opacity: 0; }
+        .av-run .av-l:not(.on) .av-p circle { opacity: 0; }
+        .av-run:not(.done) .av-ki { opacity: 0; transform: translateY(14px); }
+
+        .av-again {
+            display: flex; align-items: center; gap: 8px; margin: 14px auto 0; padding: 9px 17px;
+            font-family: 'DM Sans', sans-serif; font-size: 0.88rem; font-weight: 600; color: var(--text-primary);
+            border-radius: 100px; border: 1px solid rgba(147,51,234,0.28); background: rgba(147,51,234,0.10); cursor: pointer;
+            opacity: 0; visibility: hidden; position: relative;
+            transition: opacity 300ms ease, background 180ms ease, transform 150ms ease;
+        }
+        .av-again[hidden] { display: none; }
+        .av.done .av-again { opacity: 1; visibility: visible; }
+        .av-again:hover { background: rgba(147,51,234,0.2); }
+        .av-again:active { transform: scale(0.97); }
+        @media (max-width: 480px) { .av-t { font-size: 23px; } .av-q { font-size: 19px; } .av-s { font-size: 16.5px; } }
         @media (prefers-reduced-motion: reduce) {
-            .av-l, .av-l text, .av-x { transition: none; }
+            .av-l, .av-x, .av-c, .av-dim, .av-p path, .av-p circle, .av-ki { transition: none; }
         }
 
         /* ─── Stats ─── */
@@ -2694,45 +2718,79 @@
                 </div>
             </div>
 
-            <div class="av reveal d2">
-                <svg viewBox="0 0 544 526" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aufgefächerte Schichten einer Website. Oben die sichtbare Website, darunter Gestaltung, Texte, SEO sowie Technik und Betreuung.">
-                    <defs><linearGradient id="av-top" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9333EA"/><stop offset="1" stop-color="#6D5CF0"/></linearGradient></defs>
-                    <g class="av-l" style="--i:4; --up:-376px;">
-                        <path d="M4.8,441L221.3,516L368.5,465v10L221.3 526L4.8 451Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
-                        <path d="M152,390L368.5,465L221.3,516L4.8,441Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
-                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 390)"><path d="M56 46 24 80l32 34M108 46l32 34-32 34M92 40 72 120" stroke="#C084FC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="166" y="24" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="40" r="5" fill="#34D399"/><rect x="192" y="37" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/><rect x="166" y="68" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="84" r="5" fill="#C084FC"/><rect x="192" y="81" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/><rect x="166" y="112" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="128" r="5" fill="#4F8EF7"/><rect x="192" y="125" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/></g>
-                        <path class="av-x" d="M371.5 467H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
-                        <text class="av-t" x="394" y="462">Technik und<tspan x="394" dy="1.2em">Betreuung</tspan></text>
+            <div class="av reveal d2" id="av">
+                <svg viewBox="0 -112 566 704" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schichten einer Website. Unten die Technik, darüber KI Lesbarkeit, SEO, Texte und Gestaltung, ganz oben die sichtbare Website. Erst das Zusammenspiel aller Schichten sorgt dafür, dass eine KI die Inhalte versteht.">
+                    <defs>
+                        <linearGradient id="av-top" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9333EA"/><stop offset="1" stop-color="#6D5CF0"/></linearGradient>
+                        <linearGradient id="av-beam" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="566" y2="0"><stop stop-color="#C084FC"/><stop offset="1" stop-color="#7AA8FF"/></linearGradient>
+                    </defs>
+                    <g class="av-l" style="--i:5; --up:-440px;">
+                        <path d="M4.8,505L221.3,580L368.5,529v10L221.3 590L4.8 515Z" fill="#1D1640" stroke="rgba(192,132,252,0.4)"/>
+                        <path d="M152,454L368.5,529L221.3,580L4.8,505Z" fill="#140F2A" stroke="rgba(192,132,252,0.6)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 454)"><path d="M56 46 24 80l32 34M108 46l32 34-32 34M92 40 72 120" stroke="#C084FC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="166" y="24" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="40" r="5" fill="#34D399"/><rect x="192" y="37" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/><rect x="166" y="68" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="84" r="5" fill="#C084FC"/><rect x="192" y="81" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/><rect x="166" y="112" width="64" height="32" rx="6" fill="rgba(255,255,255,.07)"/><circle cx="180" cy="128" r="5" fill="#4F8EF7"/><rect x="192" y="125" width="28" height="6" rx="3" fill="rgba(240,240,255,.35)"/></g>
+                        <path class="av-dim" d="M152,454L368.5,529v10L221.3 590L4.8 515L4.8,505Z" fill="#0A0A16"/>
+                        <g class="av-p"><path d="M23.8 505.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="23.8" cy="505.6" r="4" fill="#E9D5FF"/><path d="M221.3 571.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="221.3" cy="571.6" r="4" fill="#E9D5FF"/><path d="M347.7 529v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="347.7" cy="529" r="4" fill="#E9D5FF"/></g>
+                        <path class="av-x" d="M371.5 531H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <g class="av-c"><text class="av-t" x="394" y="531">Technik</text><text class="av-s" x="394" y="554">trägt alles darüber</text></g>
                     </g>
-                    <g class="av-l" style="--i:3; --up:-282px;">
-                        <path d="M4.8,347L221.3,422L368.5,371v10L221.3 432L4.8 357Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
-                        <path d="M152,296L368.5,371L221.3,422L4.8,347Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
-                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 296)"><rect x="20" y="22" width="206" height="30" rx="15" fill="rgba(255,255,255,.07)" stroke="#C084FC" stroke-width="2"/><circle cx="40" cy="36" r="6" stroke="#C084FC" stroke-width="2.5"/><path d="M45 41l6 6" stroke="#C084FC" stroke-width="2.5" stroke-linecap="round"/><rect x="62" y="33" width="74" height="8" rx="4" fill="rgba(240,240,255,.4)"/><rect x="26" y="134" width="20" height="24" rx="4" fill="rgba(192,132,252,.4)"/><rect x="60" y="118" width="20" height="40" rx="4" fill="rgba(192,132,252,.4)"/><rect x="94" y="124" width="20" height="34" rx="4" fill="rgba(192,132,252,.4)"/><rect x="128" y="102" width="20" height="56" rx="4" fill="rgba(192,132,252,.4)"/><rect x="162" y="88" width="20" height="70" rx="4" fill="#9333EA"/><rect x="196" y="70" width="20" height="88" rx="4" fill="#9333EA"/></g>
-                        <path class="av-x" d="M371.5 373H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
-                        <text class="av-t" x="394" y="378">SEO</text>
+                    <g class="av-l" style="--i:4; --up:-352px;">
+                        <path d="M4.8,417L221.3,492L368.5,441v10L221.3 502L4.8 427Z" fill="#1D1640" stroke="rgba(192,132,252,0.4)"/>
+                        <path d="M152,366L368.5,441L221.3,492L4.8,417Z" fill="#140F2A" stroke="rgba(192,132,252,0.6)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 366)"><path d="M48 46 112 88 62 134M112 88 178 44M112 88 190 124M178 44 222 84 190 124" stroke="rgba(192,132,252,.55)" stroke-width="2.5"/><circle cx="48" cy="46" r="9" fill="#C084FC"/><circle cx="62" cy="134" r="9" fill="#4F8EF7"/><circle cx="178" cy="44" r="9" fill="#4F8EF7"/><circle cx="222" cy="84" r="9" fill="rgba(240,240,255,.6)"/><circle cx="190" cy="124" r="9" fill="#C084FC"/><circle cx="112" cy="88" r="24" fill="#9333EA"/><path d="M112 70c1.5 10 6 15 16 18-10 2-14.5 7-16 18-1.5-11-6-16-16-18 10-3 14.5-8 16-18Z" fill="#fff"/></g>
+                        <path class="av-dim" d="M152,366L368.5,441v10L221.3 502L4.8 427L4.8,417Z" fill="#0A0A16"/>
+                        <g class="av-p"><path d="M23.8 417.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="23.8" cy="417.6" r="4" fill="#E9D5FF"/><path d="M221.3 483.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="221.3" cy="483.6" r="4" fill="#E9D5FF"/><path d="M347.7 441v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="347.7" cy="441" r="4" fill="#E9D5FF"/></g>
+                        <path class="av-x" d="M371.5 443H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <g class="av-c"><text class="av-t" x="394" y="443">KI Lesbarkeit</text><text class="av-s" x="394" y="466">damit KI dich versteht</text></g>
                     </g>
-                    <g class="av-l" style="--i:2; --up:-188px;">
-                        <path d="M4.8,253L221.3,328L368.5,277v10L221.3 338L4.8 263Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
-                        <path d="M152,202L368.5,277L221.3,328L4.8,253Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
-                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 202)"><rect x="20" y="22" width="120" height="16" rx="4" fill="#C084FC"/><rect x="20" y="54" width="200" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="72" width="186" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="118" width="150" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="136" width="176" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="90" width="84" height="8" rx="4" fill="#9333EA"/><rect x="110" y="90" width="96" height="8" rx="4" fill="rgba(240,240,255,.34)"/></g>
-                        <path class="av-x" d="M371.5 279H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
-                        <text class="av-t" x="394" y="284">Texte</text>
+                    <g class="av-l" style="--i:3; --up:-264px;">
+                        <path d="M4.8,329L221.3,404L368.5,353v10L221.3 414L4.8 339Z" fill="#1D1640" stroke="rgba(192,132,252,0.4)"/>
+                        <path d="M152,278L368.5,353L221.3,404L4.8,329Z" fill="#140F2A" stroke="rgba(192,132,252,0.6)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 278)"><rect x="20" y="22" width="206" height="30" rx="15" fill="rgba(255,255,255,.07)" stroke="#C084FC" stroke-width="2"/><circle cx="40" cy="36" r="6" stroke="#C084FC" stroke-width="2.5"/><path d="M45 41l6 6" stroke="#C084FC" stroke-width="2.5" stroke-linecap="round"/><rect x="62" y="33" width="74" height="8" rx="4" fill="rgba(240,240,255,.4)"/><rect x="26" y="134" width="20" height="24" rx="4" fill="rgba(192,132,252,.4)"/><rect x="60" y="118" width="20" height="40" rx="4" fill="rgba(192,132,252,.4)"/><rect x="94" y="124" width="20" height="34" rx="4" fill="rgba(192,132,252,.4)"/><rect x="128" y="102" width="20" height="56" rx="4" fill="rgba(192,132,252,.4)"/><rect x="162" y="88" width="20" height="70" rx="4" fill="#9333EA"/><rect x="196" y="70" width="20" height="88" rx="4" fill="#9333EA"/></g>
+                        <path class="av-dim" d="M152,278L368.5,353v10L221.3 414L4.8 339L4.8,329Z" fill="#0A0A16"/>
+                        <g class="av-p"><path d="M23.8 329.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="23.8" cy="329.6" r="4" fill="#E9D5FF"/><path d="M221.3 395.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="221.3" cy="395.6" r="4" fill="#E9D5FF"/><path d="M347.7 353v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="347.7" cy="353" r="4" fill="#E9D5FF"/></g>
+                        <path class="av-x" d="M371.5 355H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <g class="av-c"><text class="av-t" x="394" y="355">SEO</text><text class="av-s" x="394" y="378">für Google auffindbar</text></g>
                     </g>
-                    <g class="av-l" style="--i:1; --up:-94px;">
-                        <path d="M4.8,159L221.3,234L368.5,183v10L221.3 244L4.8 169Z" fill="#171331" stroke="rgba(192,132,252,0.28)"/>
-                        <path d="M152,108L368.5,183L221.3,234L4.8,159Z" fill="#110E22" stroke="rgba(192,132,252,0.38)" stroke-width="1.2" stroke-linejoin="round"/>
-                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 108)"><rect x="170" y="20" width="60" height="26" rx="6" fill="#9333EA"/><rect x="170" y="54" width="60" height="26" rx="6" fill="#C084FC"/><rect x="170" y="88" width="60" height="26" rx="6" fill="#4F8EF7"/><rect x="170" y="122" width="60" height="26" rx="6" fill="#F0F0FF"/><circle cx="70" cy="85" r="50" stroke="#C084FC" stroke-width="2"/><circle cx="104" cy="85" r="50" stroke="#4F8EF7" stroke-width="2"/><path d="M14 85H156M87 24V146" stroke="rgba(240,240,255,.25)" stroke-width="1.5" stroke-dasharray="4 5"/></g>
-                        <path class="av-x" d="M371.5 185H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
-                        <text class="av-t" x="394" y="190">Gestaltung</text>
+                    <g class="av-l" style="--i:2; --up:-176px;">
+                        <path d="M4.8,241L221.3,316L368.5,265v10L221.3 326L4.8 251Z" fill="#1D1640" stroke="rgba(192,132,252,0.4)"/>
+                        <path d="M152,190L368.5,265L221.3,316L4.8,241Z" fill="#140F2A" stroke="rgba(192,132,252,0.6)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 190)"><rect x="20" y="22" width="120" height="16" rx="4" fill="#C084FC"/><rect x="20" y="54" width="200" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="72" width="186" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="118" width="150" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="136" width="176" height="8" rx="4" fill="rgba(240,240,255,.34)"/><rect x="20" y="90" width="84" height="8" rx="4" fill="#9333EA"/><rect x="110" y="90" width="96" height="8" rx="4" fill="rgba(240,240,255,.34)"/></g>
+                        <path class="av-dim" d="M152,190L368.5,265v10L221.3 326L4.8 251L4.8,241Z" fill="#0A0A16"/>
+                        <g class="av-p"><path d="M23.8 241.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="23.8" cy="241.6" r="4" fill="#E9D5FF"/><path d="M221.3 307.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="221.3" cy="307.6" r="4" fill="#E9D5FF"/><path d="M347.7 265v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="347.7" cy="265" r="4" fill="#E9D5FF"/></g>
+                        <path class="av-x" d="M371.5 267H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <g class="av-c"><text class="av-t" x="394" y="267">Texte</text><text class="av-s" x="394" y="290">sagen, was du anbietest</text></g>
+                    </g>
+                    <g class="av-l" style="--i:1; --up:-88px;">
+                        <path d="M4.8,153L221.3,228L368.5,177v10L221.3 238L4.8 163Z" fill="#1D1640" stroke="rgba(192,132,252,0.4)"/>
+                        <path d="M152,102L368.5,177L221.3,228L4.8,153Z" fill="#140F2A" stroke="rgba(192,132,252,0.6)" stroke-width="1.2" stroke-linejoin="round"/>
+                        <g transform="matrix(0.866 0.3 -0.866 0.3 152 102)"><rect x="170" y="20" width="60" height="26" rx="6" fill="#9333EA"/><rect x="170" y="54" width="60" height="26" rx="6" fill="#C084FC"/><rect x="170" y="88" width="60" height="26" rx="6" fill="#4F8EF7"/><rect x="170" y="122" width="60" height="26" rx="6" fill="#F0F0FF"/><circle cx="70" cy="85" r="50" stroke="#C084FC" stroke-width="2"/><circle cx="104" cy="85" r="50" stroke="#4F8EF7" stroke-width="2"/><path d="M14 85H156M87 24V146" stroke="rgba(240,240,255,.25)" stroke-width="1.5" stroke-dasharray="4 5"/></g>
+                        <path class="av-dim" d="M152,102L368.5,177v10L221.3 238L4.8 163L4.8,153Z" fill="#0A0A16"/>
+                        <g class="av-p"><path d="M23.8 153.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="23.8" cy="153.6" r="4" fill="#E9D5FF"/><path d="M221.3 219.6v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="221.3" cy="219.6" r="4" fill="#E9D5FF"/><path d="M347.7 177v-88" stroke="url(#av-beam)" stroke-width="3" stroke-linecap="round"/><circle cx="347.7" cy="177" r="4" fill="#E9D5FF"/></g>
+                        <path class="av-x" d="M371.5 179H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
+                        <g class="av-c"><text class="av-t" x="394" y="179">Gestaltung</text><text class="av-s" x="394" y="202">schafft Vertrauen</text></g>
                     </g>
                     <g class="av-l" style="--i:0; --up:0px;">
                         <path d="M4.8,65L221.3,140L368.5,89v10L221.3 150L4.8 75Z" fill="#5B21B6" stroke="rgba(192,132,252,0.6)"/>
                         <path d="M152,14L368.5,89L221.3,140L4.8,65Z" fill="url(#av-top)" stroke="rgba(192,132,252,0.9)" stroke-width="1.2" stroke-linejoin="round"/>
                         <g transform="matrix(0.866 0.3 -0.866 0.3 152 14)"><rect x="12" y="12" width="226" height="16" rx="4" fill="rgba(255,255,255,.14)"/><rect x="18" y="17" width="34" height="6" rx="3" fill="#fff"/><rect x="150" y="17" width="22" height="6" rx="3" fill="rgba(240,240,255,.5)"/><rect x="178" y="17" width="22" height="6" rx="3" fill="rgba(240,240,255,.5)"/><rect x="206" y="15" width="26" height="10" rx="5" fill="#fff"/><rect x="18" y="44" width="104" height="12" rx="3" fill="#fff"/><rect x="18" y="62" width="82" height="12" rx="3" fill="#fff"/><rect x="18" y="82" width="96" height="5" rx="2" fill="rgba(240,240,255,.6)"/><rect x="18" y="92" width="76" height="5" rx="2" fill="rgba(240,240,255,.6)"/><rect x="18" y="106" width="52" height="16" rx="8" fill="#fff"/><rect x="140" y="42" width="92" height="82" rx="8" fill="rgba(255,255,255,.22)"/><rect x="152" y="90" width="68" height="24" rx="5" fill="rgba(255,255,255,.35)"/><rect x="18" y="136" width="66" height="22" rx="5" fill="rgba(255,255,255,.18)"/><rect x="92" y="136" width="66" height="22" rx="5" fill="rgba(255,255,255,.18)"/><rect x="166" y="136" width="66" height="22" rx="5" fill="rgba(255,255,255,.18)"/></g>
+                        <path class="av-dim" d="M152,14L368.5,89v10L221.3 150L4.8 75L4.8,65Z" fill="#0A0A16"/>
                         <path class="av-x" d="M371.5 91H386" stroke="rgba(192,132,252,.55)" stroke-dasharray="3 4"/>
-                        <text class="av-t av-t--on" x="394" y="96">Website</text><text class="av-s" x="394" y="118">der sichtbare Teil</text>
+                        <g class="av-c"><text class="av-t" x="394" y="91">Website</text><text class="av-s" x="394" y="114">der sichtbare Teil</text></g>
+                    </g>
+                    <g class="av-ki">
+                        <path d="M186.6 73V-32" stroke="#E9D5FF" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+                        <circle cx="186.6" cy="73" r="5" fill="#fff"/>
+                        <rect x="96" y="-108" width="376" height="76" rx="18" fill="#17122E" stroke="#C084FC" stroke-width="1.5"/>
+                        <circle cx="134" cy="-70" r="20" fill="#9333EA"/>
+                        <path d="M134 -84c1.3 8.5 5 12.5 13 14-8 1.5-11.7 5.5-13 14-1.3-8.5-5-12.5-13-14 8-1.5 11.7-5.5 13-14Z" fill="#fff"/>
+                        <text class="av-s" x="168" y="-78">KI Assistent</text>
+                        <text class="av-t av-q" x="168" y="-52">Ich verstehe, was ihr anbietet.</text>
                     </g>
                 </svg>
+                <button type="button" class="av-again" id="av-again" hidden>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Noch einmal ansehen
+                </button>
             </div>
 
         </div>
@@ -3289,6 +3347,32 @@ setTimeout(() => { document.querySelectorAll('#hero .reveal').forEach(el => el.c
         pf.querySelectorAll('.pf-view[hidden] img').forEach(i => { i.loading = 'eager'; });
         o.disconnect();
     }, { rootMargin: '300px' }).observe(pf);
+})();
+
+// ═══════════════════════════════════════════════
+//  Über uns: Licht steigt durch die Schichten
+// ═══════════════════════════════════════════════
+(() => {
+    const av = document.getElementById('av');
+    if (!av || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const layers = [...av.querySelectorAll('.av-l')]; // im Code steht die unterste zuerst
+    const again = document.getElementById('av-again');
+    let timers = [];
+    const play = wait => {
+        timers.forEach(clearTimeout);
+        av.classList.remove('done');
+        layers.forEach(l => l.classList.remove('on'));
+        timers = layers.map((l, i) => setTimeout(() => l.classList.add('on'), wait + i * 750));
+        timers.push(setTimeout(() => av.classList.add('done'), wait + layers.length * 750 + 250));
+    };
+    av.classList.add('av-run');
+    again.hidden = false;
+    again.addEventListener('click', () => play(500));
+    new IntersectionObserver((en, o) => {
+        if (!en[0].isIntersecting) return;
+        o.disconnect();
+        play(1400);
+    }, { threshold: 0.4 }).observe(av);
 })();
 
 // ═══════════════════════════════════════════════
