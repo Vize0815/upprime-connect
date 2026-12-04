@@ -34,6 +34,7 @@
 
 - [Startseite](https://upprime-connect.at/): Leistungen, Arbeitsweise, Referenzen und häufige Fragen
 - [Webdesign Kufstein](https://upprime-connect.at/webdesign-kufstein.html): Agentur, Leistungen, Standort und häufige Fragen für Kufstein und Umgebung
+- [Über uns](https://upprime-connect.at/ueber-uns.html): Team, Grundsätze und Unternehmen
 - [Wartung und Pflege](https://upprime-connect.at/wartung.html): WordPress Wartungspakete mit Preisen
 - [AGB](https://upprime-connect.at/agb.html): Allgemeine Geschäftsbedingungen, Stand 12.10.2026
 - [Impressum](https://upprime-connect.at/impressum.html)

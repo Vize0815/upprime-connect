@@ -5,7 +5,7 @@
 # Vorlagen oeffentlich abrufbar. Diese Datei sperrt sie wieder.
 #
 # Die Website selbst braucht nur index.html, webdesign-kufstein.html,
-# wartung.html, impressum.html, datenschutz.html,
+# ueber-uns.html, wartung.html, agb.html, widerruf.html, impressum.html, datenschutz.html,
 # die AGB als PDF, sieben Bilder, die drei Symboldateien und den Ordner
 # fonts. Alles andere darf zu.
 
