@@ -639,13 +639,23 @@
         .wg-btext small { color: rgba(255,255,255,0.62); font-size: clamp(10px, 1.2vw, 12.5px); }
         .wg-haken { fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 2; stroke-dashoffset: 0; }
         .wg-live { transform-box: fill-box; transform-origin: center; }
-        .wg-schritte { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-        .wg-schritte li { transition: opacity 500ms ease; }
-        .wg-balken { position: relative; display: block; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(255,255,255,0.08); margin-bottom: 18px; }
-        .wg-balken::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #9333EA, #C084FC); transform-origin: left center; }
-        .wg-nr { display: block; font-family: 'Kiona','Syne',sans-serif; font-size: 0.72rem; letter-spacing: 0.2em; color: var(--accent-light); margin-bottom: 10px; }
-        .wg-schritte h3 { font-size: 1.02rem; font-weight: 700; color: #fff; margin-bottom: 8px; line-height: 1.35; }
+        .wg-schritte { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .wg-schritte li { position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 26px 22px 22px; border-radius: 16px; background: rgba(255,255,255,0.025); border: 1px solid rgba(192,132,252,0.16); transition: opacity 500ms ease, border-color 500ms ease, background 500ms ease, transform 500ms var(--aus), box-shadow 500ms ease; }
+        .wg-schritte li.jetzt { transform: translateY(-4px); box-shadow: 0 18px 44px rgba(147,51,234,0.22); }
+        .wg-schritte li.jetzt, .wg.fertig .wg-schritte li, .wg-schritte li.dran { border-color: rgba(192,132,252,0.5); background: linear-gradient(180deg, rgba(147,51,234,0.16), rgba(147,51,234,0.03) 75%); }
+        .wg-balken { position: absolute; left: 0; right: 0; top: 0; display: block; height: 3px; overflow: hidden; background: rgba(255,255,255,0.06); }
+        .wg-balken::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #9333EA, #C084FC, #4F8EF7); transform-origin: left center; }
+        .wg-kopf { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+        .wg-nr { flex: none; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 2.7rem; line-height: 1; letter-spacing: -0.02em; background: linear-gradient(135deg, #C084FC, #4F8EF7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .wg-schritte h3 { font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 1.14rem; letter-spacing: 0; text-transform: none; color: #fff; line-height: 1.3; margin: 0; }
         .wg-schritte p { color: var(--text-body); font-size: 0.93rem; line-height: 1.6; }
+        .wg-schritte p.wg-vorteil { margin-top: auto; padding-top: 16px; display: flex; flex-direction: column; gap: 5px; color: #fff; font-weight: 700; font-size: 1rem; line-height: 1.4; }
+        .wg-schritte p.wg-vorteil::before { content: ''; display: block; height: 1px; margin: 0 0 14px; background: rgba(255,255,255,0.08); order: -1; }
+        .wg-vl { font-family: 'Kiona','Syne',sans-serif; font-weight: 400; font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent-light); }
+        .wg-mark { position: absolute; z-index: 2; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 0.85rem; color: #fff; background: linear-gradient(135deg, #9333EA, #4F8EF7); box-shadow: 0 0 0 4px rgba(10,8,20,0.85), 0 6px 18px rgba(147,51,234,0.45); }
+        .wg-m1 { left: 1.6%; top: 31.5%; }
+        .wg-m2 { left: 47.4%; top: 30%; }
+        .wg-m3 { left: -12px; top: -12px; }
 
         /* Startzustand, nur wenn JS die Animation steuert */
         .w-lauf:not(.s1) .wg-p { stroke-dashoffset: 1.02; }
@@ -657,6 +667,10 @@
         .w-lauf:not(.s3) .wg-haken { stroke-dashoffset: 1.02; }
         .w-lauf:not(.s3) .wg-url, .w-lauf:not(.s3) .wg-live { opacity: 0; }
         .w-lauf li:not(.dran) { opacity: 0.35; }
+        .w-lauf:not(.s1) .wg-m1, .w-lauf:not(.s2) .wg-m2, .w-lauf:not(.s3) .wg-m3 { opacity: 0; transform: scale(0.4); }
+        .wg.s1 .wg-m1 { transition: opacity 250ms ease 1100ms, transform 500ms cubic-bezier(0.34,1.56,0.64,1) 1100ms; }
+        .wg.s2 .wg-m2 { transition: opacity 250ms ease 400ms, transform 500ms cubic-bezier(0.34,1.56,0.64,1) 400ms; }
+        .wg.s3 .wg-m3 { transition: opacity 250ms ease 600ms, transform 500ms cubic-bezier(0.34,1.56,0.64,1) 600ms; }
         .w-lauf li:not(.dran) .wg-balken::after { transform: scaleX(0); }
         .wg.s2 .wg-ziel, .wg.s2 .wg-x { opacity: 0; }
         .wg.s2 .wg-plan { opacity: 0.3; }
@@ -679,8 +693,11 @@
 
         @media (max-width: 720px) {
             .wg-bild { margin-bottom: 24px; }
-            .wg-schritte { grid-template-columns: 1fr; gap: 22px; }
-            .wg-balken { margin-bottom: 14px; }
+            .wg-schritte { grid-template-columns: 1fr; gap: 14px; }
+            .wg-schritte li { padding: 22px 18px 18px; }
+            .wg-nr { font-size: 2.2rem; }
+            .wg-mark { width: 18px; height: 18px; font-size: 0.6rem; box-shadow: 0 0 0 3px rgba(10,8,20,0.85); }
+            .wg-m3 { left: -8px; top: -8px; }
             .wg-btext small { display: none; }
             .wg-blase { top: 50%; right: 4%; gap: 6px; padding: 5px 9px 5px 5px; border-radius: 9px; border-width: 1px; }
             .wg-blase::after { width: 8px; height: 8px; bottom: -5px; border-width: 0 1px 1px 0; }
@@ -1449,12 +1466,14 @@
                         <rect class="wg-f" style="--k:6" x="66" y="276" width="80" height="6" rx="3" fill="rgba(255,255,255,0.85)"/>
                         <g class="wg-stift"><path d="M0 0 3 -10 19 -26a4.2 4.2 0 0 1 6 6L9 -4Z"/></g>
                     </svg>
-                    <div class="wg-blase"><span class="wg-check"><svg viewBox="0 0 24 24" fill="none"><path class="wg-haken" pathLength="1" d="m7 12.5 3.5 3.5L17 9"/></svg></span><span class="wg-btext"><b>Dein Richtwert</b><small>steht fest, bevor du beauftragst.</small></span></div>
+                    <span class="wg-mark wg-m1">1</span>
+                    <span class="wg-mark wg-m2">2</span>
+                    <div class="wg-blase"><span class="wg-mark wg-m3">3</span><span class="wg-check"><svg viewBox="0 0 24 24" fill="none"><path class="wg-haken" pathLength="1" d="m7 12.5 3.5 3.5L17 9"/></svg></span><span class="wg-btext"><b>Dein Richtwert</b><small>steht fest, bevor du beauftragst.</small></span></div>
                 </div>
                 <ol class="wg-schritte">
-                    <li><span class="wg-balken" aria-hidden="true"></span><span class="wg-nr" aria-hidden="true">01</span><h3>Strategie vor Ästhetik.</h3><p>Gutes Design braucht ein Ziel. Wir klären zuerst, was deine Website erreichen soll.</p></li>
-                    <li><span class="wg-balken" aria-hidden="true"></span><span class="wg-nr" aria-hidden="true">02</span><h3>Keine fertigen Vorlagen.</h3><p>Jede Website entsteht neu, für dein Angebot und deine Kunden.</p></li>
-                    <li><span class="wg-balken" aria-hidden="true"></span><span class="wg-nr" aria-hidden="true">03</span><h3>Transparente Kommunikation.</h3><p>Du bekommst einen konkreten Richtwert, bevor etwas beauftragt wird.</p></li>
+                    <li><span class="wg-balken" aria-hidden="true"></span><div class="wg-kopf"><span class="wg-nr" aria-hidden="true">01</span><h3>Strategie vor Ästhetik.</h3></div><p>Gutes Design braucht ein Ziel. Wir klären zuerst, was deine Website erreichen soll.</p><p class="wg-vorteil"><span class="wg-vl">Dein Vorteil</span>Eine Website mit klarem Ziel.</p></li>
+                    <li><span class="wg-balken" aria-hidden="true"></span><div class="wg-kopf"><span class="wg-nr" aria-hidden="true">02</span><h3>Keine fertigen Vorlagen.</h3></div><p>Jede Website entsteht neu, für dein Angebot und deine Kunden.</p><p class="wg-vorteil"><span class="wg-vl">Dein Vorteil</span>Ein Auftritt, der nur zu dir passt.</p></li>
+                    <li><span class="wg-balken" aria-hidden="true"></span><div class="wg-kopf"><span class="wg-nr" aria-hidden="true">03</span><h3>Transparente Kommunikation.</h3></div><p>Du bekommst einen konkreten Richtwert, bevor etwas beauftragt wird.</p><p class="wg-vorteil"><span class="wg-vl">Dein Vorteil</span>Du weißt vorher, woran du bist.</p></li>
                 </ol>
             </div>
         </div>
@@ -1720,10 +1739,14 @@
             [0, 1, 2].forEach(function (i) {
                 setTimeout(function () {
                     grund.classList.add('s' + (i + 1));
-                    schritte[i].classList.add('dran');
+                    schritte.forEach(function (li) { li.classList.remove('jetzt'); });
+                    schritte[i].classList.add('dran', 'jetzt');
                 }, i * takt);
             });
-            setTimeout(function () { grund.classList.add('fertig'); }, 3 * takt);
+            setTimeout(function () {
+                grund.classList.add('fertig');
+                schritte.forEach(function (li) { li.classList.remove('jetzt'); });
+            }, 3 * takt);
         }, { threshold: 0.45 }).observe(grund);
     }
 
