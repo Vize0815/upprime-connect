@@ -620,36 +620,75 @@
         .w-punkte { list-style: none; display: flex; flex-direction: column; gap: 12px; }
         .w-punkte li { display: grid; grid-template-columns: 14px 1fr; gap: 12px; color: var(--text-body); font-size: 0.95rem; line-height: 1.55; }
         .w-punkte li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: rgba(192,132,252,0.6); margin-top: 0.6em; }
-        /* Drei Grundsätze: jedes Symbol zeichnet sich beim Hineinscrollen selbst */
-        .w-grund { gap: 18px; --aus: cubic-bezier(0.23,1,0.32,1); }
-        .w-grund li { --d: calc(var(--i, 0) * 220ms); grid-template-columns: 36px 1fr; gap: 16px; align-items: start; }
-        .w-grund li::before { content: none; }
-        .w-grund li > span:last-child { padding-top: 6px; }
-        .w-ico { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(160deg, rgba(147,51,234,0.2), rgba(79,142,247,0.06)); border: 1px solid rgba(192,132,252,0.28); box-shadow: inset 0 1px 0 rgba(255,255,255,0.06); }
-        .w-ico svg { width: 22px; height: 22px; stroke: #C084FC; stroke-width: 1.8; overflow: visible; }
-        .w-ico path, .w-ico circle { stroke-dasharray: 1 2; stroke-dashoffset: 0; }
-        .w-mitte { fill: #C084FC; stroke: none; transform-box: fill-box; transform-origin: center; }
-        /* nur das Einblenden ist animiert, das Verstecken beim Laden passiert sofort */
-        .w-grund.an li { transition: opacity 600ms var(--aus) var(--d), transform 600ms var(--aus) var(--d); }
-        .w-grund.an .w-ico { transition: transform 500ms var(--aus) var(--d), opacity 500ms var(--aus) var(--d), border-color 200ms ease; }
-        .w-grund.an .w-z { transition: stroke-dashoffset 850ms cubic-bezier(0.65,0,0.35,1) calc(var(--d) + 200ms); }
-        .w-grund.an .w-z2 { transition-delay: calc(var(--d) + 380ms); }
-        .w-grund.an .w-mitte { transition: transform 420ms cubic-bezier(0.34,1.56,0.64,1) calc(var(--d) + 1050ms); }
-        .w-grund.an .w-pfeil { transition: transform 420ms var(--aus) calc(var(--d) + 800ms), opacity 200ms ease calc(var(--d) + 800ms); }
-        .w-grund.an .w-linie { transition-duration: 1000ms; transition-delay: calc(var(--d) + 300ms); }
-        .w-grund.an .w-stift { transition: transform 1000ms cubic-bezier(0.65,0,0.35,1) calc(var(--d) + 300ms), opacity 250ms ease calc(var(--d) + 200ms); }
-        .w-grund.an .w-haken { transition-duration: 450ms; transition-delay: calc(var(--d) + 900ms); }
-        .w-lauf:not(.an) li { opacity: 0; transform: translateY(12px); }
-        .w-lauf:not(.an) .w-ico { opacity: 0; transform: scale(0.85); }
-        .w-lauf:not(.an) .w-z { stroke-dashoffset: 1.02; }
-        .w-lauf:not(.an) .w-mitte { transform: scale(0); }
-        .w-lauf:not(.an) .w-pfeil { opacity: 0; transform: translate(7px, -7px); }
-        .w-lauf:not(.an) .w-stift { opacity: 0; transform: translate(-11px, 2px); }
-        @media (hover: hover) and (pointer: fine) {
-            .w-grund.an li:hover .w-ico { transform: translateY(-2px); border-color: rgba(192,132,252,0.6); transition: transform 200ms var(--aus), border-color 200ms ease; }
+        /* Drei Grundsätze: drei Schritte bauen zusammen eine Website auf */
+        .wg { --aus: cubic-bezier(0.23,1,0.32,1); --zeich: cubic-bezier(0.65,0,0.35,1); --dauer: 2100ms; }
+        .wg-bild { position: relative; margin-bottom: 30px; }
+        .wg-bild svg { display: block; width: 100%; height: auto; overflow: visible; }
+        .wg-bild text { font-family: 'DM Sans', sans-serif; }
+        .wg-p { fill: none; stroke: rgba(192,132,252,0.6); stroke-width: 1.5; stroke-dasharray: 1 2; stroke-dashoffset: 0; }
+        .wg-f { transform-box: fill-box; transform-origin: left center; }
+        .wg-welle { fill: none; stroke: rgba(255,255,255,0.9); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1 2; stroke-dashoffset: 0; }
+        .wg-stift { transform-box: fill-box; offset-path: path('M490 272 C540 236 576 214 620 236 S700 250 740 214 S830 196 904 236'); offset-distance: 100%; offset-rotate: 0deg; offset-anchor: 0 100%; }
+        .wg-stift path { fill: #F3EEFF; stroke: #05050A; stroke-width: 1.2; }
+        .wg-blase { position: absolute; right: 3.2%; top: 39%; display: flex; align-items: center; gap: clamp(8px, 1.1vw, 12px); padding: clamp(7px, 1.1vw, 12px) clamp(10px, 1.5vw, 16px) clamp(7px, 1.1vw, 12px) clamp(7px, 1.1vw, 12px); border-radius: clamp(10px, 1.4vw, 14px); background: #17112B; border: 1.5px solid rgba(192,132,252,0.7); box-shadow: 0 14px 34px rgba(5,5,10,0.55), inset 0 1px 0 rgba(255,255,255,0.06); transform-origin: 14% 100%; }
+        .wg-blase::after { content: ''; position: absolute; left: 13%; bottom: -8px; width: 14px; height: 14px; background: #17112B; border: solid rgba(192,132,252,0.7); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); border-radius: 0 0 3px 0; }
+        .wg-check { flex: none; display: grid; place-items: center; width: clamp(24px, 3.2vw, 34px); height: clamp(24px, 3.2vw, 34px); border-radius: 50%; background: rgba(147,51,234,0.35); border: 1.5px solid #C084FC; }
+        .wg-check svg { width: 70%; height: 70%; }
+        .wg-btext { display: flex; flex-direction: column; gap: 2px; line-height: 1.25; white-space: nowrap; }
+        .wg-btext b { font-family: 'DM Sans', sans-serif; font-weight: 700; color: #fff; font-size: clamp(12px, 1.45vw, 15px); }
+        .wg-btext small { color: rgba(255,255,255,0.62); font-size: clamp(10px, 1.2vw, 12.5px); }
+        .wg-haken { fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 2; stroke-dashoffset: 0; }
+        .wg-live { transform-box: fill-box; transform-origin: center; }
+        .wg-schritte { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+        .wg-schritte li { transition: opacity 500ms ease; }
+        .wg-balken { position: relative; display: block; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(255,255,255,0.08); margin-bottom: 18px; }
+        .wg-balken::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #9333EA, #C084FC); transform-origin: left center; }
+        .wg-nr { display: block; font-family: 'Kiona','Syne',sans-serif; font-size: 0.72rem; letter-spacing: 0.2em; color: var(--accent-light); margin-bottom: 10px; }
+        .wg-schritte h3 { font-size: 1.02rem; font-weight: 700; color: #fff; margin-bottom: 8px; line-height: 1.35; }
+        .wg-schritte p { color: var(--text-body); font-size: 0.93rem; line-height: 1.6; }
+
+        /* Startzustand, nur wenn JS die Animation steuert */
+        .w-lauf:not(.s1) .wg-p { stroke-dashoffset: 1.02; }
+        .w-lauf:not(.s2) .wg-f { opacity: 0; transform: scaleX(0); }
+        .w-lauf:not(.s2) .wg-bildf { opacity: 0; }
+        .w-lauf:not(.s2) .wg-welle { stroke-dashoffset: 1.02; }
+        .w-lauf:not(.s2) .wg-stift { offset-distance: 0%; opacity: 0; }
+        .w-lauf:not(.s3) .wg-blase { opacity: 0; transform: translateY(14px) scale(0.9); }
+        .w-lauf:not(.s3) .wg-haken { stroke-dashoffset: 1.02; }
+        .w-lauf:not(.s3) .wg-url, .w-lauf:not(.s3) .wg-live { opacity: 0; }
+        .w-lauf li:not(.dran) { opacity: 0.35; }
+        .w-lauf li:not(.dran) .wg-balken::after { transform: scaleX(0); }
+        .wg.s2 .wg-ziel, .wg.s2 .wg-x { opacity: 0; }
+        .wg.s2 .wg-plan { opacity: 0.3; }
+
+        /* Übergänge nur beim Aufbauen, das Verstecken beim Laden passiert sofort */
+        .wg.s1 .wg-p { transition: stroke-dashoffset 1000ms var(--zeich) calc(var(--k, 0) * 130ms); }
+        .wg.s2 .wg-plan, .wg.s2 .wg-ziel, .wg.s2 .wg-x { transition: opacity 600ms ease; }
+        .wg.s2 .wg-f { transition: transform 700ms var(--aus) calc(var(--k, 0) * 110ms + 150ms), opacity 300ms ease calc(var(--k, 0) * 110ms + 150ms); }
+        .wg.s2 .wg-bildf { transition: opacity 700ms ease 100ms; }
+        .wg.s2 .wg-welle { transition: stroke-dashoffset 1300ms var(--zeich) 650ms; }
+        .wg.s2 .wg-stift { transition: offset-distance 1300ms var(--zeich) 650ms, opacity 250ms ease 500ms; }
+        .wg.s2.s3 .wg-stift { opacity: 0; transition: opacity 400ms ease; }
+        .wg.s3 .wg-blase { transition: opacity 350ms ease 150ms, transform 650ms cubic-bezier(0.34,1.4,0.64,1) 150ms; }
+        .wg.s3 .wg-haken { transition: stroke-dashoffset 500ms var(--aus) 700ms; }
+        .wg.s3 .wg-url { transition: opacity 500ms ease 900ms; }
+        .wg.s3 .wg-live { transition: opacity 300ms ease 1100ms; animation: wg-puls 1600ms ease-out 1200ms 2; }
+        .wg li.dran .wg-balken::after { transition: transform var(--dauer) linear; }
+        .wg.fertig li .wg-balken::after { transition: none; }
+        @keyframes wg-puls { 0% { transform: scale(1); } 30% { transform: scale(1.8); } 100% { transform: scale(1); } }
+
+        @media (max-width: 720px) {
+            .wg-bild { margin-bottom: 24px; }
+            .wg-schritte { grid-template-columns: 1fr; gap: 22px; }
+            .wg-balken { margin-bottom: 14px; }
+            .wg-btext small { display: none; }
+            .wg-blase { top: 50%; right: 4%; gap: 6px; padding: 5px 9px 5px 5px; border-radius: 9px; border-width: 1px; }
+            .wg-blase::after { width: 8px; height: 8px; bottom: -5px; border-width: 0 1px 1px 0; }
+            .wg-check { width: 18px; height: 18px; border-width: 1px; }
+            .wg-btext b { font-size: 10.5px; }
         }
         @media (prefers-reduced-motion: reduce) {
-            .w-grund li, .w-ico, .w-z, .w-mitte, .w-pfeil, .w-stift { transition: none !important; }
+            .wg *, .wg *::after { transition: none !important; animation: none !important; }
         }
         .w-satz { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
         .w-satz:first-of-type { padding-top: 0; }
@@ -1364,11 +1403,60 @@
             <h2 class="w-titel" id="werte-titel">Drei Grundsätze.</h2>
         </div>
         <div class="w-box">
-            <ul class="w-punkte w-grund" id="w-grund">
-                <li style="--i:0"><span class="w-ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle class="w-z" pathLength="1" cx="14" cy="18" r="10"/><circle class="w-z w-z2" pathLength="1" cx="14" cy="18" r="5"/><circle class="w-mitte" cx="14" cy="18" r="1.6"/><g class="w-pfeil"><path pathLength="1" d="M27 5 15.4 16.6"/><path pathLength="1" d="M27 5v4.5M27 5h-4.5"/></g></svg></span><span><strong>Strategie vor Ästhetik.</strong> Gutes Design braucht ein Ziel. Wir klären zuerst, was deine Website erreichen soll.</span></li>
-                <li style="--i:1"><span class="w-ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="w-z w-linie" pathLength="1" d="M4 26c3-.2 4.5-4 7.5-4 2 0 2.6 1.6 4 2.2"/><g class="w-stift"><path pathLength="1" d="M19.5 22.5 27 8.5a2.2 2.2 0 0 0-3.8-2L16 20.6l-.6 3.6Z"/><path pathLength="1" d="m21.8 9.4 3.4 1.9"/></g></svg></span><span><strong>Keine fertigen Vorlagen.</strong> Jede Website entsteht neu, für dein Angebot und deine Kunden.</span></li>
-                <li style="--i:2"><span class="w-ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="w-z" pathLength="1" d="M6 7h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H14l-6 5v-5H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><path class="w-z w-haken" pathLength="1" d="m11 15 3.5 3.5L21.5 12"/></svg></span><span><strong>Transparente Kommunikation.</strong> Du bekommst einen konkreten Richtwert, bevor etwas beauftragt wird.</span></li>
-            </ul>
+            <div class="wg" id="w-grund">
+                <div class="wg-bild" aria-hidden="true">
+                    <svg viewBox="0 0 960 330" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="wg-rahmen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151026"/><stop offset="1" stop-color="#0A0814"/></linearGradient>
+                            <linearGradient id="wg-verlauf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9333EA"/><stop offset="1" stop-color="#4F8EF7"/></linearGradient>
+                            <linearGradient id="wg-foto" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B1D6E"/><stop offset="0.55" stop-color="#5B2DB0"/><stop offset="1" stop-color="#2D5FC4"/></linearGradient>
+                        </defs>
+                        <rect x="1" y="1" width="958" height="328" rx="18" fill="url(#wg-rahmen)" stroke="rgba(192,132,252,0.28)"/>
+                        <path d="M1 44H959" stroke="rgba(255,255,255,0.06)"/>
+                        <circle cx="24" cy="22" r="5" fill="rgba(255,255,255,0.14)"/><circle cx="42" cy="22" r="5" fill="rgba(255,255,255,0.14)"/><circle cx="60" cy="22" r="5" fill="rgba(255,255,255,0.14)"/>
+                        <rect x="90" y="12" width="300" height="20" rx="10" fill="rgba(255,255,255,0.05)"/>
+                        <circle class="wg-live" cx="106" cy="22" r="3.5" fill="#C084FC"/>
+                        <text class="wg-url" x="118" y="26" font-size="11" fill="rgba(255,255,255,0.6)">deinewebsite.at</text>
+
+                        <g class="wg-plan">
+                            <rect class="wg-p" style="--k:0" pathLength="1" x="36" y="62" width="888" height="26" rx="8"/>
+                            <rect class="wg-p" style="--k:1" pathLength="1" x="36" y="120" width="360" height="30" rx="6"/>
+                            <rect class="wg-p" style="--k:2" pathLength="1" x="36" y="160" width="280" height="30" rx="6"/>
+                            <rect class="wg-p" style="--k:3" pathLength="1" x="36" y="208" width="320" height="10" rx="5"/>
+                            <rect class="wg-p" style="--k:4" pathLength="1" x="36" y="228" width="260" height="10" rx="5"/>
+                            <rect class="wg-p" style="--k:5" pathLength="1" x="36" y="260" width="140" height="38" rx="19"/>
+                            <rect class="wg-p" style="--k:1" pathLength="1" x="470" y="110" width="454" height="188" rx="14"/>
+                            <path class="wg-p wg-x" style="--k:3" pathLength="1" d="M470 110 924 298M924 110 470 298"/>
+                            <g class="wg-ziel">
+                                <circle class="wg-p" style="--k:2" pathLength="1" cx="697" cy="204" r="46"/>
+                                <circle class="wg-p" style="--k:3" pathLength="1" cx="697" cy="204" r="24"/>
+                                <path class="wg-p" style="--k:5" pathLength="1" d="M697 140v30M697 238v30M633 204h30M731 204h30"/>
+                            </g>
+                        </g>
+
+                        <rect class="wg-bildf" x="470" y="110" width="454" height="188" rx="14" fill="url(#wg-foto)"/>
+                        <circle class="wg-f" style="--k:3" cx="540" cy="158" r="16" fill="rgba(255,255,255,0.75)"/>
+                        <path class="wg-welle" pathLength="1" d="M490 272 C540 236 576 214 620 236 S700 250 740 214 S830 196 904 236"/>
+                        <rect class="wg-f" style="--k:0" x="52" y="70" width="70" height="10" rx="5" fill="#C084FC"/>
+                        <rect class="wg-f" style="--k:1" x="720" y="72" width="50" height="6" rx="3" fill="rgba(255,255,255,0.32)"/>
+                        <rect class="wg-f" style="--k:2" x="790" y="72" width="50" height="6" rx="3" fill="rgba(255,255,255,0.32)"/>
+                        <rect class="wg-f" style="--k:3" x="860" y="72" width="48" height="6" rx="3" fill="rgba(255,255,255,0.32)"/>
+                        <rect class="wg-f" style="--k:1" x="36" y="120" width="360" height="30" rx="6" fill="#F3EEFF"/>
+                        <rect class="wg-f" style="--k:2" x="36" y="160" width="280" height="30" rx="6" fill="url(#wg-verlauf)"/>
+                        <rect class="wg-f" style="--k:3" x="36" y="208" width="320" height="10" rx="5" fill="rgba(255,255,255,0.28)"/>
+                        <rect class="wg-f" style="--k:4" x="36" y="228" width="260" height="10" rx="5" fill="rgba(255,255,255,0.28)"/>
+                        <rect class="wg-f" style="--k:5" x="36" y="260" width="140" height="38" rx="19" fill="#9333EA"/>
+                        <rect class="wg-f" style="--k:6" x="66" y="276" width="80" height="6" rx="3" fill="rgba(255,255,255,0.85)"/>
+                        <g class="wg-stift"><path d="M0 0 3 -10 19 -26a4.2 4.2 0 0 1 6 6L9 -4Z"/></g>
+                    </svg>
+                    <div class="wg-blase"><span class="wg-check"><svg viewBox="0 0 24 24" fill="none"><path class="wg-haken" pathLength="1" d="m7 12.5 3.5 3.5L17 9"/></svg></span><span class="wg-btext"><b>Dein Richtwert</b><small>steht fest, bevor du beauftragst.</small></span></div>
+                </div>
+                <ol class="wg-schritte">
+                    <li><span class="wg-balken" aria-hidden="true"></span><span class="wg-nr" aria-hidden="true">01</span><h3>Strategie vor Ästhetik.</h3><p>Gutes Design braucht ein Ziel. Wir klären zuerst, was deine Website erreichen soll.</p></li>
+                    <li><span class="wg-balken" aria-hidden="true"></span><span class="wg-nr" aria-hidden="true">02</span><h3>Keine fertigen Vorlagen.</h3><p>Jede Website entsteht neu, für dein Angebot und deine Kunden.</p></li>
+                    <li><span class="wg-balken" aria-hidden="true"></span><span class="wg-nr" aria-hidden="true">03</span><h3>Transparente Kommunikation.</h3><p>Du bekommst einen konkreten Richtwert, bevor etwas beauftragt wird.</p></li>
+                </ol>
+            </div>
         </div>
     </section>
 
@@ -1619,15 +1707,24 @@
         setTimeout(function () { raum.classList.remove('r-aus'); }, 350);
     }, { threshold: 0.35 }).observe(raum.querySelector('.r-bild'));
 
-    // Drei Grundsätze: Symbole zeichnen sich nacheinander, sobald die Liste sichtbar wird
+    // Drei Grundsätze: jeder Schritt baut seinen Teil der Website, zusammen ergibt sich das Gesamtbild
     var grund = document.getElementById('w-grund');
     if (grund && 'IntersectionObserver' in window) {
+        var schritte = grund.querySelectorAll('.wg-schritte li');
+        var ruhig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var takt = ruhig ? 0 : 2100;
         grund.classList.add('w-lauf');
         new IntersectionObserver(function (en, o) {
             if (!en[0].isIntersecting) return;
             o.disconnect();
-            grund.classList.add('an');
-        }, { threshold: 0.4 }).observe(grund);
+            [0, 1, 2].forEach(function (i) {
+                setTimeout(function () {
+                    grund.classList.add('s' + (i + 1));
+                    schritte[i].classList.add('dran');
+                }, i * takt);
+            });
+            setTimeout(function () { grund.classList.add('fertig'); }, 3 * takt);
+        }, { threshold: 0.45 }).observe(grund);
     }
 
     // Abschluss: die beiden Zahlen zählen einmal hoch
