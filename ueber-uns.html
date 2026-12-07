@@ -620,6 +620,37 @@
         .w-punkte { list-style: none; display: flex; flex-direction: column; gap: 12px; }
         .w-punkte li { display: grid; grid-template-columns: 14px 1fr; gap: 12px; color: var(--text-body); font-size: 0.95rem; line-height: 1.55; }
         .w-punkte li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: rgba(192,132,252,0.6); margin-top: 0.6em; }
+        /* Drei Grundsätze: jedes Symbol zeichnet sich beim Hineinscrollen selbst */
+        .w-grund { gap: 18px; --aus: cubic-bezier(0.23,1,0.32,1); }
+        .w-grund li { --d: calc(var(--i, 0) * 220ms); grid-template-columns: 36px 1fr; gap: 16px; align-items: start; }
+        .w-grund li::before { content: none; }
+        .w-grund li > span:last-child { padding-top: 6px; }
+        .w-ico { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(160deg, rgba(147,51,234,0.2), rgba(79,142,247,0.06)); border: 1px solid rgba(192,132,252,0.28); box-shadow: inset 0 1px 0 rgba(255,255,255,0.06); }
+        .w-ico svg { width: 22px; height: 22px; stroke: #C084FC; stroke-width: 1.8; overflow: visible; }
+        .w-ico path, .w-ico circle { stroke-dasharray: 1 2; stroke-dashoffset: 0; }
+        .w-mitte { fill: #C084FC; stroke: none; transform-box: fill-box; transform-origin: center; }
+        /* nur das Einblenden ist animiert, das Verstecken beim Laden passiert sofort */
+        .w-grund.an li { transition: opacity 600ms var(--aus) var(--d), transform 600ms var(--aus) var(--d); }
+        .w-grund.an .w-ico { transition: transform 500ms var(--aus) var(--d), opacity 500ms var(--aus) var(--d), border-color 200ms ease; }
+        .w-grund.an .w-z { transition: stroke-dashoffset 850ms cubic-bezier(0.65,0,0.35,1) calc(var(--d) + 200ms); }
+        .w-grund.an .w-z2 { transition-delay: calc(var(--d) + 380ms); }
+        .w-grund.an .w-mitte { transition: transform 420ms cubic-bezier(0.34,1.56,0.64,1) calc(var(--d) + 1050ms); }
+        .w-grund.an .w-pfeil { transition: transform 420ms var(--aus) calc(var(--d) + 800ms), opacity 200ms ease calc(var(--d) + 800ms); }
+        .w-grund.an .w-linie { transition-duration: 1000ms; transition-delay: calc(var(--d) + 300ms); }
+        .w-grund.an .w-stift { transition: transform 1000ms cubic-bezier(0.65,0,0.35,1) calc(var(--d) + 300ms), opacity 250ms ease calc(var(--d) + 200ms); }
+        .w-grund.an .w-haken { transition-duration: 450ms; transition-delay: calc(var(--d) + 900ms); }
+        .w-lauf:not(.an) li { opacity: 0; transform: translateY(12px); }
+        .w-lauf:not(.an) .w-ico { opacity: 0; transform: scale(0.85); }
+        .w-lauf:not(.an) .w-z { stroke-dashoffset: 1.02; }
+        .w-lauf:not(.an) .w-mitte { transform: scale(0); }
+        .w-lauf:not(.an) .w-pfeil { opacity: 0; transform: translate(7px, -7px); }
+        .w-lauf:not(.an) .w-stift { opacity: 0; transform: translate(-11px, 2px); }
+        @media (hover: hover) and (pointer: fine) {
+            .w-grund.an li:hover .w-ico { transform: translateY(-2px); border-color: rgba(192,132,252,0.6); transition: transform 200ms var(--aus), border-color 200ms ease; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .w-grund li, .w-ico, .w-z, .w-mitte, .w-pfeil, .w-stift { transition: none !important; }
+        }
         .w-satz { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
         .w-satz:first-of-type { padding-top: 0; }
         .w-satz span { color: var(--text-body); font-size: 0.95rem; }
@@ -1333,10 +1364,10 @@
             <h2 class="w-titel" id="werte-titel">Drei Grundsätze.</h2>
         </div>
         <div class="w-box">
-            <ul class="w-punkte">
-                <li><span><strong>Strategie vor Ästhetik.</strong> Gutes Design braucht ein Ziel. Wir klären zuerst, was deine Website erreichen soll.</span></li>
-                <li><span><strong>Keine fertigen Vorlagen.</strong> Jede Website entsteht neu, für dein Angebot und deine Kunden.</span></li>
-                <li><span><strong>Transparente Kommunikation.</strong> Du bekommst einen konkreten Richtwert, bevor etwas beauftragt wird.</span></li>
+            <ul class="w-punkte w-grund" id="w-grund">
+                <li style="--i:0"><span class="w-ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle class="w-z" pathLength="1" cx="14" cy="18" r="10"/><circle class="w-z w-z2" pathLength="1" cx="14" cy="18" r="5"/><circle class="w-mitte" cx="14" cy="18" r="1.6"/><g class="w-pfeil"><path pathLength="1" d="M27 5 15.4 16.6"/><path pathLength="1" d="M27 5v4.5M27 5h-4.5"/></g></svg></span><span><strong>Strategie vor Ästhetik.</strong> Gutes Design braucht ein Ziel. Wir klären zuerst, was deine Website erreichen soll.</span></li>
+                <li style="--i:1"><span class="w-ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="w-z w-linie" pathLength="1" d="M4 26c3-.2 4.5-4 7.5-4 2 0 2.6 1.6 4 2.2"/><g class="w-stift"><path pathLength="1" d="M19.5 22.5 27 8.5a2.2 2.2 0 0 0-3.8-2L16 20.6l-.6 3.6Z"/><path pathLength="1" d="m21.8 9.4 3.4 1.9"/></g></svg></span><span><strong>Keine fertigen Vorlagen.</strong> Jede Website entsteht neu, für dein Angebot und deine Kunden.</span></li>
+                <li style="--i:2"><span class="w-ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="w-z" pathLength="1" d="M6 7h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H14l-6 5v-5H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><path class="w-z w-haken" pathLength="1" d="m11 15 3.5 3.5L21.5 12"/></svg></span><span><strong>Transparente Kommunikation.</strong> Du bekommst einen konkreten Richtwert, bevor etwas beauftragt wird.</span></li>
             </ul>
         </div>
     </section>
@@ -1587,6 +1618,17 @@
         o.disconnect();
         setTimeout(function () { raum.classList.remove('r-aus'); }, 350);
     }, { threshold: 0.35 }).observe(raum.querySelector('.r-bild'));
+
+    // Drei Grundsätze: Symbole zeichnen sich nacheinander, sobald die Liste sichtbar wird
+    var grund = document.getElementById('w-grund');
+    if (grund && 'IntersectionObserver' in window) {
+        grund.classList.add('w-lauf');
+        new IntersectionObserver(function (en, o) {
+            if (!en[0].isIntersecting) return;
+            o.disconnect();
+            grund.classList.add('an');
+        }, { threshold: 0.4 }).observe(grund);
+    }
 
     // Abschluss: die beiden Zahlen zählen einmal hoch
     var box = document.getElementById('g-zahlen');
