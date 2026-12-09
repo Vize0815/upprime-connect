@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Webdesign und SEO aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google und mit einem klaren Auftritt.">
+    <meta name="description" content="Webdesign für KMU, Suchmaschinenoptimierung und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
     <meta name="google-site-verification" content="9GwyoaN6X4rA_-XqPa0-eBuBlUl17DBv0Hd3_3LPqoc" />
     <title>Webdesign und SEO Agentur in Tirol. Upprime Connect</title>
     <link rel="canonical" href="https://upprime-connect.at/">
@@ -18,14 +18,14 @@
     <meta property="og:site_name" content="Upprime Connect">
     <meta property="og:url" content="https://upprime-connect.at/">
     <meta property="og:title" content="Webdesign und SEO Agentur in Tirol. Upprime Connect">
-    <meta property="og:description" content="Webdesign und SEO aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google und mit einem klaren Auftritt.">
+    <meta property="og:description" content="Webdesign für KMU, Suchmaschinenoptimierung und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
     <meta property="og:image" content="https://upprime-connect.at/upprime-connect-logo.png">
     <meta property="og:image:width" content="500">
     <meta property="og:image:height" content="500">
     <meta property="og:image:alt" content="Logo von Upprime Connect">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Webdesign und SEO Agentur in Tirol. Upprime Connect">
-    <meta name="twitter:description" content="Webdesign und SEO aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google und mit einem klaren Auftritt.">
+    <meta name="twitter:description" content="Webdesign für KMU, Suchmaschinenoptimierung und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
     <meta name="twitter:image" content="https://upprime-connect.at/upprime-connect-logo.png">
 
     <!-- Standort fuer die lokale Suche -->
@@ -350,24 +350,15 @@
         }
         .svc-card:hover .svc-icon { background: rgba(147,51,234,0.22); }
 
-        /* ─── Video / Kooperationskarte (Birdview Studios) ─── */
-        .svc-card-wide { grid-column: 1 / -1; }
-        .vid-card { display: grid; grid-template-columns: 1fr auto; gap: 36px; align-items: start; }
-        .vid-card > * { position: relative; z-index: 1; }
-        .vid-pills { display: flex; flex-wrap: wrap; gap: 8px; }
-        .vid-copy { max-width: 620px; margin-bottom: 22px; }
-        .vid-copy p {
-            color: var(--text-muted); font-size: 1rem; line-height: 1.75;
-            text-wrap: pretty;
+        /* ─── Zusatzangebote unter den Leistungen ─── */
+        .svc-extra { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 30px; }
+        .svc-extra-label { font-size: 0.86rem; color: var(--text-muted); margin-right: 4px; }
+        .svc-extra-link { text-decoration: none; transition: color 180ms ease, border-color 180ms ease; }
+        @media (hover: hover) and (pointer: fine) {
+            .svc-extra-link:hover { color: #C084FC; border-color: rgba(192,132,252,0.4); }
         }
-        .vid-copy p + p { margin-top: 11px; }
-        .vid-partner {
-            display: flex; flex-direction: column; align-items: flex-start; gap: 16px;
-            padding-left: 36px; border-left: 1px solid var(--border); min-width: 236px; padding-top: 6px;
-        }
-        .vid-mark { line-height: 1; white-space: nowrap; }
-        .vid-mark-a { font-size: 1.3rem; font-weight: 800; letter-spacing: 0.03em; color: var(--text-primary); }
-        .vid-mark-b { font-size: 1.3rem; font-weight: 400; letter-spacing: 0.15em; color: var(--accent-light); }
+
+        /* ─── Link Pille in Leistungskarten ─── */
         .vid-link {
             display: inline-flex; align-items: center; gap: 8px;
             font-family: 'DM Sans', sans-serif; font-size: 0.88rem; font-weight: 600;
@@ -385,13 +376,6 @@
             .vid-link:hover .vid-arrow { transform: translateX(3px); }
         }
         .vid-link:active { transform: scale(0.97); }
-        @media (max-width: 860px) {
-            .vid-card { grid-template-columns: 1fr; gap: 28px; }
-            .vid-partner {
-                padding-left: 0; padding-top: 28px; min-width: 0; width: 100%;
-                border-left: none; border-top: 1px solid var(--border);
-            }
-        }
         @media (prefers-reduced-motion: reduce) {
             .vid-arrow, .vid-link { transition: background 180ms ease, border-color 180ms ease; }
             .vid-link:active { transform: none; }
@@ -1815,12 +1799,34 @@
             "Lokale Suchmaschinenoptimierung",
             "KI Sichtbarkeit",
             "Videoproduktion",
-            "Core Web Vitals"
+            "Core Web Vitals",
+            "Website Wartung"
           ],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "Leistungen",
             "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Webdesign für KMU"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Suchmaschinenoptimierung"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website Betreuung"
+                }
+              },
               {
                 "@type": "Offer",
                 "itemOffered": {
@@ -1832,21 +1838,14 @@
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "Website Entwicklung"
+                  "name": "Google Ads"
                 }
               },
               {
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "SEO und Online Sichtbarkeit"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Videoproduktion und Business Fotografie"
+                  "name": "Videoproduktion und Business Fotografie in Kooperation mit Birdview Studios"
                 }
               }
             ]
@@ -2049,7 +2048,7 @@
 
         <!-- Subtitle -->
         <p style="font-size:clamp(1rem,1.8vw,1.18rem); color:rgba(255,255,255,0.4); max-width:520px; line-height:1.78; margin:0 auto 44px; font-weight:300; letter-spacing:0.01em; animation:heroFadeUp 0.8s 0.35s both;">
-            Von leistungsstarken Websites bis hin zu SEO Strategien, die nachhaltig Sichtbarkeit schaffen. Aus Tirol, für ganz Österreich und Deutschland.
+            Webdesign für KMU, Suchmaschinenoptimierung und laufende Website Betreuung. Aus Tirol, für ganz Österreich und Deutschland.
         </p>
 
         <!-- Buttons -->
@@ -2109,23 +2108,25 @@
 ════════════════════════════════════════════════ -->
 <div style="background:var(--bg-secondary); border-top:1px solid rgba(147,51,234,0.12); border-bottom:1px solid rgba(147,51,234,0.12); padding:16px 0; overflow:hidden;">
     <div class="marquee-track">
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Entwicklung</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>SEO & Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>KI Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Performance Marketing</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Entwicklung</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>SEO & Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>KI Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Performance Marketing</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
         <!-- Duplicate for seamless loop -->
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Entwicklung</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>SEO & Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>KI Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Performance Marketing</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Entwicklung</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>SEO & Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>KI Sichtbarkeit</span>
-        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Performance Marketing</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family:'Syne',sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
     </div>
 </div>
 
@@ -2145,7 +2146,7 @@
                 Alles, was deine Marke<br>nach vorne bringt.
             </h2>
             <p class="reveal d2" style="color:var(--text-muted); font-size:1.03rem; max-width:480px; margin:0 auto; line-height:1.72;">
-                Wir bieten ganzheitliche digitale Lösungen — von der ersten Idee bis zum messbaren Erfolg.
+                Drei Leistungen, die zusammen wirken: eine Website, die überzeugt, gefunden wird und aktuell bleibt.
             </p>
         </div>
 
@@ -2162,8 +2163,8 @@
                         <path d="M7 12H17M7 15H13" stroke="#C084FC" stroke-width="1.1" stroke-linecap="round"/>
                     </svg>
                 </div>
-                <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:10px;">Website Entwicklung</h3>
-                <p style="color:var(--text-muted); font-size:1rem; line-height:1.72; margin-bottom:20px;">Moderne, blitzschnelle und konversionsoptimierte Websites — gebaut mit den neuesten Technologien und perfekt auf deine Zielgruppe abgestimmt.</p>
+                <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:10px;">Webdesign für KMU</h3>
+                <p style="color:var(--text-muted); font-size:1rem; line-height:1.72; margin-bottom:20px;">Individuelle Websites für kleine und mittlere Unternehmen. Ohne Vorlagen und Baukästen, schnell geladen und so aufgebaut, dass aus Besuchern Anfragen werden.</p>
             </div>
 
             <div class="svc-card reveal d2">
@@ -2174,64 +2175,32 @@
                         <path d="M7.5 10.5H13.5M10.5 7.5V13.5" stroke="#C084FC" stroke-width="1.2" stroke-linecap="round"/>
                     </svg>
                 </div>
-                <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:10px;">SEO & Online-Sichtbarkeit</h3>
-                <p style="color:var(--text-muted); font-size:1rem; line-height:1.72; margin-bottom:20px;">SEO Strategien, die deine Sichtbarkeit bei Google nachhaltig verbessern, messbar und transparent.</p>
+                <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:10px;">Suchmaschinen<wbr>optimierung</h3>
+                <p style="color:var(--text-muted); font-size:1rem; line-height:1.72; margin-bottom:20px;">SEO Strategien, die deine Sichtbarkeit bei Google und in KI Suchen nachhaltig verbessern, messbar und transparent.</p>
             </div>
 
             <div class="svc-card reveal d3">
                 <div class="svc-icon">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M12 2.5L18.5 6.5V14.5L12 18.5L5.5 14.5V6.5L12 2.5Z" stroke="#C084FC" stroke-width="1.4" stroke-linejoin="round"/>
-                        <path d="M12 7L15 8.75V12.25L12 14L9 12.25V8.75L12 7Z" fill="rgba(147,51,234,0.18)" stroke="#C084FC" stroke-width="1.1" stroke-linejoin="round"/>
+                        <path d="M12 2.8L19.5 5.6V11.2C19.5 15.9 16.3 19.6 12 21.2C7.7 19.6 4.5 15.9 4.5 11.2V5.6L12 2.8Z" stroke="#C084FC" stroke-width="1.4" stroke-linejoin="round"/>
+                        <path d="M8.8 11.8L11 14L15.4 9.6" stroke="#C084FC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
                 </div>
-                <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:10px;">Logo auf Anfrage</h3>
-                <p style="color:var(--text-muted); font-size:1rem; line-height:1.72; margin-bottom:20px;">Du brauchst zur neuen Website auch ein Logo? Sprich uns darauf an, wir gestalten es auf Anfrage passend zu deiner Marke.</p>
+                <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:10px;">Website Betreuung</h3>
+                <p style="color:var(--text-muted); font-size:1rem; line-height:1.72; margin-bottom:20px;">Nach dem Start bleibt deine Website nicht sich selbst überlassen. Updates, Sicherungen und kleine Änderungen für WordPress Websites, monatlich kündbar.</p>
+                <a href="./wartung.html" class="vid-link">
+                    Pakete und Preise
+                    <svg class="vid-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
             </div>
 
-            <!-- Video Content — Kooperation mit Birdview Studios -->
-            <div class="svc-card svc-card-wide reveal d5" id="videoproduktion" style="scroll-margin-top: 96px;">
-                <div class="vid-card">
-
-                    <div>
-                        <div class="svc-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <rect x="2.5" y="6" width="13" height="12" rx="2.5" stroke="#C084FC" stroke-width="1.4"/>
-                                <path d="M15.5 10.4L21.5 7V17L15.5 13.6V10.4Z" fill="rgba(147,51,234,0.18)" stroke="#C084FC" stroke-width="1.4" stroke-linejoin="round"/>
-                                <path d="M7.6 10.2V13.8L10.7 12L7.6 10.2Z" fill="#C084FC"/>
-                            </svg>
-                        </div>
-                        <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:12px;">Videoproduktion &amp; Business-Fotografie</h3>
-                        <div class="vid-copy">
-                            <p>Birdview Studios unterstützt Unternehmen und KMU dabei, ihre digitale Präsenz professionell, authentisch und zielgerichtet aufzubauen.</p>
-                            <p>Der Schwerpunkt liegt auf B2B-Videografie, Business-Fotografie, authentischem Content und strategischem Social-Media-Management.</p>
-                            <p>Dabei geht es bewusst nicht darum, einfach nur schöne Videos oder Fotos zu produzieren. Content soll einen konkreten Zweck erfüllen und als Werkzeug im Marketing eingesetzt werden – beispielsweise um Sichtbarkeit aufzubauen, Vertrauen zu schaffen, Mitarbeiter zu gewinnen, Leistungen verständlich zu kommunizieren oder neue Kunden anzusprechen.</p>
-                            <p>Bei laufendem Social-Media-Content gehört deshalb auch die Auswertung der Ergebnisse dazu. Inhalte werden nicht nur produziert und veröffentlicht, sondern anhand ihrer Performance beurteilt und darauf aufbauend weiterentwickelt.</p>
-                        </div>
-                        <div class="vid-pills">
-                            <span class="pill pill-purple">B2B-Videografie</span>
-                            <span class="pill pill-purple">Business-Fotografie</span>
-                            <span class="pill pill-purple">Authentischer Content</span>
-                            <span class="pill pill-muted">Social-Media-Management</span>
-                        </div>
-                    </div>
-
-                    <div class="vid-partner">
-                        <span class="section-tag">
-                            <svg width="7" height="7" viewBox="0 0 7 7"><circle cx="3.5" cy="3.5" r="3.5" fill="var(--accent-light)"/></svg>
-                            In Kooperation mit
-                        </span>
-                        <div class="vid-mark f-display">
-                            <span class="vid-mark-a">BIRDVIEW</span><span class="vid-mark-b">STUDIOS</span>
-                        </div>
-                        <a href="https://www.birdview-studios.at/" target="_blank" rel="noopener noreferrer" class="vid-link">
-                            Studio ansehen
-                            <svg class="vid-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        </a>
-                    </div>
-
-                </div>
-            </div>
+        <div class="svc-extra reveal d4">
+            <span class="svc-extra-label">Zusätzlich auf Anfrage</span>
+            <span class="pill pill-muted">Logo</span>
+            <span class="pill pill-muted">Google Ads</span>
+            <a href="https://www.birdview-studios.at/" target="_blank" rel="noopener noreferrer" class="pill pill-muted svc-extra-link">Video und Fotografie mit Birdview Studios</a>
+        </div>
 
         </div>
     </div>
