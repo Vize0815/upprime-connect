@@ -23,6 +23,7 @@ RewriteRule ^(.*)$ https://upprime-connect.at/$1 [R=301,L]
 RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
 RewriteRule ^(index\.html)?$ /llms.txt [T=text/markdown,L]
 AddCharset utf-8 .txt
+AddDefaultCharset UTF-8
 
 # Die Startseite verweist im HTTP Kopf auf die Kurzbeschreibung fuer KI
 # (llms.txt) und auf die Sitemap, damit Agenten sie ohne Suchen finden.
@@ -34,6 +35,10 @@ AddCharset utf-8 .txt
     <Files "llms.txt">
         Header merge Vary "Accept"
     </Files>
+    # Der Server laesst AddCharset bei .txt aus, deshalb die Kodierung direkt setzen
+    <FilesMatch "\.txt$">
+        Header set Content-Type "text/plain; charset=utf-8"
+    </FilesMatch>
 </IfModule>
 
 # Die Geburtstagsaktion ist beendet, die Teilnahmebedingungen sind entfernt.
