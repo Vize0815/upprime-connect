@@ -21,7 +21,7 @@ RewriteRule ^(.*)$ https://upprime-connect.at/$1 [R=301,L]
 # KI Agenten, die ausdruecklich Markdown anfragen (Accept: text/markdown),
 # bekommen auf der Startseite die llms.txt. Browser fragen nie danach.
 RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
-RewriteRule ^(index\.html)?$ /llms.txt [T=text/markdown,L]
+RewriteRule ^(index\.html)?$ /llms.txt [T=text/markdown,E=MD:1,L]
 AddCharset utf-8 .txt
 AddDefaultCharset UTF-8
 
@@ -38,6 +38,9 @@ AddDefaultCharset UTF-8
     # Der Server laesst AddCharset bei .txt aus, deshalb die Kodierung direkt setzen
     <FilesMatch "\.txt$">
         Header set Content-Type "text/plain; charset=utf-8"
+        # Markdown Anfragen von der Startseite: Markierung MD kommt aus der RewriteRule oben
+        Header set Content-Type "text/markdown; charset=utf-8" env=MD
+        Header set Content-Type "text/markdown; charset=utf-8" env=REDIRECT_MD
     </FilesMatch>
 </IfModule>
 
