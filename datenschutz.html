@@ -14,44 +14,41 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png">
     <style>
         @font-face {
-            font-family: 'DM Sans';
-            src: url('./fonts/dm-sans-latin-ext.woff2') format('woff2');
-            font-weight: 100 1000;
+            font-family: 'Geist';
+            src: url('./fonts/geist-latin-ext.woff2') format('woff2');
+            font-weight: 100 900;
             font-style: normal;
             font-display: swap;
             unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
         }
         @font-face {
-            font-family: 'DM Sans';
-            src: url('./fonts/dm-sans-latin.woff2') format('woff2');
-            font-weight: 100 1000;
+            font-family: 'Geist';
+            src: url('./fonts/geist-latin.woff2') format('woff2');
+            font-weight: 100 900;
             font-style: normal;
             font-display: swap;
             unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
         }
         @font-face {
-            font-family: 'Syne';
-            src: url('./fonts/syne-latin-ext.woff2') format('woff2');
-            font-weight: 400 800;
-            font-style: normal;
+            font-family: 'Instrument Serif';
+            src: url('./fonts/instrument-serif-italic-latin-ext.woff2') format('woff2');
+            font-weight: 400;
+            font-style: italic;
             font-display: swap;
             unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
         }
         @font-face {
-            font-family: 'Syne';
-            src: url('./fonts/syne-latin.woff2') format('woff2');
-            font-weight: 400 800;
-            font-style: normal;
+            font-family: 'Instrument Serif';
+            src: url('./fonts/instrument-serif-italic-latin.woff2') format('woff2');
+            font-weight: 400;
+            font-style: italic;
             font-display: swap;
             unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
         }
-        @font-face {
-            font-family: 'Kiona';
-            src: url('./fonts/Kiona-Regular.ttf') format('truetype');
-            font-weight: 400 700;
-            font-style: normal;
-            font-display: swap;
-        }
+        /* Betonte Woerter in Ueberschriften */
+        .grad, .grad-text { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: 0; padding-right: 0.06em; }
+        /* Geist: Ueberschriften in normaler Schreibweise, engere Laufweite */
+        h1.imp-title { text-transform: none !important; letter-spacing: -0.035em !important; }
 
         :root {
             --bg-primary: #05050A;
@@ -72,7 +69,7 @@
         body {
             background: var(--bg-primary);
             color: var(--text-primary);
-            font-family: 'DM Sans', sans-serif;
+            font-family: 'Geist', sans-serif;
             overflow-x: hidden;
             line-height: 1.7;
             min-height: 100vh;
@@ -92,7 +89,7 @@
         ::-webkit-scrollbar-track { background: var(--bg-primary); }
         ::-webkit-scrollbar-thumb { background: rgba(147,51,234,0.4); border-radius: 3px; }
 
-        .f-display { font-family: 'Kiona', 'Syne', sans-serif; letter-spacing: 0.02em; }
+        .f-display { font-family: 'Geist', sans-serif; letter-spacing: 0.02em; }
 
         a {
             color: var(--accent-light);
@@ -138,7 +135,7 @@
             background: rgba(147,51,234,0.05);
         }
         .imp-brand {
-            font-family: 'Kiona', 'Syne', sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 0.85rem;
             font-weight: 700;
             letter-spacing: 0.14em;
@@ -192,7 +189,7 @@
             border: 1px solid rgba(147,51,234,0.28);
             background: rgba(147,51,234,0.06);
             border-radius: 999px;
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 0.72rem;
             font-weight: 700;
             letter-spacing: 0.14em;
@@ -202,7 +199,7 @@
         }
         .imp-pill svg { width: 8px; height: 8px; }
         h1.imp-title {
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: clamp(2.4rem, 6vw, 4.2rem);
             font-weight: 700;
             letter-spacing: -0.02em;
@@ -225,7 +222,7 @@
             color: var(--text-muted);
             letter-spacing: 0.06em;
             text-transform: uppercase;
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-weight: 600;
         }
 
@@ -242,7 +239,7 @@
             padding: 26px 28px;
         }
         .imp-toc-title {
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 0.72rem;
             font-weight: 700;
             letter-spacing: 0.18em;
@@ -282,7 +279,7 @@
         }
         .imp-toc li a::before {
             content: counter(toc, decimal-leading-zero);
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 0.72rem;
             font-weight: 700;
             color: var(--accent-light);
@@ -305,7 +302,7 @@
         section.imp-section:first-child { border-top: none; padding-top: 8px; }
 
         h2.imp-h2 {
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 0.78rem;
             font-weight: 700;
             letter-spacing: 0.18em;
@@ -329,7 +326,7 @@
         }
 
         h3.imp-section-title {
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 1.6rem;
             font-weight: 700;
             letter-spacing: -0.01em;
@@ -341,7 +338,7 @@
         }
 
         h4.imp-h4 {
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 1rem;
             font-weight: 700;
             letter-spacing: 0.02em;
@@ -369,7 +366,7 @@
         }
         ul.imp-ul li, ol.imp-ol li { margin-bottom: 8px; }
         ul.imp-ul li::marker { color: var(--accent-light); }
-        ol.imp-ol li::marker { color: var(--accent-light); font-family: 'Kiona','Syne',sans-serif; font-weight: 700; }
+        ol.imp-ol li::marker { color: var(--accent-light); font-family: 'Geist', sans-serif; font-weight: 700; }
 
         /* Callout box */
         .imp-callout {
@@ -381,7 +378,7 @@
             max-width: 70ch;
         }
         .imp-callout-label {
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 0.7rem;
             font-weight: 700;
             letter-spacing: 0.14em;
@@ -407,7 +404,7 @@
             margin: 20px 0;
         }
         .imp-service-card h4 {
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             font-size: 1.05rem;
             font-weight: 700;
             color: var(--text-primary);
@@ -420,7 +417,7 @@
             font-size: 0.78rem;
             color: var(--text-muted);
             margin-bottom: 14px;
-            font-family: 'Kiona','Syne',sans-serif;
+            font-family: 'Geist', sans-serif;
             letter-spacing: 0.08em;
             text-transform: uppercase;
         }
@@ -479,10 +476,10 @@
             transform: translateY(-2px);
         }
         .pe-wert {
-            font-family: 'Kiona','Syne',sans-serif; font-size: 1.5rem; font-weight: 700;
+            font-family: 'Geist', sans-serif; font-size: 1.5rem; font-weight: 700;
             color: var(--text-primary); line-height: 1;
         }
-        .pe-wert span { font-family: 'DM Sans', sans-serif; font-size: 0.78rem; font-weight: 400; color: var(--text-muted); text-transform: none; }
+        .pe-wert span { font-family: 'Geist', sans-serif; font-size: 0.78rem; font-weight: 400; color: var(--text-muted); text-transform: none; }
         .pe-sterne { display: block; line-height: 0; }
         .pe-zahl { font-size: 0.82rem; }
 
@@ -720,7 +717,7 @@
         <h2 class="imp-h2"><span class="imp-h2-num">09</span> Schriftarten</h2>
         <h3 class="imp-section-title">Schriftarten vom eigenen Server.</h3>
         <p class="imp-p">
-            Diese Website verwendet die Schriftarten Kiona, Syne und DM Sans. Alle drei liegen als Datei auf unserem eigenen Webspace und werden von dort geladen. Beim Aufruf der Seite entsteht dadurch keine Verbindung zu Google Fonts oder einem anderen fremden Anbieter, und es wird keine IP-Adresse an Dritte übertragen.
+            Diese Website verwendet die Schriftarten Geist und Instrument Serif. Beide liegen als Datei auf unserem eigenen Webspace und werden von dort geladen. Beim Aufruf der Seite entsteht dadurch keine Verbindung zu Google Fonts oder einem anderen fremden Anbieter, und es wird keine IP-Adresse an Dritte übertragen.
         </p>
         <div class="imp-service-card">
             <h4>Lokale Schriftarten</h4>
@@ -732,7 +729,7 @@
             <p><strong>Anbieter</strong>: Alexander Kroes e.U., ausgeliefert über unseren Webhoster.</p>
             <p><strong>Verarbeitete Daten</strong>: keine über den normalen Seitenabruf hinaus.</p>
             <p><strong>Zweck</strong>: Einheitliche Darstellung der Website ohne Einbindung Dritter.</p>
-            <p><strong>Lizenzen</strong>: Syne und DM Sans stehen unter der SIL Open Font License 1.1 und dürfen auf diesem Weg eingebunden werden.</p>
+            <p><strong>Lizenzen</strong>: Geist und Instrument Serif stehen unter der SIL Open Font License 1.1 und dürfen auf diesem Weg eingebunden werden.</p>
         </div>
     </section>
 
