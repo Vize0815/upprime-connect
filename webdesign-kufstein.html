@@ -192,6 +192,24 @@
         .grad, .grad-text { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: 0; padding-right: 0.06em; }
         /* Vollfarbe statt Verlauf in Texten */
         .grad, .grad-text, .stat-num, .w-schritte li::before, .wg-nr, .g-stopp--offen .g-jahr, .r-motto span { background: none !important; color: #C084FC !important; -webkit-text-fill-color: #C084FC !important; }
+        /* Helle Abschnitte: warmes Off White fuer Lesebereiche */
+        .hell {
+            --bg-primary: #F6F4EF; --bg-secondary: #F6F4EF;
+            --text-primary: #1A1625; --text-muted: #6A6479; --text-body: #4A4458;
+            --accent-light: #7E22CE;
+            --border: rgba(26,22,37,0.10);
+            --card-bg: #FFFFFF;
+            position: relative; color: var(--text-primary);
+            background: #F6F4EF; box-shadow: 0 0 0 100vmax #F6F4EF; clip-path: inset(0 -100vmax);
+            padding-bottom: 96px !important; margin-bottom: 0;
+        }
+        .hell + .hell { padding-top: 0 !important; }
+        @media (max-width: 760px) { .hell { padding-bottom: 72px !important; } }
+        .hell .grad, .hell .grad-text, .hell .r-motto span, .hell .w-schritte li::before { color: #7E22CE !important; -webkit-text-fill-color: #7E22CE !important; }
+        /* Kopfleiste bleibt ueber hellen Abschnitten dunkel */
+        .imp-topbar { background: rgba(5,5,10,0.94) !important; }
+        /* Dunkle Karten in hellen Abschnitten behalten ihre Farben */
+        .hell .tmc-card { --text-primary: #F0F0FF; --text-muted: #7878A0; --text-body: #B4B4CC; --accent-light: #C084FC; --border: rgba(255,255,255,0.07); }
         /* Geist: Ueberschriften in normaler Schreibweise, engere Laufweite */
         h1.imp-title { text-transform: none !important; letter-spacing: -0.035em !important; }
 
@@ -846,7 +864,7 @@
         </div>
     </section>
 
-    <section class="w-sec" aria-labelledby="leistung-titel">
+    <section class="w-sec hell" aria-labelledby="leistung-titel">
         <div class="w-kopf">
             <p class="w-eyebrow">Leistungen</p>
             <h2 class="w-titel" id="leistung-titel">Was wir für Unternehmen in Kufstein tun.</h2>
@@ -907,7 +925,7 @@
         </div>
     </section>
 
-    <section class="w-sec" aria-labelledby="ablauf-titel">
+    <section class="w-sec hell" aria-labelledby="ablauf-titel">
         <div class="w-kopf">
             <p class="w-eyebrow">Ablauf</p>
             <h2 class="w-titel" id="ablauf-titel">So entsteht deine Website.</h2>
@@ -920,7 +938,7 @@
         </ol>
     </section>
 
-    <section class="w-sec" aria-labelledby="fragen-titel">
+    <section class="w-sec hell" aria-labelledby="fragen-titel">
         <div class="w-kopf">
             <p class="w-eyebrow">Häufige Fragen</p>
             <h2 class="w-titel" id="fragen-titel">Webdesign in Kufstein, kurz beantwortet.</h2>
