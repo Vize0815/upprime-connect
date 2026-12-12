@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Webdesign für KMU, Suchmaschinenoptimierung und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
+    <meta name="description" content="Webdesign für KMU, SEO, GEO für KI Suchen und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
     <meta name="google-site-verification" content="9GwyoaN6X4rA_-XqPa0-eBuBlUl17DBv0Hd3_3LPqoc" />
     <title>Webdesign und SEO Agentur in Tirol. Upprime Connect</title>
     <link rel="canonical" href="https://upprime-connect.at/">
@@ -18,14 +18,14 @@
     <meta property="og:site_name" content="Upprime Connect">
     <meta property="og:url" content="https://upprime-connect.at/">
     <meta property="og:title" content="Webdesign und SEO Agentur in Tirol. Upprime Connect">
-    <meta property="og:description" content="Webdesign für KMU, Suchmaschinenoptimierung und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
+    <meta property="og:description" content="Webdesign für KMU, SEO, GEO für KI Suchen und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
     <meta property="og:image" content="https://upprime-connect.at/upprime-connect-logo.png">
     <meta property="og:image:width" content="500">
     <meta property="og:image:height" content="500">
     <meta property="og:image:alt" content="Logo von Upprime Connect">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Webdesign und SEO Agentur in Tirol. Upprime Connect">
-    <meta name="twitter:description" content="Webdesign für KMU, Suchmaschinenoptimierung und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
+    <meta name="twitter:description" content="Webdesign für KMU, SEO, GEO für KI Suchen und laufende Website Betreuung aus Tirol. Individuelle Websites ohne fertige Vorlagen, sichtbar bei Google.">
     <meta name="twitter:image" content="https://upprime-connect.at/upprime-connect-logo.png">
 
     <!-- Standort fuer die lokale Suche -->
@@ -82,6 +82,9 @@
             background: #F6F4EF !important; color: var(--text-primary);
         }
         .hell > div[style*="radial-gradient"] { display: none; }
+        /* Abstand vom dunklen zum hellen Abschnitt */
+        section:not(.hell):has(+ .hell) { padding-bottom: 96px !important; }
+        @media (max-width: 760px) { section:not(.hell):has(+ .hell) { padding-bottom: 72px !important; } }
         .hell .section-tag { background: rgba(126,34,206,0.07); border-color: rgba(126,34,206,0.22); }
         .hell .svc-card, .hell .testi-card { box-shadow: 0 1px 2px rgba(26,22,37,0.04), 0 10px 28px rgba(26,22,37,0.05); }
         .hell .svc-card:hover { border-color: rgba(126,34,206,0.28); box-shadow: 0 2px 4px rgba(26,22,37,0.05), 0 18px 40px rgba(26,22,37,0.08); }
@@ -272,6 +275,7 @@
         #fluid-nav.open .fn-item:nth-child(7) { transition-delay: 0.32s; }
         #fluid-nav.open .fn-item:nth-child(8) { transition-delay: 0.38s; }
         #fluid-nav.open .fn-item:nth-child(9) { transition-delay: 0.44s; }
+        #fluid-nav.open .fn-item:nth-child(10) { transition-delay: 0.50s; }
         .fn-cta {
             background: linear-gradient(135deg, #9333EA 0%, #7C3AED 100%) !important;
             border-color: rgba(192,132,252,0.6) !important;
@@ -1822,6 +1826,7 @@
             "Suchmaschinenoptimierung",
             "Lokale Suchmaschinenoptimierung",
             "KI Sichtbarkeit",
+            "Generative Engine Optimization",
             "Core Web Vitals",
             "Website Wartung"
           ],
@@ -1841,6 +1846,13 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Suchmaschinenoptimierung"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Generative Engine Optimization (GEO)"
                 }
               },
               {
@@ -1950,6 +1962,11 @@
     <a href="./seo-kufstein.html" class="fn-item">
         <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         <span>SEO</span>
+    </a>
+
+    <a href="./geo-agentur-tirol.html" class="fn-item">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        <span>GEO</span>
     </a>
 
     <a href="./wartung.html" class="fn-item">
@@ -2117,22 +2134,28 @@
     <div class="marquee-track">
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>GEO für KI Suchen</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>GEO für KI Suchen</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>GEO für KI Suchen</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
         <!-- Duplicate for seamless loop -->
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>GEO für KI Suchen</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>GEO für KI Suchen</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Webdesign für KMU</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>Suchmaschinenoptimierung</span>
+        <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(147,51,234,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(147,51,234,0.6)"/></svg>GEO für KI Suchen</span>
         <span style="font-family: 'Geist', sans-serif; font-size:0.86rem; font-weight:600; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:12px; white-space:nowrap;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(79,142,247,0.4)"/><circle cx="8" cy="8" r="2" fill="rgba(79,142,247,0.6)"/></svg>Website Betreuung</span>
     </div>
 </div>
@@ -2153,11 +2176,11 @@
                 Alles, was deine Marke<br>nach vorne bringt.
             </h2>
             <p class="reveal d2" style="color:var(--text-muted); font-size:1.03rem; max-width:480px; margin:0 auto; line-height:1.72;">
-                Drei Leistungen, die zusammen wirken: eine Website, die überzeugt, gefunden wird und aktuell bleibt.
+                Vier Leistungen, die zusammen wirken: eine Website, die überzeugt, bei Google und in KI Antworten gefunden wird und aktuell bleibt.
             </p>
         </div>
 
-        <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:22px;" class="svc-grid">
+        <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:22px;" class="svc-grid">
 
             <div class="svc-card reveal d1">
                 <div class="svc-icon">
@@ -2195,6 +2218,21 @@
             </div>
 
             <div class="svc-card reveal d3">
+                <div class="svc-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 3L13.9 8.1L19 10L13.9 11.9L12 17L10.1 11.9L5 10L10.1 8.1L12 3Z" stroke="#C084FC" stroke-width="1.4" stroke-linejoin="round"/>
+                        <path d="M18.5 16.5L19.2 18.3L21 19L19.2 19.7L18.5 21.5L17.8 19.7L16 19L17.8 18.3L18.5 16.5Z" stroke="#C084FC" stroke-width="1.2" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3 class="f-display" style="font-size:1.25rem; font-weight:700; color:var(--text-primary); margin-bottom:10px;">GEO für KI Suchen</h3>
+                <p style="color:var(--text-muted); font-size:1rem; line-height:1.72; margin-bottom:20px;">Generative Engine Optimization: Wir machen deine Website für ChatGPT, Gemini, Perplexity und die Google KI verständlich, damit sie dein Unternehmen richtig einordnen und als Quelle nutzen können.</p>
+                <a href="./geo-agentur-tirol.html" class="vid-link">
+                    GEO Agentur Tirol
+                    <svg class="vid-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+
+            <div class="svc-card reveal d4">
                 <div class="svc-icon">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
                         <path d="M12 2.8L19.5 5.6V11.2C19.5 15.9 16.3 19.6 12 21.2C7.7 19.6 4.5 15.9 4.5 11.2V5.6L12 2.8Z" stroke="#C084FC" stroke-width="1.4" stroke-linejoin="round"/>
@@ -2934,6 +2972,7 @@
                     <div class="wahl-liste">
                         <label class="wahl"><input type="radio" name="leistung" value="Webdesign"><span>Webdesign</span></label>
                         <label class="wahl"><input type="radio" name="leistung" value="Suchmaschinenoptimierung"><span>SEO</span></label>
+                        <label class="wahl"><input type="radio" name="leistung" value="GEO"><span>GEO</span></label>
                         <label class="wahl"><input type="radio" name="leistung" value="Website Betreuung"><span>Website Betreuung</span></label>
                         <label class="wahl"><input type="radio" name="leistung" value="Noch unklar"><span>Noch unklar</span></label>
                     </div>
@@ -2984,6 +3023,7 @@
                     <li><a href="#services" class="ft2-link">Leistungen</a></li>
                     <li><a href="./webdesign-kufstein.html" class="ft2-link">Webdesign Kufstein</a></li>
                     <li><a href="./seo-kufstein.html" class="ft2-link">SEO Kufstein</a></li>
+                    <li><a href="./geo-agentur-tirol.html" class="ft2-link">GEO Tirol</a></li>
                     <li><a href="./wartung.html" class="ft2-link">Wartung &amp; Pflege</a></li>
                     <li><a href="#portfolio" class="ft2-link">Kundenstimmen</a></li>
                     <li><a href="./ueber-uns.html" class="ft2-link">Über uns</a></li>

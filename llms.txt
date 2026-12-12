@@ -1,17 +1,19 @@
 # Upprime Connect
 
-> Webdesign und SEO Agentur aus Kufstein in Tirol. Individuelle Websites ohne Vorlagen oder Baukästen, Suchmaschinenoptimierung und laufende Website Betreuung für kleine und mittlere Unternehmen in Tirol, Österreich und Deutschland. Gegründet im Oktober 2024, Inhaber Alexander Kroes (Alexander Kroes e.U.).
+> Webdesign und SEO Agentur aus Kufstein in Tirol. Individuelle Websites ohne Vorlagen oder Baukästen, Suchmaschinenoptimierung, GEO für KI Suchen und laufende Website Betreuung für kleine und mittlere Unternehmen in Tirol, Österreich und Deutschland. Gegründet im Oktober 2024, Inhaber Alexander Kroes (Alexander Kroes e.U.).
 
 Ausführliche Fassung für KI Systeme: https://upprime-connect.at/llms-full.txt
 
 ## Leistungen
 
-Drei Kernleistungen:
+Vier Kernleistungen:
 
 - Webdesign für KMU: https://upprime-connect.at/webdesign-kufstein.html
   Individuelle Websites und Relaunches für kleine und mittlere Unternehmen, ohne Vorlagen, schnell ladend und von Anfang an für Google aufgebaut. Texte auf Wunsch von Upprime Connect.
 - Suchmaschinenoptimierung: https://upprime-connect.at/seo-kufstein.html
   Local SEO mit Google Unternehmensprofil, technische SEO und Core Web Vitals, Inhalte und Suchbegriffe sowie Sichtbarkeit in KI Suchen wie ChatGPT und Google KI Übersicht.
+- GEO (Generative Engine Optimization): https://upprime-connect.at/geo-agentur-tirol.html
+  Website, Inhalte, strukturierte Daten, llms.txt und Profile so aufbereiten, dass ChatGPT, Gemini, Perplexity und die Google KI das Unternehmen richtig einordnen und als Quelle nutzen können. Keine Garantie auf Nennung.
 - Website Betreuung: https://upprime-connect.at/wartung.html
   WordPress Wartung und Pflege in drei Paketen, monatlich kündbar.
 
@@ -19,6 +21,7 @@ Drei Kernleistungen:
 
 - Website: kein Pauschalpreis. Im kostenlosen Erstgespräch gibt es einen konkreten Richtwert, bevor etwas beauftragt wird.
 - Suchmaschinenoptimierung: hängt davon ab, wie viel an der Website zu tun ist und wie stark der Wettbewerb bei den Suchbegriffen ist. Nach einer ersten Analyse gibt es einen konkreten Richtwert.
+- GEO: GEO Check ab 390 € netto einmalig, GEO Grundoptimierung ab 890 € netto einmalig, GEO und SEO Betreuung ab 900 € netto im Monat. Richtwerte, konkreter Preis nach dem kostenlosen Erstgespräch.
 - Wartungspakete (netto im Monat, monatlich kündbar):
   - Content: 45 €, 30 Min. Pflegekontingent, stündliches Uptime Monitoring, ohne Updates und Sicherung
   - Content Plus: 129 €, 60 Min. Pflegekontingent, WordPress Wartung, Vollsicherung 1 × im Monat
@@ -52,6 +55,7 @@ Bewertungen: ProvenExpert 4,54 von 5 Sternen aus 5 Bewertungen, 92 % Empfehlunge
 - [Startseite](https://upprime-connect.at/): Leistungen, Arbeitsweise, Referenzen, Kundenstimmen und häufige Fragen
 - [Webdesign Kufstein](https://upprime-connect.at/webdesign-kufstein.html): Webagentur, Leistungen, Standort und häufige Fragen für Kufstein und Umgebung
 - [SEO Agentur Kufstein](https://upprime-connect.at/seo-kufstein.html): Local SEO, technische SEO, KI Sichtbarkeit, Ablauf und häufige Fragen
+- [GEO Agentur Tirol](https://upprime-connect.at/geo-agentur-tirol.html): Generative Engine Optimization, Unterschied zu SEO, Bausteine, Ablauf, Branchen und häufige Fragen
 - [Wartung und Pflege](https://upprime-connect.at/wartung.html): WordPress Wartungspakete mit Preisen
 - [Über uns](https://upprime-connect.at/ueber-uns.html): Team, Geschichte und Grundsätze
 - [AGB](https://upprime-connect.at/agb.html): Allgemeine Geschäftsbedingungen, Stand 12.10.2026

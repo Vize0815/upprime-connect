@@ -11,7 +11,7 @@ Kernbotschaft: Keine Vorlagen, ein fester Ansprechpartner und ein konkreter Rich
 
 ## Leistungen im Detail
 
-Upprime Connect konzentriert sich auf drei Kernleistungen.
+Upprime Connect konzentriert sich auf vier Kernleistungen.
 
 ### 1. Webdesign für KMU
 https://upprime-connect.at/webdesign-kufstein.html
@@ -34,7 +34,17 @@ https://upprime-connect.at/seo-kufstein.html
 - Keine Platzierungsversprechen. Über die Reihenfolge der Suchergebnisse entscheidet allein Google. Rankings und Anfragen werden gemessen und offen berichtet
 - Eine neue Website ist für SEO nicht zwingend nötig. Oft lässt sich eine bestehende Website gezielt verbessern
 
-### 3. Website Betreuung
+### 3. Generative Engine Optimization (GEO)
+https://upprime-connect.at/geo-agentur-tirol.html
+
+- Ziel: Ein Unternehmen soll in Antworten von ChatGPT, Gemini, Perplexity und der Google KI Übersicht richtig eingeordnet und als Quelle genutzt werden
+- Unterschied zu SEO: SEO zielt auf Platzierungen in der Google Trefferliste, GEO auf die fertige Antwort einer KI. GEO ersetzt SEO nicht, beides wird verbunden
+- Bausteine: klare Inhalte und Antworten, strukturierte Daten, llms.txt, einheitliche Profile (Google Unternehmensprofil, WKO, Verzeichnisse), Technik und Zugang für KI Crawler, regelmäßiges Prüfen und Nachsteuern
+- Ablauf: Analyse, Plan, Umsetzung, Betreuung
+- Für Unternehmen in Tirol, Österreich und Deutschland, zum Beispiel Handwerk, Gastronomie und Tourismus, Praxen, Beratung, Handel sowie B2B und Industrie
+- Keine Garantie auf Nennung. Ob und wie ein Unternehmen genannt wird, entscheidet immer das jeweilige KI System
+
+### 4. Website Betreuung
 https://upprime-connect.at/wartung.html
 
 WordPress Wartung und Pflege in drei Paketen, monatlich kündbar. In allen Paketen: Einpflege von Texten, Bildern und Dateien, Support für Systemfragen und stündliches Uptime Monitoring.
@@ -56,6 +66,7 @@ Arbeiten außerhalb der Pakete, jeweils pro angefangene 30 Minuten, netto:
 
 - Website: Kein Pauschalpreis, weil es keine Pauschalprojekte gibt. Der Aufwand hängt davon ab, wie viele Seiten entstehen und ob Texte und Bilder vorhanden sind. Im kostenlosen Erstgespräch gibt es einen konkreten Richtwert, bevor etwas beauftragt wird.
 - Suchmaschinenoptimierung: Hängt davon ab, wie viel an der Website zu tun ist und wie stark der Wettbewerb bei den Suchbegriffen ist. Nach einer ersten Analyse gibt es einen konkreten Richtwert.
+- GEO: GEO Check ab 390 € netto einmalig, GEO Grundoptimierung ab 890 € netto einmalig, GEO und SEO Betreuung ab 900 € netto im Monat. Richtwerte, konkreter Preis nach dem kostenlosen Erstgespräch.
 - Website Betreuung: ab 45 € netto im Monat, siehe oben.
 
 ---
@@ -119,6 +130,7 @@ Das Erstgespräch ist kostenlos und findet vor Ort in Kufstein oder online statt
 - Startseite: https://upprime-connect.at/
 - Webdesign Kufstein: https://upprime-connect.at/webdesign-kufstein.html
 - SEO Agentur Kufstein: https://upprime-connect.at/seo-kufstein.html
+- GEO Agentur Tirol: https://upprime-connect.at/geo-agentur-tirol.html
 - Wartung und Pflege: https://upprime-connect.at/wartung.html
 - Über uns: https://upprime-connect.at/ueber-uns.html
 - Kurzfassung für KI Systeme: https://upprime-connect.at/llms.txt

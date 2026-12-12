@@ -115,7 +115,7 @@
           "name": "Was macht Upprime Connect?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Upprime Connect hat drei Kernleistungen: individuelle Websites für kleine und mittlere Unternehmen, Suchmaschinenoptimierung mit Local SEO und KI Sichtbarkeit sowie die laufende Betreuung von WordPress Websites."
+            "text": "Upprime Connect hat vier Kernleistungen: individuelle Websites für kleine und mittlere Unternehmen, Suchmaschinenoptimierung mit Local SEO, GEO für die Sichtbarkeit in KI Antworten sowie die laufende Betreuung von WordPress Websites."
           }
         },
         {
@@ -204,6 +204,9 @@
             padding-bottom: 96px !important; margin-bottom: 0;
         }
         .hell + .hell { padding-top: 0 !important; }
+        /* Abstand vom dunklen zum hellen Abschnitt */
+        section:not(.hell):has(+ .hell) { padding-bottom: 96px; }
+        @media (max-width: 760px) { section:not(.hell):has(+ .hell) { padding-bottom: 72px; } }
         @media (max-width: 760px) { .hell { padding-bottom: 72px !important; } }
         .hell .grad, .hell .grad-text, .hell .r-motto span, .hell .w-schritte li::before { color: #7E22CE !important; -webkit-text-fill-color: #7E22CE !important; }
         /* Kopfleiste bleibt ueber hellen Abschnitten dunkel */
@@ -950,7 +953,7 @@
             </details>
             <details>
                 <summary>Was macht Upprime Connect?</summary>
-                <div class="w-antwort">Upprime Connect hat drei Kernleistungen: individuelle Websites für kleine und mittlere Unternehmen, Suchmaschinenoptimierung mit Local SEO und KI Sichtbarkeit sowie die laufende Betreuung von WordPress Websites.</div>
+                <div class="w-antwort">Upprime Connect hat vier Kernleistungen: individuelle Websites für kleine und mittlere Unternehmen, Suchmaschinenoptimierung mit Local SEO, GEO für die Sichtbarkeit in KI Antworten sowie die laufende Betreuung von WordPress Websites.</div>
             </details>
             <details>
                 <summary>Für wen arbeitet die Agentur?</summary>
@@ -1004,6 +1007,7 @@
                     <li><a href="./index.html#services" class="ft2-link">Leistungen</a></li>
                     <li><a href="./webdesign-kufstein.html" class="ft2-link">Webdesign Kufstein</a></li>
                     <li><a href="./seo-kufstein.html" class="ft2-link">SEO Kufstein</a></li>
+                    <li><a href="./geo-agentur-tirol.html" class="ft2-link">GEO Tirol</a></li>
                     <li><a href="./wartung.html" class="ft2-link">Wartung &amp; Pflege</a></li>
                     <li><a href="./index.html#portfolio" class="ft2-link">Kundenstimmen</a></li>
                     <li><a href="./ueber-uns.html" class="ft2-link">Über uns</a></li>

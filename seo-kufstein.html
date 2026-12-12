@@ -204,6 +204,9 @@
             padding-bottom: 96px !important; margin-bottom: 0;
         }
         .hell + .hell { padding-top: 0 !important; }
+        /* Abstand vom dunklen zum hellen Abschnitt */
+        section:not(.hell):has(+ .hell) { padding-bottom: 96px; }
+        @media (max-width: 760px) { section:not(.hell):has(+ .hell) { padding-bottom: 72px; } }
         @media (max-width: 760px) { .hell { padding-bottom: 72px !important; } }
         .hell .grad, .hell .grad-text, .hell .r-motto span, .hell .w-schritte li::before { color: #7E22CE !important; -webkit-text-fill-color: #7E22CE !important; }
         /* Kopfleiste bleibt ueber hellen Abschnitten dunkel */
@@ -888,7 +891,7 @@
             <article>
                 <div class="w-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C084FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.6 5.2 3.8 8.4 9 9-5.2.6-8.4 3.8-9 9-.6-5.2-3.8-8.4-9-9 5.2-.6 8.4-3.8 9-9Z"/></svg></div>
                 <h3>KI Sichtbarkeit</h3>
-                <p>Strukturierte Daten, eine llms.txt und klare Antworten auf typische Fragen, damit ChatGPT, Claude und die Google KI deine Inhalte lesen und einordnen können.</p>
+                <p>Strukturierte Daten, eine llms.txt und klare Antworten auf typische Fragen, damit ChatGPT, Claude und die Google KI deine Inhalte lesen und einordnen können. Mehr dazu unter <a href="./geo-agentur-tirol.html" style="color:inherit; text-decoration:underline; text-underline-offset:3px;">GEO Agentur Tirol</a>.</p>
             </article>
         </div>
     </section>
@@ -1009,6 +1012,7 @@
                     <li><a href="./index.html#services" class="ft2-link">Leistungen</a></li>
                     <li><a href="./webdesign-kufstein.html" class="ft2-link">Webdesign Kufstein</a></li>
                     <li><a href="./seo-kufstein.html" class="ft2-link">SEO Kufstein</a></li>
+                    <li><a href="./geo-agentur-tirol.html" class="ft2-link">GEO Tirol</a></li>
                     <li><a href="./wartung.html" class="ft2-link">Wartung &amp; Pflege</a></li>
                     <li><a href="./index.html#portfolio" class="ft2-link">Kundenstimmen</a></li>
                     <li><a href="./ueber-uns.html" class="ft2-link">Über uns</a></li>
