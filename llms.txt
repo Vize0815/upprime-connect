@@ -1,29 +1,46 @@
 # Upprime Connect
 
-> Webdesign und SEO Agentur aus Kufstein in Tirol. Individuelle Websites ohne Vorlagen oder Baukästen, für kleine und mittlere Unternehmen in Tirol, Österreich und Deutschland. Gegründet im Oktober 2024, Inhaber Alexander Kroes (Alexander Kroes e.U.).
+> Webdesign und SEO Agentur aus Kufstein in Tirol. Individuelle Websites ohne Vorlagen oder Baukästen, Suchmaschinenoptimierung und laufende Website Betreuung für kleine und mittlere Unternehmen in Tirol, Österreich und Deutschland. Gegründet im Oktober 2024, Inhaber Alexander Kroes (Alexander Kroes e.U.).
 
-## Kontakt
-
-- Adresse: Unterer Stadtplatz 11, 6330 Kufstein, Tirol, Österreich
-- Telefon: +43 664 4172253
-- E-Mail: support@upprime-connect.at
-- Website: https://upprime-connect.at/
+Ausführliche Fassung für KI Systeme: https://upprime-connect.at/llms-full.txt
 
 ## Leistungen
 
 Drei Kernleistungen:
 
-- Webdesign für KMU: individuelle Websites und Relaunches für kleine und mittlere Unternehmen, ohne Vorlagen, schnell ladend und für Google aufgebaut
-- Suchmaschinenoptimierung: lokale SEO, technische SEO, Core Web Vitals und Sichtbarkeit in KI Suchen
-- Website Betreuung: WordPress Wartung und Pflege in drei Paketen (Content, Content Plus, Business) ab 45 € netto im Monat, monatlich kündbar
+- Webdesign für KMU: https://upprime-connect.at/webdesign-kufstein.html
+  Individuelle Websites und Relaunches für kleine und mittlere Unternehmen, ohne Vorlagen, schnell ladend und von Anfang an für Google aufgebaut. Texte auf Wunsch von Upprime Connect.
+- Suchmaschinenoptimierung: https://upprime-connect.at/seo-kufstein.html
+  Local SEO mit Google Unternehmensprofil, technische SEO und Core Web Vitals, Inhalte und Suchbegriffe sowie Sichtbarkeit in KI Suchen wie ChatGPT und Google KI Übersicht.
+- Website Betreuung: https://upprime-connect.at/wartung.html
+  WordPress Wartung und Pflege in drei Paketen, monatlich kündbar.
+
+## Preise
+
+- Website: kein Pauschalpreis. Im kostenlosen Erstgespräch gibt es einen konkreten Richtwert, bevor etwas beauftragt wird.
+- Suchmaschinenoptimierung: hängt davon ab, wie viel an der Website zu tun ist und wie stark der Wettbewerb bei den Suchbegriffen ist. Nach einer ersten Analyse gibt es einen konkreten Richtwert.
+- Wartungspakete (netto im Monat, monatlich kündbar):
+  - Content: 45 €, 30 Min. Pflegekontingent, stündliches Uptime Monitoring, ohne Updates und Sicherung
+  - Content Plus: 129 €, 60 Min. Pflegekontingent, WordPress Wartung, Vollsicherung 1 × im Monat
+  - Business: 215 €, 90 Min. Pflegekontingent, WordPress Wartung, Vollsicherung 2 × im Monat
+- Bei jährlicher Zahlung ist ein Monat gratis.
 
 ## Arbeitsweise
 
 - Jedes Projekt entsteht neu, ohne Branchenvorlagen oder Baukästen.
-- Websites haben keinen Pauschalpreis. Im Erstgespräch gibt es einen konkreten Richtwert, bevor etwas beauftragt wird.
 - Bei einem Relaunch werden bestehende Google Rankings mitgenommen.
-- Texte können von Upprime Connect geschrieben werden.
-- Kunden haben einen festen Ansprechpartner, kein Ticketsystem.
+- Keine leeren Rankingversprechen. Ergebnisse werden gemessen und offen berichtet.
+- Ein fester Ansprechpartner, kein Ticketsystem.
+- Das Erstgespräch ist kostenlos und findet vor Ort in Kufstein oder online statt.
+
+## Referenzen (Auswahl)
+
+- rs-aero Flugmodellbau: Logo, Website, SEO und Copywriting. Laut Inhaber Robert Scheibelhofer haben sich die organischen Besucher mehr als verdreifacht und die Nachfrage mehr als verdoppelt.
+- Mind Shift Coaching: Website, SEO und Copywriting. „Perfekt, gerne wieder.“ (Sandra Maderecker, Inhaberin)
+- Datenschutz Kroes: Logo, Website, SEO und Copywriting.
+- Tech Solutions: „Einfach Spitze!“ (Stephan Glanzner, Gründer)
+
+Bewertungen: ProvenExpert 4,54 von 5 Sternen aus 5 Bewertungen, 92 % Empfehlungen.
 
 ## Team
 
@@ -32,17 +49,26 @@ Drei Kernleistungen:
 
 ## Seiten
 
-- [Startseite](https://upprime-connect.at/): Leistungen, Arbeitsweise, Referenzen und häufige Fragen
-- [Webdesign Kufstein](https://upprime-connect.at/webdesign-kufstein.html): Agentur, Leistungen, Standort und häufige Fragen für Kufstein und Umgebung
-- [SEO Agentur Kufstein](https://upprime-connect.at/seo-kufstein.html): Suchmaschinenoptimierung, Local SEO, technische SEO, KI Sichtbarkeit, Ablauf und häufige Fragen
-- [Über uns](https://upprime-connect.at/ueber-uns.html): Team, Grundsätze und Unternehmen
+- [Startseite](https://upprime-connect.at/): Leistungen, Arbeitsweise, Referenzen, Kundenstimmen und häufige Fragen
+- [Webdesign Kufstein](https://upprime-connect.at/webdesign-kufstein.html): Webagentur, Leistungen, Standort und häufige Fragen für Kufstein und Umgebung
+- [SEO Agentur Kufstein](https://upprime-connect.at/seo-kufstein.html): Local SEO, technische SEO, KI Sichtbarkeit, Ablauf und häufige Fragen
 - [Wartung und Pflege](https://upprime-connect.at/wartung.html): WordPress Wartungspakete mit Preisen
+- [Über uns](https://upprime-connect.at/ueber-uns.html): Team, Geschichte und Grundsätze
 - [AGB](https://upprime-connect.at/agb.html): Allgemeine Geschäftsbedingungen, Stand 12.10.2026
 - [Impressum](https://upprime-connect.at/impressum.html)
 - [Datenschutz](https://upprime-connect.at/datenschutz.html)
 
+## Kontakt
+
+- Adresse: Unterer Stadtplatz 11, 6330 Kufstein, Tirol, Österreich
+- Telefon: +43 664 4172253
+- E-Mail: support@upprime-connect.at
+- Erstgespräch buchen: https://calendly.com/upprime-connect-support/30min
+- Erreichbar: Montag bis Donnerstag 9 bis 12 und 13 bis 18 Uhr, Freitag 9 bis 12 Uhr
+- Website: https://upprime-connect.at/
+
 ## Profile
 
+- [ProvenExpert Bewertungen](https://www.provenexpert.com/upprime-connect/)
 - [Facebook](https://www.facebook.com/upprimeconnect)
 - [Instagram](https://www.instagram.com/upprimeconnect/)
-- [ProvenExpert Bewertungen](https://www.provenexpert.com/upprime-connect/)

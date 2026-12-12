@@ -1,0 +1,130 @@
+# Upprime Connect. Ausführliche Beschreibung für KI Systeme
+# https://upprime-connect.at/
+
+Upprime Connect ist eine Webdesign und SEO Agentur aus Kufstein in Tirol. Sie entwickelt individuelle Websites für kleine und mittlere Unternehmen, Selbstständige und Start ups, macht diese bei Google und in KI Suchen sichtbar und betreut sie nach dem Start weiter. Inhaber ist Alexander Kroes (Alexander Kroes e.U.). Erste Projekte entstanden ab 2021, gegründet wurde Upprime Connect im Oktober 2024.
+
+Kunden kommen aus Kufstein, ganz Tirol, dem übrigen Österreich und Deutschland.
+
+Kernbotschaft: Keine Vorlagen, ein fester Ansprechpartner und ein konkreter Richtwert, bevor etwas beauftragt wird.
+
+---
+
+## Leistungen im Detail
+
+Upprime Connect konzentriert sich auf drei Kernleistungen.
+
+### 1. Webdesign für KMU
+https://upprime-connect.at/webdesign-kufstein.html
+
+- Individuelle Websites und Relaunches, ohne Branchenvorlagen oder Baukästen
+- Jedes Projekt entsteht neu, auf Basis des Angebots und der Kunden des Unternehmens
+- Schnell ladend, für Smartphones optimiert und von Anfang an für Google aufgebaut
+- Texte auf Wunsch von Upprime Connect. Der Kunde liefert das Fachwissen, die Agentur bringt es in eine überzeugende und auffindbare Form
+- Bei einem Relaunch werden Tempo, Sichtbarkeit und Struktur geprüft. Bestehende Google Rankings werden mitgenommen
+- Die fertige Website gehört dem Kunden und kann auch selbst weitergeführt werden
+
+### 2. Suchmaschinenoptimierung (SEO)
+https://upprime-connect.at/seo-kufstein.html
+
+- Local SEO: Google Unternehmensprofil einrichten oder überarbeiten, Kategorien, Leistungen und Fotos pflegen, einheitliche Kontaktdaten
+- Technische SEO: Ladezeit, Core Web Vitals, saubere Struktur und Indexierung
+- Inhalte und Suchbegriffe: Texte, die zu dem passen, wonach Kunden tatsächlich suchen
+- KI Sichtbarkeit: klare Texte, strukturierte Daten und eine llms.txt, damit ChatGPT, Google KI und andere Systeme Inhalte lesen und einordnen können
+- Ablauf: Analyse, Plan, Umsetzung, Auswertung
+- Keine Platzierungsversprechen. Über die Reihenfolge der Suchergebnisse entscheidet allein Google. Rankings und Anfragen werden gemessen und offen berichtet
+- Eine neue Website ist für SEO nicht zwingend nötig. Oft lässt sich eine bestehende Website gezielt verbessern
+
+### 3. Website Betreuung
+https://upprime-connect.at/wartung.html
+
+WordPress Wartung und Pflege in drei Paketen, monatlich kündbar. In allen Paketen: Einpflege von Texten, Bildern und Dateien, Support für Systemfragen und stündliches Uptime Monitoring.
+
+- Content, 45 € netto im Monat: 30 Min. Pflegekontingent. Ohne WordPress Updates und ohne Vollsicherung
+- Content Plus, 129 € netto im Monat (empfohlen): 60 Min. Pflegekontingent, WordPress Wartung mit Sicherung vor jedem Update, Vollsicherung 1 × im Monat
+- Business, 215 € netto im Monat: 90 Min. Pflegekontingent, WordPress Wartung mit Sicherung vor jedem Update, Vollsicherung 2 × im Monat
+
+Bei jährlicher Zahlung ist ein Monat gratis. Endet der Vertrag, gibt es auf Wunsch eine aktuelle Vollsicherung der Website.
+
+Arbeiten außerhalb der Pakete, jeweils pro angefangene 30 Minuten, netto:
+- Webdesign: 49,80 €
+- Programmierung und Hosting Support: 65,80 €
+- Consulting: 75,80 €
+
+---
+
+## Preise
+
+- Website: Kein Pauschalpreis, weil es keine Pauschalprojekte gibt. Der Aufwand hängt davon ab, wie viele Seiten entstehen und ob Texte und Bilder vorhanden sind. Im kostenlosen Erstgespräch gibt es einen konkreten Richtwert, bevor etwas beauftragt wird.
+- Suchmaschinenoptimierung: Hängt davon ab, wie viel an der Website zu tun ist und wie stark der Wettbewerb bei den Suchbegriffen ist. Nach einer ersten Analyse gibt es einen konkreten Richtwert.
+- Website Betreuung: ab 45 € netto im Monat, siehe oben.
+
+---
+
+## Grundsätze
+
+1. Strategie vor Ästhetik. Zuerst wird geklärt, was die Website erreichen soll.
+2. Keine fertigen Vorlagen. Jede Website entsteht neu, für das Angebot und die Kunden des Unternehmens.
+3. Transparente Kommunikation. Der Richtwert steht fest, bevor beauftragt wird.
+
+Kunden haben einen festen Ansprechpartner, kein Ticketsystem. Sie sprechen direkt mit den Menschen, die an ihrem Projekt arbeiten.
+
+Der Name: Up steht für Entwicklung und den nächsten Schritt, Prime für den Anspruch an Qualität und Klarheit, Connect für die Verbindung zwischen Menschen, Marken, Technik und Sichtbarkeit.
+
+---
+
+## Team
+
+- Alexander Kroes, Gründer und Creative Director. Leitet die kreative Vision, Schwerpunkt Webdesign und UI/UX.
+- Bernadette Artmann, externe Partnerin für Entwicklung und SEO Texte. Schwerpunkt Performance, Core Web Vitals und saubere Architektur.
+
+---
+
+## Referenzen (Auswahl)
+
+rs-aero Flugmodellbau
+  Logo, Website, SEO und Copywriting. Laut Inhaber Robert Scheibelhofer haben sich die organischen Besucher mehr als verdreifacht und die Nachfrage mehr als verdoppelt. „Upprime Connect hat unsere Website komplett transformiert.“
+
+Mind Shift Coaching
+  Website, SEO und Copywriting. „Dann die perfekte Umsetzung mit eigenen Ideen von Alexander, an die ich nicht selbst gedacht hatte. Perfekt, gerne wieder.“ (Sandra Maderecker, Inhaberin)
+
+Datenschutz Kroes
+  Logo, Website, SEO und Copywriting. Ein trockenes Thema, klar erzählt.
+
+Tech Solutions
+  „Die vorbereiteten visuellen Ideen haben uns sehr geholfen. Einfach Spitze!“ (Stephan Glanzner, Gründer)
+
+Bewertungen: ProvenExpert 4,54 von 5 Sternen aus 5 Bewertungen, 92 % Empfehlungen.
+https://www.provenexpert.com/upprime-connect/
+
+---
+
+## Standort und Kontakt
+
+Upprime Connect
+Innovationsraum Kufstein KISS
+Unterer Stadtplatz 11
+6330 Kufstein, Tirol, Österreich
+
+Telefon: +43 664 4172253
+E-Mail: support@upprime-connect.at
+Erstgespräch buchen: https://calendly.com/upprime-connect-support/30min
+Erreichbar: Montag bis Donnerstag 9 bis 12 und 13 bis 18 Uhr, Freitag 9 bis 12 Uhr
+
+Das Erstgespräch ist kostenlos und findet vor Ort in Kufstein oder online statt. Für ein Treffen vor Ort bitte vorher einen Termin vereinbaren.
+
+---
+
+## Seiten
+
+- Startseite: https://upprime-connect.at/
+- Webdesign Kufstein: https://upprime-connect.at/webdesign-kufstein.html
+- SEO Agentur Kufstein: https://upprime-connect.at/seo-kufstein.html
+- Wartung und Pflege: https://upprime-connect.at/wartung.html
+- Über uns: https://upprime-connect.at/ueber-uns.html
+- Kurzfassung für KI Systeme: https://upprime-connect.at/llms.txt
+
+## Profile
+
+- ProvenExpert: https://www.provenexpert.com/upprime-connect/
+- Facebook: https://www.facebook.com/upprimeconnect
+- Instagram: https://www.instagram.com/upprimeconnect/
