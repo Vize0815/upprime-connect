@@ -72,6 +72,34 @@
         .grad, .grad-text { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: 0; padding-right: 0.06em; }
         /* Vollfarbe statt Verlauf in Texten */
         .grad, .grad-text, .stat-num, .w-schritte li::before, .wg-nr, .g-stopp--offen .g-jahr, .r-motto span { background: none !important; color: #C084FC !important; -webkit-text-fill-color: #C084FC !important; }
+        /* Helle Abschnitte: warmes Off White fuer Lesebereiche */
+        .hell {
+            --bg-primary: #F6F4EF; --bg-secondary: #F6F4EF;
+            --text-primary: #1A1625; --text-muted: #5D5770;
+            --accent-light: #7E22CE;
+            --border: rgba(26,22,37,0.10);
+            --card-bg: #FFFFFF;
+            background: #F6F4EF !important; color: var(--text-primary);
+        }
+        .hell > div[style*="radial-gradient"] { display: none; }
+        .hell .section-tag { background: rgba(126,34,206,0.07); border-color: rgba(126,34,206,0.22); }
+        .hell .svc-card, .hell .testi-card { box-shadow: 0 1px 2px rgba(26,22,37,0.04), 0 10px 28px rgba(26,22,37,0.05); }
+        .hell .svc-card:hover { border-color: rgba(126,34,206,0.28); box-shadow: 0 2px 4px rgba(26,22,37,0.05), 0 18px 40px rgba(26,22,37,0.08); }
+        .hell .svc-card::before { display: none; }
+        .hell .svc-icon, .hell .svc-card:hover .svc-icon { background: rgba(126,34,206,0.08); }
+        .hell svg [stroke="#C084FC"] { stroke: #7E22CE; }
+        .hell svg [fill="#C084FC"] { fill: #7E22CE; }
+        .hell .vid-link { color: var(--text-primary); background: rgba(126,34,206,0.06); border-color: rgba(126,34,206,0.25); }
+        .hell .vid-link:hover { background: rgba(126,34,206,0.12); border-color: rgba(126,34,206,0.45); }
+        .hell .testi-card p[style*="#C0C0D8"] { color: #3D3849 !important; }
+        .hell .testi-card .f-display[style*="rgba(147,51,234,0.2)"] { color: rgba(126,34,206,0.28) !important; }
+        .hell .testi-card:hover { border-color: rgba(126,34,206,0.25); }
+        .hell .faq-item { background: #FFFFFF; border-color: rgba(26,22,37,0.10); }
+        .hell .faq-item[open] { background: #FFFFFF; border-color: rgba(126,34,206,0.35); }
+        .hell .faq-item:hover { border-color: rgba(126,34,206,0.3); }
+        .hell .faq-zeichen { background: rgba(126,34,206,0.07); border-color: rgba(126,34,206,0.3); }
+        .hell .grad, .hell .grad-text { color: #7E22CE !important; -webkit-text-fill-color: #7E22CE !important; }
+        #fluid-nav:not(.open) { box-shadow: 0 6px 18px rgba(0,0,0,0.22), inset 0 1px 0 rgba(255,255,255,0.04); }
         /* Geist: Ueberschriften in normaler Schreibweise, engere Laufweite */
         html h2.f-display, html .hero-h1-line1, html .hero-h1-line2, html .pf-tab { text-transform: none !important; letter-spacing: -0.03em !important; font-weight: 600 !important; }
         html h3.f-display { text-transform: none !important; letter-spacing: -0.015em !important; font-weight: 600 !important; }
@@ -2104,7 +2132,7 @@
 <!-- ═══════════════════════════════════════════════
      SERVICES
 ════════════════════════════════════════════════ -->
-<section id="services" style="padding:96px 24px; background:var(--bg-secondary);">
+<section id="services" class="hell" style="padding:96px 24px; background:var(--bg-secondary);">
     <div style="max-width:1180px; margin:0 auto;">
 
         <div style="text-align:center; margin-bottom:60px;">
@@ -2633,7 +2661,7 @@
 <!-- ═══════════════════════════════════════════════
      TESTIMONIALS
 ════════════════════════════════════════════════ -->
-<section style="padding:96px 24px; background:var(--bg-primary);">
+<section class="hell" style="padding:96px 24px; background:var(--bg-primary);">
     <div style="max-width:1180px; margin:0 auto;">
 
         <div style="text-align:center; margin-bottom:60px;">
@@ -2692,7 +2720,7 @@
 <!-- ═══════════════════════════════════════════════
      FRAGEN UND ANTWORTEN
 ════════════════════════════════════════════════ -->
-<section id="fragen" style="padding:96px 24px; background:var(--bg-primary); position:relative; overflow:hidden; scroll-margin-top:90px;">
+<section id="fragen" class="hell" style="padding:96px 24px; background:var(--bg-primary); position:relative; overflow:hidden; scroll-margin-top:90px;">
     <div style="position:absolute; bottom:-160px; left:-140px; width:520px; height:520px; background:radial-gradient(circle, rgba(79,142,247,0.10) 0%, transparent 62%); filter:blur(70px); pointer-events:none;"></div>
 
     <div style="max-width:1180px; margin:0 auto; position:relative; z-index:1;">
